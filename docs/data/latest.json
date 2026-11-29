@@ -62,7 +62,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22heute+journal%22+ZDF+ratings"
         }
       ],
-      "scraped_at": "2026-11-29T17:43:27.015132Z",
+      "scraped_at": "2026-11-29T18:51:59.086304Z",
       "status": "partial",
       "error": null,
       "commentary": "Le journal télévisé \"Tagesschau\" sur Das Erste maintient sa position de leader sur la semaine, s'adjugeant six des sept soirées analysées, avec un pic à 5,28 millions de téléspectateurs et 27,3% de part de marché le 28 novembre. Cette dernière soirée voit un polar diffusé sur une chaîne concurrente (\"Thüringenkrimi - Heilung\") se positionner en deuxième place avec 4,96 millions de téléspectateurs, démontrant une tension concurrentielle sur les formats de fiction dans la case du prime time. Comparé à la semaine précédente, le \"Tagesschau\" affiche une légère hausse par rapport à sa moyenne des 7 jours, suggérant une stabilité de son audience sur le public senior, cœur de cible des chaînes publiques allemandes. Le programme de divertissement \"Das Adventsfest der 100.000 Lichter\" se place en troisième position, témoignant de l'attrait des formats événementiels en cette période de l'année. Les informations du soir de ZDF, \"heute journal\", se classent en quatrième position avec 3,28 millions de téléspectateurs, une performance en ligne avec les chiffres observés lors des jours précédents.",
@@ -87,7 +87,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-28-de-noviembre-2026/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22La+Ruleta+de+la+Suerte+Noche%22+Antena+3+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/La_ruleta_de_la_fortuna"
         },
         {
           "rank": 2,
@@ -100,7 +100,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-28-de-noviembre-2026/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Informe+Semanal%22+La+1+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Informe_Semanal"
         },
         {
           "rank": 3,
@@ -113,7 +113,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-28-de-noviembre-2026/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Cine+5+Estrellas+%28the+Equalizer+2%29%22+Telecinco+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Deaths_in_January_2022"
         },
         {
           "rank": 4,
@@ -126,7 +126,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-28-de-noviembre-2026/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Lasexta+_xplica%2F.%22+La+Sexta+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_LaSexta"
         },
         {
           "rank": 5,
@@ -139,10 +139,10 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-28-de-noviembre-2026/",
           "category": "sport",
           "category_emoji": "⚽",
-          "wikipedia_url": "https://www.google.com/search?q=%22Futbol%22+LaLiga+TV+por+M%2B+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Association_football"
         }
       ],
-      "scraped_at": "2026-11-29T17:43:28.949329Z",
+      "scraped_at": "2026-11-29T18:52:02.802629Z",
       "status": "ok",
       "error": null,
       "commentary": "Ce 28 novembre, Antena 3 s'adjuge la tête des audiences du prime avec « La Ruleta de la Suerte Noche » et 1,07 million de téléspectateurs, soit 10,9% de part de marché. Ce score est en nette progression par rapport au 21 novembre, où le même programme avait réuni 913 000 personnes pour 9,2% de PDA. La chaîne publique La 1, avec « Informe Semanal », se positionne en deuxième place, enregistrant 963 000 téléspectateurs (9,3% PDM), une légère hausse par rapport à la semaine précédente. Telecinco, malgré une soirée cinéma, se retrouve en troisième position, illustrant la difficulté pour les offres de fiction de rivaliser avec les formats de jeu et d'information en fin de soirée. La Sexta et LaLiga TV par M+ ferment ce top 5, témoignant de la concentration des audiences sur les chaînes historiques et de la performance du programme d'information de La 1. Cette soirée confirme la dynamique d'Antena 3, leader sur quatre des sept jours de la semaine précédente, tout en soulignant le retour de La 1 dans le trio de tête.",
@@ -156,7 +156,7 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-11-29T17:43:33.903095Z",
+      "scraped_at": "2026-11-29T18:52:09.873251Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
@@ -181,7 +181,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-sabato-28-novembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22T%C3%BA+S%C3%AD+Que+Vales%22+Canale+5+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Paddy_Jones"
         },
         {
           "rank": 2,
@@ -236,7 +236,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Biancaneve+e+il+cacciatore%22+Italia+1+ratings"
         }
       ],
-      "scraped_at": "2026-11-29T17:43:32.685639Z",
+      "scraped_at": "2026-11-29T18:52:07.911078Z",
       "status": "ok",
       "error": null,
       "commentary": "Samedi 28 novembre, le divertissement de Canale 5, « Tú Sí Que Vales », retrouve la tête des audiences avec 3,56 millions de téléspectateurs, mais sa part d'audience de 24,2% est légèrement inférieure à celle du 21 novembre (24,1%). Le programme de Rai 1, « Ballando con le Stelle », enregistre 2,67 millions de téléspectateurs, sa part de marché de 26,8% étant en retrait par rapport à la semaine précédente. La7 confirme sa position sur une cible plus restreinte avec « In Altre Parole », attirant 1,14 million de curieux. La lutte pour la deuxième place du prime time, souvent disputée entre Rai 1 et Canale 5, voit Rai 1 conserver un léger avantage en termes de PDM ce samedi. La stratégie de Rai 1 de programmer des événements sportifs ou des séries événementielles semble porter ses fruits en semaine, comme l'illustre le score de « Doc » le 26 novembre.",
@@ -316,12 +316,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Seigneur_des_anneaux_%3A_Les_Anneaux_de_pouvoir"
         }
       ],
-      "scraped_at": "2026-11-29T17:43:22.264164Z",
+      "scraped_at": "2026-11-29T18:51:54.196952Z",
       "status": "ok",
       "error": null,
       "commentary": "France 3 s'impose ce 28 novembre avec une fiction inédite, dépassant France 2 et ses 2,81 millions de téléspectateurs. Cette performance de 3,33 millions de fidèles et 21,0% de part de marché pour \"Meurtres à Tournai\" marque une nette amélioration par rapport à la semaine précédente, où la chaîne se classait deuxième. La \"Star Academy\" de TF1, bien que toujours attractive, voit son audience baisser à 2,37 millions, une tendance observée sur plusieurs de ses récentes soirées de divertissement. M6, avec une offre de fiction plus ancienne, peine à se positionner dans le trio de tête, témoignant de la difficulté à fidéliser sur ce créneau face aux offres publiques. La fragmentation de l'audience, accentuée par la TNT, rend la conquête et la rétention du public toujours plus complexe pour les grandes chaînes généralistes.",
       "commentary_date": "2026-11-28"
     }
   },
-  "last_updated": "2026-11-29T17:43:33.904577Z"
+  "last_updated": "2026-11-29T18:52:09.875750Z"
 }
