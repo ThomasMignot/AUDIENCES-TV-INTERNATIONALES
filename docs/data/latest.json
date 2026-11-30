@@ -59,10 +59,10 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Ludwig"
+          "wikipedia_url": "https://www.google.com/search?q=%22Ludwig%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-11-30T20:23:45.709705Z",
+      "scraped_at": "2026-11-30T22:25:08.412647Z",
       "status": "partial",
       "error": null,
       "commentary": "La fiction de Das Erste, « Polizeiruf 110: Stalker », a réuni 6,52 millions de téléspectateurs (26,5% de part de marché) le 29 novembre, confirmant la domination de la chaîne publique sur le prime time allemand. Ce score est toutefois inférieur à celui du « Tatort » de la semaine précédente (7,95 millions), marquant une légère érosion de son leadership sur la période considérée. La deuxième et la troisième position sont occupées par des programmes concurrents, avec une audience de 3,69 millions pour « Zwei an Weihnachten » et 3,67 millions pour le journal de ZDF. Les chaînes publiques conservent ainsi une nette avance sur les réseaux privés, notamment auprès du public senior, tandis que les formats d'information et de fiction semblent mieux résister que les divertissements plus légers. La stratégie de Das Erste de proposer des fictions policières en fin de soirée semble porter ses fruits, captant une part significative de l'audience.",
@@ -142,7 +142,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Especial+Informativo%3A29n+Elecciones+Generales%22+Telecinco+ratings"
         }
       ],
-      "scraped_at": "2026-11-30T20:23:47.723133Z",
+      "scraped_at": "2026-11-30T22:25:10.935558Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée électorale du 29 novembre place Antena 3 en tête avec 19.8% de part de marché grâce à son programme d'analyse, devançant La 1 et son journal des résultats. Cette performance contraste avec les soirées habituelles où le duopole Antena 3/Telecinco domine, La 1 ayant cependant montré sa capacité à mobiliser un large public lors des débats des 23 et 26 novembre, atteignant 3.11 millions et 3.35 millions de téléspectateurs respectivement. La fragmentation de l'audience sur les chaînes de la TNT confirme la difficulté de capter une part significative lors d'événements d'information majeurs, La Séptima et La Sexta se partageant une audience modeste. La stratégie d'Antena 3 de capitaliser sur les événements politiques majeurs semble porter ses fruits, se distinguant des programmes plus réguliers comme \"La Voz\" ou \"El Hormiguero\" qui structurent habituellement sa semaine. La baisse de performance de Telecinco sur ce créneau, avec seulement 930 000 téléspectateurs pour son offre spéciale, souligne la prédominance des chaînes généralistes lors de ces rendez-vous d'information.",
@@ -156,9 +156,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-11-30T20:24:22.083551Z",
+      "scraped_at": "2026-11-30T22:25:16.889796Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x72f471767250>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -220,7 +220,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-domenica-29-novembre-2026",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Report"
+          "wikipedia_url": "https://www.google.com/search?q=%22Report%22+Rai+3+ratings"
         },
         {
           "rank": 5,
@@ -236,7 +236,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Inside%22+Italia+1+ratings"
         }
       ],
-      "scraped_at": "2026-11-30T20:23:51.683513Z",
+      "scraped_at": "2026-11-30T22:25:15.477936Z",
       "status": "ok",
       "error": null,
       "commentary": "La diffusion de la « Coppa Davis » sur Rai 1, avec 3,55 millions de téléspectateurs et 18,9% de part de marché, s'inscrit dans une semaine où la chaîne publique a largement dominé le prime time. Ce score, bien qu'inférieur au pic de 4,35 millions atteint par la série « Doc » le 26 novembre, positionne la chaîne comme leader du créneau, une tendance confirmée par 5 de ses 7 programmes dans le top 3 hebdomadaire. La compétition reste cependant vive avec Canale 5, qui, malgré un écart significatif ce jour-là, a su mobiliser 3,56 millions de personnes la veille avec le divertissement « Tú Sí Que Vales ». L'analyse des audiences révèle une stratégie de Rai 1 axée sur des événements sportifs et des fictions fortes, capables de capter une audience large, tandis que Canale 5 alterne entre divertissement familial et fictions, visant un public différent mais tout aussi conséquent. Le positionnement de Nove, avec « Che Tempo Che Fa » à 1,68 million, témoigne d'une capacité à fidéliser une audience sur la TNT, se plaçant régulièrement dans le trio de tête.",
@@ -316,12 +316,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/L%27Homme_de_la_plaine"
         }
       ],
-      "scraped_at": "2026-11-30T20:23:41.166564Z",
+      "scraped_at": "2026-11-30T22:25:03.634854Z",
       "status": "ok",
       "error": null,
       "commentary": "Le classement du prime time du 29 novembre voit TF1, avec 2,56 millions de téléspectateurs pour \"Oppenheimer\", se positionner en tête des chaînes privées, mais derrière France 3 et sa fiction \"Saint-Pierre \\ Le couperet est tombé\" qui rassemble 2,64 millions de personnes. France 2, avec 2,51 millions de spectateurs pour \"L'amour ouf\", confirme la solidité de ses fictions dans cette case horaire. Comparé à la semaine précédente, où France 3 avait déjà mené trois soirées, cette tendance se maintient, témoignant d'une stratégie payante de la chaîne publique dans la concurrence du dimanche soir. La fiction semble ainsi s'imposer face au cinéma, comme le montre la performance de M6 avec \"Capital\" qui, avec 1,75 million de téléspectateurs, reste sous la barre des 15% de part de marché. La fragmentation des audiences, accentuée par la TNT, continue de structurer le marché, rendant les performances des grandes généralistes d'autant plus scrutées.",
       "commentary_date": "2026-11-29"
     }
   },
-  "last_updated": "2026-11-30T20:24:22.084541Z"
+  "last_updated": "2026-11-30T22:25:16.891872Z"
 }
