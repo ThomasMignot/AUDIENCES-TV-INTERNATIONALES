@@ -9,12 +9,92 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-02T06:48:40.394935Z",
+      "scraped_at": "2026-12-02T08:14:46.318686Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
+    },
+    "DE": {
+      "country_code": "DE",
+      "country_name": "Allemagne",
+      "flag": "🇩🇪",
+      "date": "2026-12-01",
+      "source_name": "DWDL.de · Zahlenzentrale",
+      "source_url": "https://www.dwdl.de/zahlenzentrale/",
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "Das Erste",
+          "channel_color": "blue",
+          "program": "Tagesschau",
+          "program_fr": null,
+          "viewers": 5268000,
+          "share": 23.2,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Tagesschau"
+        },
+        {
+          "rank": 2,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Die Kanzlei Folge 88",
+          "program_fr": null,
+          "viewers": 4717000,
+          "share": 20.5,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Die+Kanzlei+Folge+88%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 3,
+          "channel": "RTL",
+          "channel_color": "red",
+          "program": "RTL Fußball: FC Bayern München -",
+          "program_fr": null,
+          "viewers": 3701000,
+          "share": 17.6,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "sport",
+          "category_emoji": "⚽",
+          "wikipedia_url": "https://www.google.com/search?q=%22RTL+Fu%C3%9Fball%22+RTL+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "ZDF",
+          "channel_color": "amber",
+          "program": "heute journal",
+          "program_fr": null,
+          "viewers": 2551000,
+          "share": 12.3,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://www.google.com/search?q=%22heute+journal%22+ZDF+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Donna Leon - Das goldene Ei",
+          "program_fr": null,
+          "viewers": 2023000,
+          "share": 12.0,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Donna+Leon%22+Autre+cha%C3%AEne+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-02T08:14:39.995180Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "Le journal d'information de Das Erste, « Tagesschau », s'impose à nouveau en tête des audiences du prime time avec 5,27 millions de téléspectateurs et 23,2% de part de marché. Cette performance est légèrement inférieure à celle de la veille (4,98 M, 22,6%), mais confirme la domination structurelle de la chaîne publique sur cette case horaire, ayant mené six des sept soirées de la semaine. La série « Die Kanzlei » sur une chaîne concurrente s'adjuge la deuxième place, témoignant d'une résistance face aux programmes d'information de service public. La rencontre de football diffusée par RTL, bien que générant 3,70 millions de téléspectateurs, se positionne en deçà des meilleures audiences de divertissement de la semaine, comme le « Polizeiruf 110 » de Das Erste qui avait réuni 6,52 millions de personnes le 29 novembre. Le ZDF, avec son journal « heute journal », enregistre une audience de 2,55 millions, se plaçant derrière les offres de divertissement et sportives.",
+      "commentary_date": "2026-12-01"
     }
   },
-  "last_updated": "2026-12-02T06:48:40.396293Z"
+  "last_updated": "2026-12-02T08:14:47.937213Z"
 }
