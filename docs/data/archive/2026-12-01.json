@@ -9,7 +9,7 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-02T08:14:46.318686Z",
+      "scraped_at": "2026-12-02T11:13:30.406404Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
@@ -60,7 +60,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "sport",
           "category_emoji": "⚽",
-          "wikipedia_url": "https://www.google.com/search?q=%22RTL+Fu%C3%9Fball%22+RTL+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Bundesliga"
         },
         {
           "rank": 4,
@@ -73,7 +73,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://www.google.com/search?q=%22heute+journal%22+ZDF+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Heute-journal"
         },
         {
           "rank": 5,
@@ -86,15 +86,189 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Donna+Leon%22+Autre+cha%C3%AEne+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Donna_Leon"
         }
       ],
-      "scraped_at": "2026-12-02T08:14:39.995180Z",
+      "scraped_at": "2026-12-02T11:13:21.921205Z",
       "status": "ok",
       "error": null,
       "commentary": "Le journal d'information de Das Erste, « Tagesschau », s'impose à nouveau en tête des audiences du prime time avec 5,27 millions de téléspectateurs et 23,2% de part de marché. Cette performance est légèrement inférieure à celle de la veille (4,98 M, 22,6%), mais confirme la domination structurelle de la chaîne publique sur cette case horaire, ayant mené six des sept soirées de la semaine. La série « Die Kanzlei » sur une chaîne concurrente s'adjuge la deuxième place, témoignant d'une résistance face aux programmes d'information de service public. La rencontre de football diffusée par RTL, bien que générant 3,70 millions de téléspectateurs, se positionne en deçà des meilleures audiences de divertissement de la semaine, comme le « Polizeiruf 110 » de Das Erste qui avait réuni 6,52 millions de personnes le 29 novembre. Le ZDF, avec son journal « heute journal », enregistre une audience de 2,55 millions, se plaçant derrière les offres de divertissement et sportives.",
       "commentary_date": "2026-12-01"
+    },
+    "FR": {
+      "country_code": "FR",
+      "country_name": "France",
+      "flag": "🇫🇷",
+      "date": "2026-12-01",
+      "source_name": "Ozap · Puremédias",
+      "source_url": "https://www.ozap.com/tag/audiences_t14",
+      "entries": [],
+      "scraped_at": "2026-12-02T11:13:18.490064Z",
+      "status": "failed",
+      "error": "Aucun article 'soirée' trouvé sur la page de listing",
+      "commentary": "Le classement du prime time du 29 novembre voit TF1, avec 2,56 millions de téléspectateurs pour \"Oppenheimer\", se positionner en tête des chaînes privées, mais derrière France 3 et sa fiction \"Saint-Pierre \\ Le couperet est tombé\" qui rassemble 2,64 millions de personnes. France 2, avec 2,51 millions de spectateurs pour \"L'amour ouf\", confirme la solidité de ses fictions dans cette case horaire. Comparé à la semaine précédente, où France 3 avait déjà mené trois soirées, cette tendance se maintient, témoignant d'une stratégie payante de la chaîne publique dans la concurrence du dimanche soir. La fiction semble ainsi s'imposer face au cinéma, comme le montre la performance de M6 avec \"Capital\" qui, avec 1,75 million de téléspectateurs, reste sous la barre des 15% de part de marché. La fragmentation des audiences, accentuée par la TNT, continue de structurer le marché, rendant les performances des grandes généralistes d'autant plus scrutées.",
+      "commentary_date": "2026-11-29"
+    },
+    "ES": {
+      "country_code": "ES",
+      "country_name": "Espagne",
+      "flag": "🇪🇸",
+      "date": "2026-12-01",
+      "source_name": "Barlovento Comunicación",
+      "source_url": "https://barloventocomunicacion.es/audiencias-tv-ayer/",
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "Antena 3",
+          "channel_color": "amber",
+          "program": "El Hormiguero (Pablo Chiapella y Salva Reina)",
+          "program_fr": null,
+          "viewers": 1896000,
+          "share": 15.5,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-01-de-diciembre-2026/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://en.wikipedia.org/wiki/2018_in_Spanish_television"
+        },
+        {
+          "rank": 2,
+          "channel": "Cuatro",
+          "channel_color": "purple",
+          "program": "Horizonte",
+          "program_fr": null,
+          "viewers": 1436000,
+          "share": 11.5,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-01-de-diciembre-2026/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Horizonte%2C_Cear%C3%A1"
+        },
+        {
+          "rank": 3,
+          "channel": "La 1",
+          "channel_color": "red",
+          "program": "La Revuelta (Marc,Bru & Ruben)",
+          "program_fr": null,
+          "viewers": 1272000,
+          "share": 10.4,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-01-de-diciembre-2026/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22La+Revuelta+%28Marc%2CBru+%26+Ruben%29%22+La+1+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "Telecinco",
+          "channel_color": "blue",
+          "program": "First Dates",
+          "program_fr": "First Dates",
+          "viewers": 869000,
+          "share": 7.0,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-01-de-diciembre-2026/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "La Sexta",
+          "channel_color": "green",
+          "program": "El Intermedio",
+          "program_fr": null,
+          "viewers": 866000,
+          "share": 6.8,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-01-de-diciembre-2026/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://www.google.com/search?q=%22El+Intermedio%22+La+Sexta+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-02T11:13:25.169287Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "Antena 3 confirme sa position dominante en tête du prime time, avec « El Hormiguero » qui réalise 15.5% de part de marché, un score supérieur à ses performances des deux soirées précédentes (12.9% et 14.2%). La chaîne maintient sa suprématie sur cinq des sept soirées de la semaine écoulée. La 1, avec « La Revuelta », se positionne en troisième position, mais sa performance de 10.4% est inférieure à celle enregistrée la veille (14.5%). La case d'information « Horizonte » sur Cuatro se maintient à un niveau élevé, atteignant 11.5% de PDM, témoignant d'une stratégie de contre-programmation efficace face aux offres de divertissement des généralistes. Telecinco, avec « First Dates », peine à dépasser les 7.0% de part de marché, signe d'une difficulté à capter une audience significative dans cette case horaire. La Sexta, quant à elle, ferme le top 5 avec « El Intermedio », affichant 6.8% de PDM.",
+      "commentary_date": "2026-12-01"
+    },
+    "IT": {
+      "country_code": "IT",
+      "country_name": "Italie",
+      "flag": "🇮🇹",
+      "date": "2026-12-01",
+      "source_name": "Davide Maggio · Ascolti TV",
+      "source_url": "https://www.davidemaggio.it/ascolti-tv",
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "Canale 5",
+          "channel_color": "red",
+          "program": "Coppa Italia",
+          "program_fr": null,
+          "viewers": 3112000,
+          "share": 16.0,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-martedi-1-dicembre-2026",
+          "category": "sport",
+          "category_emoji": "⚽",
+          "wikipedia_url": "https://www.google.com/search?q=%22Coppa+Italia%22+Canale+5+ratings"
+        },
+        {
+          "rank": 2,
+          "channel": "Rai 1",
+          "channel_color": "blue",
+          "program": "Una Finestra Vista Lago",
+          "program_fr": null,
+          "viewers": 3060000,
+          "share": 18.1,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-martedi-1-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Una+Finestra+Vista+Lago%22+Rai+1+ratings"
+        },
+        {
+          "rank": 3,
+          "channel": "Italia 1",
+          "channel_color": "amber",
+          "program": "Mamma, ho perso l’aereo",
+          "program_fr": null,
+          "viewers": 1620000,
+          "share": 8.9,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-martedi-1-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Mamma%2C+ho+perso+l%E2%80%99aereo%22+Italia+1+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "La7",
+          "channel_color": "green",
+          "program": "DiMartedì",
+          "program_fr": null,
+          "viewers": 1349000,
+          "share": 8.6,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-martedi-1-dicembre-2026",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://www.google.com/search?q=%22DiMarted%C3%AC%22+La7+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "Rai 2",
+          "channel_color": "teal",
+          "program": "Belve",
+          "program_fr": null,
+          "viewers": 1328000,
+          "share": 9.3,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-martedi-1-dicembre-2026",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22Belve%22+Rai+2+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-02T11:13:29.100408Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "La soirée du 1er décembre voit la fiction de Rai 1, « Una Finestra Vista Lago », s'incliner de peu face à la retransmission de la « Coppa Italia » sur Canale 5, qui rassemble 3,11 millions de téléspectateurs et 16,0% de part de marché. La chaîne publique Rai 1, leader sur la semaine avec 5 soirées dans le trio de tête, enregistre ici 3,06 millions de spectateurs pour sa série, un chiffre légèrement supérieur à celui de la semaine précédente (2,88 M, 17.3%). La contre-programmation de Canale 5, qui mise sur le sport en direct, semble porter ses fruits face aux offres plus linéaires des généralistes. Italia 1 et La7 se disputent la quatrième place, avec des scores inférieurs à 1,5 million de téléspectateurs, témoignant d'une fragmentation des audiences sur les chaînes secondaires. Le divertissement de Rai 2, « Belve », affiche une PDM de 9,3%, en retrait par rapport à ses performances antérieures.",
+      "commentary_date": "2026-12-01"
     }
   },
-  "last_updated": "2026-12-02T08:14:47.937213Z"
+  "last_updated": "2026-12-02T11:13:39.666030Z"
 }
