@@ -75,7 +75,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Ralf%2C+der+Bauernreporter+Folge+4%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-02T04:44:11.708996Z",
+      "scraped_at": "2026-12-02T06:48:35.904163Z",
       "status": "ok",
       "error": null,
       "commentary": "Le journal \"Tagesschau\" de Das Erste s'affirme comme un pilier de la case 20h15, réunissant 4,98 millions de téléspectateurs, soit 22,6% de part de marché. Cette performance est en ligne avec les chiffres de la semaine précédente, oscillant entre 4,21 et 5,28 millions de fidèles. La chaîne publique ZDF, avec son \"heute journal\", se positionne en retrait, attirant 3,13 millions de personnes (15,9% PDM), une audience inférieure à celle de la semaine passée. RTL, sur un registre plus divertissant avec \"Bauer sucht Frau\", capte 3,25 millions de téléspectateurs (15,4% PDM), marquant une légère progression par rapport à l'épisode précédent. La lutte pour la deuxième place du prime time s'intensifie, opposant les fictions des chaînes publiques et privées, comme en témoigne la présence de deux programmes non identifiés dans le top 5. La domination des chaînes publiques sur les audiences du soir demeure une constante, bien que la compétition pour la première partie de soirée reste vive.",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
         }
       ],
-      "scraped_at": "2026-12-02T04:44:13.056605Z",
+      "scraped_at": "2026-12-02T06:48:36.732866Z",
       "status": "ok",
       "error": null,
       "commentary": "Le divertissement « La Revuelta » sur La 1 s'impose en tête des audiences du 30 novembre avec 1,83 million de téléspectateurs et 14,5% de part de marché, devançant de peu « El Hormiguero » sur Antena 3 (1,80 M, 14,2%). Cette performance marque un retour en force pour la chaîne publique, qui avait dominé la semaine précédente grâce à des débats politiques exceptionnels atteignant plus de 3 millions de curieux. La tension concurrentielle se joue donc désormais entre le divertissement de La 1 et le programme d'access d'Antena 3, désormais diffusé en prime time, dans une case traditionnellement occupée par des formats plus longs. Cuatro, avec son magazine d'information « Horizonte », se maintient solidement en troisième position, signe d'une fidélisation de son public sur ce créneau. Les autres chaînes généralistes, Telecinco et La Sexta, peinent à rivaliser sur ce créneau, leurs offres de divertissement et d'information attirant des audiences plus confidentielles.",
@@ -169,7 +169,7 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-02T04:44:17.714562Z",
+      "scraped_at": "2026-12-02T06:48:40.394935Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22P2%22+La7+ratings"
         }
       ],
-      "scraped_at": "2026-12-02T04:44:16.439013Z",
+      "scraped_at": "2026-12-02T06:48:39.277260Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 30 novembre confirme la domination de Rai 1 sur la case du prime time, avec 3,84 millions de téléspectateurs et 23,1% de part de marché pour sa fiction « La Famiglia Panini ». Ce score se situe dans la lignée de ses performances de la semaine, le plaçant en tête cinq soirées sur sept. La chaîne publique maintient ainsi son leadership face à Canale 5, dont le divertissement « Grande Fratello Vip » rassemble 2,16 millions de fidèles (20,9% PDM), un résultat stable par rapport à la semaine précédente. La lutte pour la deuxième place du prime time reste ainsi un enjeu entre les deux locomotives du marché audiovisuel italien, Rai et Mediaset. Rai 3 et La7 se positionnent sur des niches plus restreintes, avec des scores respectifs de 1,14 million (8,0% PDM) et 787 000 téléspectateurs (4,4% PDM).",
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/L%27Homme_de_la_plaine"
         }
       ],
-      "scraped_at": "2026-12-02T04:44:07.803491Z",
+      "scraped_at": "2026-12-02T06:48:32.165055Z",
       "status": "ok",
       "error": null,
       "commentary": "Le classement du prime time du 29 novembre voit TF1, avec 2,56 millions de téléspectateurs pour \"Oppenheimer\", se positionner en tête des chaînes privées, mais derrière France 3 et sa fiction \"Saint-Pierre \\ Le couperet est tombé\" qui rassemble 2,64 millions de personnes. France 2, avec 2,51 millions de spectateurs pour \"L'amour ouf\", confirme la solidité de ses fictions dans cette case horaire. Comparé à la semaine précédente, où France 3 avait déjà mené trois soirées, cette tendance se maintient, témoignant d'une stratégie payante de la chaîne publique dans la concurrence du dimanche soir. La fiction semble ainsi s'imposer face au cinéma, comme le montre la performance de M6 avec \"Capital\" qui, avec 1,75 million de téléspectateurs, reste sous la barre des 15% de part de marché. La fragmentation des audiences, accentuée par la TNT, continue de structurer le marché, rendant les performances des grandes généralistes d'autant plus scrutées.",
       "commentary_date": "2026-11-29"
     }
   },
-  "last_updated": "2026-12-02T04:44:17.716123Z"
+  "last_updated": "2026-12-02T06:48:40.396833Z"
 }
