@@ -75,7 +75,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22heute+journal%22+ZDF+ratings"
         }
       ],
-      "scraped_at": "2026-12-03T15:15:18.494431Z",
+      "scraped_at": "2026-12-03T16:36:36.157335Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 2 décembre 2026, la « Tagesschau » de Das Erste se place en tête des audiences de prime time avec 4,68 millions de téléspectateurs, soit 21,3% de part de marché. Cette performance la positionne légèrement en retrait par rapport à ses scores des jours précédents, où elle atteignait régulièrement plus de 5 millions de fidèles. La rencontre de football de la DFB-Pokal sur une autre chaîne capte une audience très proche, témoignant d'une tension concurrentielle forte sur ce créneau. Sur RTL, « Bauer sucht Frau » enregistre 3,15 millions de téléspectateurs, un chiffre stable par rapport à la semaine précédente. La fiction de ZDF « Der Kommissar und der See » se maintient également dans une fourchette d'audience familière. L'information de ZDF, avec le « heute journal », clôt ce top 5 avec 2,23 millions de spectateurs.",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://en.wikipedia.org/wiki/First_Dates"
         }
       ],
-      "scraped_at": "2026-12-03T15:15:20.262038Z",
+      "scraped_at": "2026-12-03T16:36:37.212770Z",
       "status": "ok",
       "error": null,
       "commentary": "Antena 3 s'affirme comme leader du prime sur la semaine écoulée, remportant cinq des sept soirées. Le 2 décembre, son divertissement \"El Hormiguero\" enregistre 2,25 millions de téléspectateurs et 17,3% de part de marché, dépassant nettement les performances des jours précédents, à l'exception des soirées électorales. La chaîne publique La 1, avec \"La Revuelta\", se positionne en troisième place avec 1,26 million de curieux (9,9% PDM), une audience en retrait par rapport à son score du 1er décembre (1,27 M, 10,4%). La chaîne DAZN LaLiga, diffusant le match de football entre Barcelone et l'Atlético de Madrid, parvient à se hisser en deuxième position, témoignant de l'attractivité du sport en direct dans cette case horaire. La chaîne Cuatro, avec son programme d'information \"Horizonte\", maintient une présence solide en quatrième position, avec 1,24 million de téléspectateurs et 9,6% de PDM.",
@@ -169,7 +169,7 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-03T15:15:24.073837Z",
+      "scraped_at": "2026-12-03T16:36:40.903249Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
@@ -220,7 +220,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-2-dicembre-2026",
           "category": "sport",
           "category_emoji": "⚽",
-          "wikipedia_url": "https://www.google.com/search?q=%22Coppa+Italia%22+Italia+1+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Coppa_Italia"
         },
         {
           "rank": 4,
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Chi+l%E2%80%99ha+Visto%3F%22+Rai+3+ratings"
         }
       ],
-      "scraped_at": "2026-12-03T15:15:22.941590Z",
+      "scraped_at": "2026-12-03T16:36:39.751484Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 2 décembre voit Rai 1 reprendre la tête du prime time avec 18,9% de part de marché grâce à « Meravigliosamente », creusant un écart de 6,3 points sur Canale 5 et sa fiction « Viola come il Mare » (12,6%). Cette performance contraste avec le 1er décembre où la compétition s'était jouée sur une différence de seulement 0,1 point entre les deux chaînes principales. La présence de la Coppa Italia sur Italia 1, qui rassemble 1,56 million de téléspectateurs, témoigne de la capacité du sport à capter une audience significative, bien que moins puissante que les offres des deux grands réseaux privés et publics. Sur la semaine écoulée, Rai 1 a mené quatre fois sur sept, confirmant sa position de leader historique face à la stratégie de Canale 5 qui alterne divertissement et fictions pour se positionner sur les cases où Rai 1 est moins offensif. La chaîne La7, avec « Una Giornata Particolare », se maintient dans sa niche, affichant une audience stable par rapport à la semaine précédente.",
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/L%27Amant_double"
         }
       ],
-      "scraped_at": "2026-12-03T15:15:15.039823Z",
+      "scraped_at": "2026-12-03T16:36:33.001341Z",
       "status": "ok",
       "error": null,
       "commentary": "France 2 s'impose ce jeudi 2 décembre avec la fiction « Capitaine Marleau » qui rassemble 3,64 millions de téléspectateurs, captant 22,4% de part de marché. Ce score la place nettement devant « La France a un incroyable talent » sur M6, qui enregistre 2,47 millions de fidèles et 14,2% de PDA. Par rapport à la semaine précédente, où « Astrid et Raphaëlle » sur la même chaîne avait déjà signé une performance solide à 3,53 millions (20,9%), France 2 confirme sa capacité à dominer la case du prime time avec ses séries phares. TF1, avec « Esprits criminels », peine à dépasser le million et demi de téléspectateurs (1,70 M, 9,8%), un chiffre inférieur à celui de la semaine du 25 novembre (1,84 M, 10,5%). France 3, qui avait mené le classement lors de plusieurs soirées précédentes grâce à ses fictions de genre, se retrouve ici quatrième avec « Des racines et des ailes » (1,61 M, 10,2%).",
       "commentary_date": "2026-12-02"
     }
   },
-  "last_updated": "2026-12-03T15:15:24.077541Z"
+  "last_updated": "2026-12-03T16:36:40.905182Z"
 }
