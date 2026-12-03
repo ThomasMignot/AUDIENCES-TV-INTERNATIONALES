@@ -75,7 +75,7 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/L%27Amant_double"
         }
       ],
-      "scraped_at": "2026-12-03T09:12:44.634581Z",
+      "scraped_at": "2026-12-03T11:24:01.292928Z",
       "status": "ok",
       "error": null,
       "commentary": "France 2 s'impose ce jeudi 2 décembre avec la fiction « Capitaine Marleau » qui rassemble 3,64 millions de téléspectateurs, captant 22,4% de part de marché. Ce score la place nettement devant « La France a un incroyable talent » sur M6, qui enregistre 2,47 millions de fidèles et 14,2% de PDA. Par rapport à la semaine précédente, où « Astrid et Raphaëlle » sur la même chaîne avait déjà signé une performance solide à 3,53 millions (20,9%), France 2 confirme sa capacité à dominer la case du prime time avec ses séries phares. TF1, avec « Esprits criminels », peine à dépasser le million et demi de téléspectateurs (1,70 M, 9,8%), un chiffre inférieur à celui de la semaine du 25 novembre (1,84 M, 10,5%). France 3, qui avait mené le classement lors de plusieurs soirées précédentes grâce à ses fictions de genre, se retrouve ici quatrième avec « Des racines et des ailes » (1,61 M, 10,2%).",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22heute+journal%22+ZDF+ratings"
         }
       ],
-      "scraped_at": "2026-12-03T09:12:48.707361Z",
+      "scraped_at": "2026-12-03T11:24:06.146091Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 2 décembre 2026, la « Tagesschau » de Das Erste se place en tête des audiences de prime time avec 4,68 millions de téléspectateurs, soit 21,3% de part de marché. Cette performance la positionne légèrement en retrait par rapport à ses scores des jours précédents, où elle atteignait régulièrement plus de 5 millions de fidèles. La rencontre de football de la DFB-Pokal sur une autre chaîne capte une audience très proche, témoignant d'une tension concurrentielle forte sur ce créneau. Sur RTL, « Bauer sucht Frau » enregistre 3,15 millions de téléspectateurs, un chiffre stable par rapport à la semaine précédente. La fiction de ZDF « Der Kommissar und der See » se maintient également dans une fourchette d'audience familière. L'information de ZDF, avec le « heute journal », clôt ce top 5 avec 2,23 millions de spectateurs.",
@@ -232,10 +232,10 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-02-de-diciembre-2026/",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/First_Dates"
         }
       ],
-      "scraped_at": "2026-12-03T09:12:49.938220Z",
+      "scraped_at": "2026-12-03T11:24:08.156876Z",
       "status": "ok",
       "error": null,
       "commentary": "Antena 3 s'affirme comme leader du prime sur la semaine écoulée, remportant cinq des sept soirées. Le 2 décembre, son divertissement \"El Hormiguero\" enregistre 2,25 millions de téléspectateurs et 17,3% de part de marché, dépassant nettement les performances des jours précédents, à l'exception des soirées électorales. La chaîne publique La 1, avec \"La Revuelta\", se positionne en troisième place avec 1,26 million de curieux (9,9% PDM), une audience en retrait par rapport à son score du 1er décembre (1,27 M, 10,4%). La chaîne DAZN LaLiga, diffusant le match de football entre Barcelone et l'Atlético de Madrid, parvient à se hisser en deuxième position, témoignant de l'attractivité du sport en direct dans cette case horaire. La chaîne Cuatro, avec son programme d'information \"Horizonte\", maintient une présence solide en quatrième position, avec 1,24 million de téléspectateurs et 9,6% de PDM.",
@@ -248,12 +248,78 @@
       "date": "2026-12-02",
       "source_name": "Davide Maggio · Ascolti TV",
       "source_url": "https://www.davidemaggio.it/ascolti-tv",
-      "entries": [],
-      "scraped_at": "2026-12-03T09:12:52.327874Z",
-      "status": "failed",
-      "error": "Aucune entrée extraite (ni bloc structuré, ni paragraphe)",
-      "commentary": "La soirée du 1er décembre voit la fiction de Rai 1, « Una Finestra Vista Lago », s'incliner de peu face à la retransmission de la « Coppa Italia » sur Canale 5, qui rassemble 3,11 millions de téléspectateurs et 16,0% de part de marché. La chaîne publique Rai 1, leader sur la semaine avec 5 soirées dans le trio de tête, enregistre ici 3,06 millions de spectateurs pour sa série, un chiffre légèrement supérieur à celui de la semaine précédente (2,88 M, 17.3%). La contre-programmation de Canale 5, qui mise sur le sport en direct, semble porter ses fruits face aux offres plus linéaires des généralistes. Italia 1 et La7 se disputent la quatrième place, avec des scores inférieurs à 1,5 million de téléspectateurs, témoignant d'une fragmentation des audiences sur les chaînes secondaires. Le divertissement de Rai 2, « Belve », affiche une PDM de 9,3%, en retrait par rapport à ses performances antérieures.",
-      "commentary_date": "2026-12-01"
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "Rai 1",
+          "channel_color": "blue",
+          "program": "Meravigliosamente",
+          "program_fr": null,
+          "viewers": 2564000,
+          "share": 18.9,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-2-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Meravigliosamente%22+Rai+1+ratings"
+        },
+        {
+          "rank": 2,
+          "channel": "Canale 5",
+          "channel_color": "red",
+          "program": "Viola come il Mare",
+          "program_fr": null,
+          "viewers": 1817000,
+          "share": 12.6,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-2-dicembre-2026",
+          "category": "fiction",
+          "category_emoji": "🎬",
+          "wikipedia_url": "https://www.google.com/search?q=%22Viola+come+il+Mare%22+Canale+5+ratings"
+        },
+        {
+          "rank": 3,
+          "channel": "Italia 1",
+          "channel_color": "amber",
+          "program": "Coppa Italia",
+          "program_fr": null,
+          "viewers": 1565000,
+          "share": 8.4,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-2-dicembre-2026",
+          "category": "sport",
+          "category_emoji": "⚽",
+          "wikipedia_url": "https://www.google.com/search?q=%22Coppa+Italia%22+Italia+1+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "La7",
+          "channel_color": "green",
+          "program": "Una Giornata Particolare",
+          "program_fr": null,
+          "viewers": 1261000,
+          "share": 7.9,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-2-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Una+Giornata+Particolare%22+La7+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "Rai 3",
+          "channel_color": "coral",
+          "program": "Chi l’ha Visto?",
+          "program_fr": null,
+          "viewers": 1087000,
+          "share": 7.4,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-2-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Chi+l%E2%80%99ha+Visto%3F%22+Rai+3+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-03T11:24:13.197538Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "La soirée du 2 décembre voit Rai 1 reprendre la tête du prime time avec 18,9% de part de marché grâce à « Meravigliosamente », creusant un écart de 6,3 points sur Canale 5 et sa fiction « Viola come il Mare » (12,6%). Cette performance contraste avec le 1er décembre où la compétition s'était jouée sur une différence de seulement 0,1 point entre les deux chaînes principales. La présence de la Coppa Italia sur Italia 1, qui rassemble 1,56 million de téléspectateurs, témoigne de la capacité du sport à capter une audience significative, bien que moins puissante que les offres des deux grands réseaux privés et publics. Sur la semaine écoulée, Rai 1 a mené quatre fois sur sept, confirmant sa position de leader historique face à la stratégie de Canale 5 qui alterne divertissement et fictions pour se positionner sur les cases où Rai 1 est moins offensif. La chaîne La7, avec « Una Giornata Particolare », se maintient dans sa niche, affichant une audience stable par rapport à la semaine précédente.",
+      "commentary_date": "2026-12-02"
     },
     "NL": {
       "country_code": "NL",
@@ -263,12 +329,12 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-03T09:12:53.569851Z",
+      "scraped_at": "2026-12-03T11:24:14.564622Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     }
   },
-  "last_updated": "2026-12-03T09:13:00.344422Z"
+  "last_updated": "2026-12-03T11:24:16.185328Z"
 }
