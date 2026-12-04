@@ -75,7 +75,7 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Souffl%C3%A9"
         }
       ],
-      "scraped_at": "2026-12-04T19:26:31.769196Z",
+      "scraped_at": "2026-12-04T21:07:10.235961Z",
       "status": "ok",
       "error": null,
       "commentary": "La fiction de France 3, « Tandem », s'adjuge la première place du prime time ce vendredi 3 décembre avec 2,66 millions de téléspectateurs et 17,0% de part d'audience. Ce score la positionne devant le divertissement de M6, « Le Meilleur Pâtissier », qui réunit 1,68 million de personnes (10,2% PDM). La chaîne publique devance ainsi les deux principales chaînes privées, TF1 et M6, dans cette case stratégique. Comparé aux précédentes soirées, le leadership de France 3 est une nouveauté, contrastant avec la domination de France 2 sur quatre des sept derniers jours référencés, notamment avec « Capitaine Marleau » qui avait atteint 3,64 millions de téléspectateurs le 2 décembre. La performance de France 3 illustre la capacité des fictions françaises à fédérer un large public, même face à des programmes d'access plus établis. Le documentaire de France 5, « Le Souffle de la Terre », clôt le top 5 avec 688 000 curieux (4,3% PDM).",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%222026%21+Menschen%2C+Bilder%2C+Emotionen+F%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-04T19:26:38.112521Z",
+      "scraped_at": "2026-12-04T21:07:18.236673Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 3 décembre voit un film de genre, « Steirerbiest », s'imposer en tête des audiences avec 5,84 millions de téléspectateurs et 27,2% de part de marché, devançant le journal de 20h de Das Erste (4,67 millions, 22,2%). Cette performance du film, diffusé sur une chaîne non identifiée, se situe au-dessus des meilleures audiences enregistrées sur la semaine écoulée, à l'exception du « Polizeiruf 110 » du 29 novembre (6,52 millions). La lutte pour la première place du prime time de la semaine oppose principalement Das Erste, qui a mené 6 soirées sur 7, à des offres concurrentes plus ponctuelles mais capables de mobiliser un large public, comme le montre cette première place inattendue. La présence des journaux télévisés de Das Erste et ZDF dans le top 5 illustre la persistance de leur rôle de référence, notamment auprès des publics plus âgés, face à des divertissements ou des fictions événementielles.",
@@ -235,7 +235,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22El+Intermedio%22+La+Sexta+ratings"
         }
       ],
-      "scraped_at": "2026-12-04T19:26:40.352950Z",
+      "scraped_at": "2026-12-04T21:07:20.378044Z",
       "status": "ok",
       "error": null,
       "commentary": "Antena 3 confirme sa domination du prime time hebdomadaire avec cinq victoires sur sept soirées, consolidant sa position face à ses concurrents. Ce dimanche 3 décembre, « El Hormiguero » enregistre 2,00 millions de téléspectateurs et 16,5% de part de marché, un score en légère hausse par rapport à la moyenne des trois dernières semaines, démontrant la solidité de son access. La chaîne publique La 1, avec « La Revuelta », se positionne en deuxième place avec 1,46 million de curieux (12,1%), une performance en retrait par rapport à son pic du 26 novembre lors du débat électoral. La chaîne Cuatro tire son épingle du jeu avec son magazine d'information « Horizonte:Avance » qui capte 1,38 million de fidèles (11,1%), une audience notable dans une case souvent disputée. Telecinco, dont le programme phare est le divertissement, voit son offre « Gh Vip:Expres » atteindre 869 000 téléspectateurs (7,2%), témoignant d'une lutte concurrentielle accrue pour capter l'attention du public en soirée.",
@@ -315,7 +315,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Splendida+Cornice%22+Rai+3+ratings"
         }
       ],
-      "scraped_at": "2026-12-04T19:26:44.916304Z",
+      "scraped_at": "2026-12-04T21:07:24.325769Z",
       "status": "ok",
       "error": null,
       "commentary": "Le film « Una Piccola Formalità » sur Rai 1 enregistre 2,62 millions de téléspectateurs, soit 15,8% de part de marché, s'adjugeant la tête des audiences du prime time. Cette performance contraste avec les chiffres de la semaine précédente où la chaîne publique dominait plus nettement, notamment avec « Doc » le 26 novembre (4,35 M, 26,2%). La présence de la « Coppa Italia » sur Italia 1, attirant 2,44 millions de personnes (12,5% PDM), témoigne de la capacité du sport à mobiliser un public significatif, bien que légèrement en retrait par rapport à la finale de la « Coppa Italia » diffusée le 1er décembre (3,11 M, 16,0% sur Canale 5). La fiction turque « Tutto per la mia Famiglia » sur Canale 5 se positionne en troisième place avec 1,71 million de téléspectateurs (11,4% PDM), un score stable par rapport à sa précédente diffusion le 26 novembre (1,69 M, 11,2%). La fragmentation des audiences se confirme, avec des programmes de niche sur Rai 2 et Rai 3 ne dépassant pas le million de téléspectateurs.",
@@ -329,12 +329,12 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-04T19:26:46.226042Z",
+      "scraped_at": "2026-12-04T21:07:54.716194Z",
       "status": "failed",
-      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
+      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7a78d3d76b10>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     }
   },
-  "last_updated": "2026-12-04T19:26:46.227396Z"
+  "last_updated": "2026-12-04T21:07:54.716491Z"
 }
