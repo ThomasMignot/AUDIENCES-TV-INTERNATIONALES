@@ -62,7 +62,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Mord+im+Revier%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-06T20:50:53.449334Z",
+      "scraped_at": "2026-12-06T21:53:52.527587Z",
       "status": "partial",
       "error": null,
       "commentary": "Le prime time du 5 décembre 2026 en Allemagne voit une chaîne non identifiée s'arroger la tête des audiences avec « Wetten, dass..? », attirant 9,77 millions de téléspectateurs et 42,3% de part de marché. Le journal de Das Erste, « Tagesschau », se positionne en deuxième place avec 5,28 millions de fidèles (26,0% PDM), un chiffre stable par rapport à la semaine précédente. La fiction policière, représentée par « Mord im Revier », occupe la troisième et quatrième position, témoignant de l'attrait persistant pour ce genre, particulièrement auprès d'un public potentiellement plus âgé, segment traditionnel des chaînes publiques. Bien que Das Erste ait mené le classement sur six des sept soirées précédentes, ce résultat démontre la capacité des programmes événementiels sur des chaînes non publiques à capter une audience massive. La prédominance des chaînes publiques sur la semaine, avec Das Erste en tête, s'inscrit dans la dynamique historique du marché allemand, mais la performance de ce samedi illustre une possible tension concurrentielle accrue lors d'événements spéciaux.",
@@ -142,7 +142,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Equipo+de+Investigacion+%28el+Misterio+de+los+99+Centimos%29%22+La+Sexta+ratings"
         }
       ],
-      "scraped_at": "2026-12-06T20:50:54.977355Z",
+      "scraped_at": "2026-12-06T21:53:53.256467Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 4 décembre voit Cuatro s'adjuger le leadership du prime time avec 8.9% de part de marché, une performance notable pour la chaîne d'information « Horizonte », qui se classe devant Antena 3 et son divertissement « La Voz:a Punto de Empezar ». Cette position de tête contraste avec la domination d'Antena 3 sur la semaine, qui a remporté six des sept soirées précédentes, notamment grâce à la puissance de son access « El Hormiguero ». La 1, de son côté, se maintient dans le top 5 avec 7.7% de PDM, témoignant d'une remontée progressive dans le paysage audiovisuel espagnol. Telecinco, bien que troisième en nombre de téléspectateurs avec 888 000, affiche la meilleure part de marché de la soirée à 14.2%, signalant une fidélité de son public sur ce créneau. La Sexta ferme la marche avec 6.1% de PDM pour son magazine d'investigation.",
@@ -156,9 +156,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-06T20:51:29.567773Z",
+      "scraped_at": "2026-12-06T21:53:57.131645Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x77487df77810>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -236,7 +236,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Il+cacciatore+e+la+regina+di+ghiaccio%22+Italia+1+ratings"
         }
       ],
-      "scraped_at": "2026-12-06T20:50:59.169592Z",
+      "scraped_at": "2026-12-06T21:53:55.867513Z",
       "status": "ok",
       "error": null,
       "commentary": "Le divertissement de Canale 5, « Tú Sí Que Vales », enregistre 3,55 millions de téléspectateurs et 24,5% de part de marché, se plaçant en tête des audiences du prime time du 5 décembre. Ce score est quasi stable par rapport à la semaine précédente, où le même programme avait réuni 3,56 millions de personnes (24,2% PDM). La chaîne publique Rai 1, avec son divertissement « Ballando con le Stelle », obtient 2,69 millions de téléspectateurs et 27,8% de part de marché, un résultat en légère hausse par rapport au 2,67 millions (26,8% PDM) de la semaine passée. La compétition entre Rai 1 et Canale 5, bien que le premier soit historiquement leader, se joue sur des formats de divertissement aux scores proches. La7, avec « In Altre Parole », confirme sa position de chaîne de niche avec 1,12 million de fidèles et 6,7% de PDM. Les autres chaînes généralistes, Rai 2 et Italia 1, peinent à dépasser le million de téléspectateurs avec leurs offres sportives et cinématographiques.",
@@ -316,12 +316,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9thon"
         }
       ],
-      "scraped_at": "2026-12-06T20:50:49.850889Z",
+      "scraped_at": "2026-12-06T21:53:49.386979Z",
       "status": "ok",
       "error": null,
       "commentary": "La fiction diffusée sur France 3, « Brigade du Fleuve », s'impose en tête des audiences de prime time ce 5 décembre avec 3,72 millions de téléspectateurs et 23,9% de part d'audience. Cette performance place la chaîne publique en tête des cinq soirées analysées, confirmant une tendance observée sur la semaine où France 3 a été leader trois fois. TF1, avec « Star Academy », enregistre 2,63 millions de curieux (17,4% PDM), une progression par rapport à la semaine précédente, mais reste distancée par la fiction de France 3. La stratégie de France 3 semble payer en occupant la case du lundi avec une offre de fiction qui réunit un public large, notamment sur les téléspectateurs plus âgés. M6, avec 969 000 téléspectateurs (6,0% PDM) pour « NCIS », et France 2, avec 749 000 (8,3% PDM) pour le Téléthon, se retrouvent reléguées en bas du classement des grandes chaînes gratuites.",
       "commentary_date": "2026-12-05"
     }
   },
-  "last_updated": "2026-12-06T20:51:29.569526Z"
+  "last_updated": "2026-12-06T21:53:57.133711Z"
 }
