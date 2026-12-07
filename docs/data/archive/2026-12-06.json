@@ -75,7 +75,7 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/2M"
         }
       ],
-      "scraped_at": "2026-12-07T20:53:35.517726Z",
+      "scraped_at": "2026-12-07T22:45:50.074505Z",
       "status": "ok",
       "error": null,
       "commentary": "Ce 6 décembre, France 2 s'impose nettement en tête des audiences du prime time avec sa fiction « EN FANFARE » qui rassemble 4,35 millions de téléspectateurs, captant 25.4% de part de marché. Cette performance positionne la chaîne publique en tête, rompant la domination de France 3 sur les soirées de la semaine écoulée, où elle avait mené au classement trois fois sur cinq. La contre-programmation de TF1 avec le film « AVATAR : LA VOIE DE L'EAU » ne dépasse pas 1,88 million de curieux, une audience faible pour la première chaîne privée qui peine à rivaliser avec les offres de fiction des chaînes publiques. M6, avec son magazine d'information « ZONE INTERDITE », se maintient à un niveau d'audience plus modeste, témoignant de la difficulté des chaînes privées à percer face aux offres de flux et de fiction des groupes publics sur cette case horaire. La fragmentation de l'audience, accentuée par la TNT, rend les performances de Canal+ plus marginales, avec seulement 669 000 téléspectateurs pour « EMISSIONS CRYPTEES ».",
@@ -142,7 +142,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Ludwig%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-07T20:53:39.603335Z",
+      "scraped_at": "2026-12-07T22:45:55.213434Z",
       "status": "partial",
       "error": null,
       "commentary": "La diffusion du « Tatort: Lucys Geburtstag » sur Das Erste enregistre 8,33 millions de téléspectateurs et une part de marché de 33,1%, confirmant la puissance du format polar du dimanche soir sur la chaîne publique. Ce score dépasse significativement les performances observées lors des soirées précédentes de la semaine, où le « Tagesschau » de Das Erste atteignait une moyenne autour de 5 millions de spectateurs et 23% de PDM. Seul le divertissement « Wetten, dass..? » du samedi avait approché ce niveau d'audience, avec 9,77 millions de curieux. Le ZDF, avec son journal « heute journal / Wetter », se positionne en troisième place avec 3,68 millions de téléspectateurs, une audience stable par rapport à la semaine écoulée. La compétition pour la deuxième place reste ouverte, cette fois remportée par une autre chaîne avec 3,94 millions de téléspectateurs.",
@@ -222,7 +222,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Rocio+Durcal.la+Ranchera+Inesperada%22+La+2+ratings"
         }
       ],
-      "scraped_at": "2026-12-07T20:53:41.567232Z",
+      "scraped_at": "2026-12-07T22:45:57.385758Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 6 décembre, le prime time espagnol voit Antena 3 et La 1 se disputer la tête, avec 11.7% et 10.0% de part de marché respectivement. Cette performance d'Antena 3 sur \"El Secreto\" contraste avec la soirée électorale du 29 novembre, où la chaîne avait largement dominé avec 19.8% grâce à un programme d'analyse politique. La 1, quant à elle, retrouve des chiffres plus proches de sa moyenne hebdomadaire sur \"La Revuelta\" (1.2 à 1.8 million de téléspectateurs les jours précédents), loin des pics enregistrés lors de l'actualité politique. Telecinco, avec \"Gh Vip:Noche de Confesiones\", se positionne en troisième force, confirmant la difficulté de cette case face aux programmes plus établis. La chaîne semble peiner à reproduire les scores de \"¡De Viernes!\" qui avait atteint 14.2% le 4 décembre. La présence d'un film sur La 1 et d'une série sur Antena 3 illustre une stratégie de programmation classique, tandis que Cuatro et La 2 s'adressent à des niches avec des scores plus modestes.",
@@ -247,7 +247,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-domenica-6-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22La+Famiglia+Panini%22+Rai+1+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Serena_Rossi"
         },
         {
           "rank": 2,
@@ -260,7 +260,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-domenica-6-dicembre-2026",
           "category": "fiction",
           "category_emoji": "🎬",
-          "wikipedia_url": "https://www.google.com/search?q=%22Racconto+di+una+Notte%22+Canale+5+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Cristiana_Capotondi"
         },
         {
           "rank": 3,
@@ -273,7 +273,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-domenica-6-dicembre-2026",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://www.google.com/search?q=%22Che+Tempo+Che+Fa%22+Nove+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Che_tempo_che_fa"
         },
         {
           "rank": 4,
@@ -286,7 +286,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-domenica-6-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Il+Verdetto%22+Italia+1+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Disappearance_of_Denise_Pipitone"
         },
         {
           "rank": 5,
@@ -299,10 +299,10 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-domenica-6-dicembre-2026",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://www.google.com/search?q=%22Report%22+Rai+3+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Report"
         }
       ],
-      "scraped_at": "2026-12-07T20:53:45.421316Z",
+      "scraped_at": "2026-12-07T22:46:03.263882Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 6 décembre, Rai 1 confirme sa position de leader du prime time avec 3,17 millions de téléspectateurs et 21,4% de part d'audience pour sa fiction « La Famiglia Panini ». Cette performance contraste avec la soirée du 29 novembre où la chaîne publique avait rassemblé 3,55 millions de personnes devant la « Coppa Davis », mais se maintient au-dessus des 3 millions constatés le 1er décembre avec « Una Finestra Vista Lago ». Canale 5, avec « Racconto di una Notte », se positionne en deuxième place avec 1,85 million de téléspectateurs, un score stable par rapport à la semaine précédente, mais significativement en retrait par rapport aux chiffres de divertissement comme « Grande Fratello Vip » ou « Tú Sí Que Vales ». La chaîne Nove, avec « Che Tempo Che Fa », capte une audience de 1,69 million de téléspectateurs, marquant une légère progression par rapport au 1,68 million du 29 novembre, et s'affirme comme un challenger dans cette case horaire. La fragmentation des audiences se poursuit, avec des chaînes comme Italia 1 et Rai 3 réalisant des scores inférieurs au million de téléspectateurs pour leurs offres en première partie de soirée.",
@@ -316,12 +316,12 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-07T20:53:46.676485Z",
+      "scraped_at": "2026-12-07T22:46:04.864478Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     }
   },
-  "last_updated": "2026-12-07T20:53:56.585140Z"
+  "last_updated": "2026-12-07T22:46:04.865851Z"
 }
