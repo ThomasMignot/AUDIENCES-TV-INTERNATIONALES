@@ -46,10 +46,10 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://www.google.com/search?q=%22Bauer+sucht+Frau+Folge+10%22+RTL+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_German_films_of_the_2000s"
         }
       ],
-      "scraped_at": "2026-12-09T22:35:23.948926Z",
+      "scraped_at": "2026-12-09T23:59:50.975890Z",
       "status": "partial",
       "error": null,
       "commentary": "La soirée du 8 décembre voit le journal de 20h de Das Erste rassembler 4,39 millions de téléspectateurs, atteignant 19,4% de part de marché. Cette performance, bien qu'en retrait par rapport à la moyenne des sept derniers jours où le journal a cumulé 5 des 7 premières places du classement, confirme la domination de la chaîne publique en tête de case. La fiction de ZDF, « Die Rosenheim-Cops », se positionne en deuxième place avec 3,21 millions de spectateurs, tandis que le divertissement de RTL, « Bauer sucht Frau », enregistre 3 millions de téléspectateurs. La compétition pour le leadership du prime time reste ainsi structurée autour des offres des chaînes publiques, particulièrement auprès du public senior, face aux programmes de divertissement des groupes privés. L'absence d'un événement sportif majeur ou d'une fiction événementielle, fréquents ces derniers jours, explique le repli général des audiences par rapport aux pics observés, notamment les 9,77 millions de « Wetten, dass..? » le 5 décembre.",
@@ -63,7 +63,7 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-09T22:35:30.909757Z",
+      "scraped_at": "2026-12-09T23:59:56.971613Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
@@ -143,7 +143,7 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Fentanyl"
         }
       ],
-      "scraped_at": "2026-12-09T22:35:19.837577Z",
+      "scraped_at": "2026-12-09T23:59:47.125691Z",
       "status": "ok",
       "error": null,
       "commentary": "France 3 s'impose ce 8 décembre avec une fiction réunissant 3,21 millions de téléspectateurs, captant 18,4% de part d'audience. Cette performance la place nettement devant TF1 et France 2, qui proposent également des œuvres de fiction mais avec des scores respectifs de 1,71 million (12,1% PDM) et 1,69 million (10,0% PDM). La chaîne publique marque ainsi une rupture avec la dynamique de la semaine écoulée où France 2 dominait régulièrement les soirées, enregistrant par exemple 4,35 millions de spectateurs le 6 décembre. La fiction de France 3 semble bénéficier d'une bonne adéquation avec son public dans cette case du mardi, tandis que les offres de TF1 et France 2, bien que constituant des rendez-vous établis, peinent à réitérer les succès de leurs concurrents. Les chaînes de la TNT, par leur fragmentation, restent en retrait dans ce classement du prime time.",
@@ -168,7 +168,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-08-de-diciembre-2026/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0Hormiguero+%28Bego%C3%B1a+Vargas%29%22+Antena+3+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/El_Hormiguero"
         },
         {
           "rank": 2,
@@ -223,7 +223,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
         }
       ],
-      "scraped_at": "2026-12-09T22:35:25.917970Z",
+      "scraped_at": "2026-12-09T23:59:53.435657Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 8 décembre voit Antena 3 et Cuatro se disputer le leadership, avec respectivement 9.7% et 9.6% de part de marché sur le prime time. Ce résultat contraste avec les jours précédents où \"El Hormiguero\" sur Antena 3 dépassait régulièrement les 15% de PDM, témoignant d'une audience plus dispersée ce jour-là. La chaîne publique La 1, avec \"La Revuelta\", affiche 9.1% de PDM, une performance stable par rapport aux 10.4% du 1er décembre, mais inférieure aux pics atteints en début de semaine. La présence du football de la Ligue des Champions sur Movistar Liga de Campeones, avec 7.2% de PDM, confirme la capacité du sport à capter une audience significative, même en dehors des chaînes généralistes. \"First Dates\" sur Telecinco, avec 7.5% de PDM, se positionne en deçà des performances habituelles de ce type de divertissement sur la chaîne.",
@@ -303,12 +303,12 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Mamma%2C+ho+riperso+l%E2%80%99aereo%22+Italia+1+ratings"
         }
       ],
-      "scraped_at": "2026-12-09T22:35:29.709673Z",
+      "scraped_at": "2026-12-09T23:59:55.922527Z",
       "status": "ok",
       "error": null,
       "commentary": "Le prime time du 8 décembre 2026 voit Rai 1 reprendre sa position de leader avec le film « Una Finestra Vista Lago » et 2,51 millions de téléspectateurs, soit 15,6% de part de marché. Cette performance contraste avec les scores élevés enregistrés par Canale 5 les deux soirées précédentes, où des programmes comme « This is Me » avaient dépassé les 3,5 millions de fidèles. La fiction de Canale 5, « Viola come il Mare », se positionne en deuxième place avec 1,67 million de téléspectateurs (11,4% PDM), un chiffre inférieur à ses précédentes diffusions. La chaîne La7 maintient une présence notable dans le trio de tête grâce à son magazine d'information « DiMartedì », attirant 1,41 million de curieux (9,1% PDM). L'analyse des sept jours précédents confirme la prédominance de Rai 1, qui a remporté quatre soirées, souvent grâce à des films ou des divertissements fédérateurs, tandis que Canale 5 misait sur des formats de divertissement plus spectaculaires ou des fictions à fort potentiel.",
       "commentary_date": "2026-12-08"
     }
   },
-  "last_updated": "2026-12-09T22:35:40.938945Z"
+  "last_updated": "2026-12-09T23:59:56.972733Z"
 }
