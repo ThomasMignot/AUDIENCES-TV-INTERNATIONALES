@@ -5,87 +5,87 @@
       "country_code": "DE",
       "country_name": "Allemagne",
       "flag": "🇩🇪",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source_name": "DWDL.de · Zahlenzentrale",
       "source_url": "https://www.dwdl.de/zahlenzentrale/",
       "entries": [
         {
           "rank": 1,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Der Zürich-Krimi: Borchert und das",
+          "program_fr": null,
+          "viewers": 5267000,
+          "share": 24.3,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "fiction",
+          "category_emoji": "🎬",
+          "wikipedia_url": "https://www.google.com/search?q=%22Der+Z%C3%BCrich-Krimi%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 2,
           "channel": "Das Erste",
           "channel_color": "blue",
           "program": "Tagesschau",
           "program_fr": null,
-          "viewers": 5067000,
-          "share": 23.9,
+          "viewers": 4596000,
+          "share": 22.0,
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "info",
           "category_emoji": "📰",
           "wikipedia_url": "https://www.google.com/search?q=%22Tagesschau%22+Das+Erste+ratings"
         },
         {
-          "rank": 2,
-          "channel": "Sat.1",
-          "channel_color": "green",
-          "program": "Aktenzeichen  XY... Ungelöst",
-          "program_fr": null,
-          "viewers": 4112000,
-          "share": 19.2,
-          "source_url": "https://www.dwdl.de/zahlenzentrale/",
-          "category": "autre",
-          "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Aktenzeichen++XY...+Ungel%C3%B6st%22+Sat.1+ratings"
-        },
-        {
           "rank": 3,
           "channel": "ZDF",
           "channel_color": "amber",
-          "program": "heute journal",
+          "program": "Die Bergretter",
           "program_fr": null,
-          "viewers": 3879000,
-          "share": 20.6,
+          "viewers": 4035000,
+          "share": 18.6,
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
-          "category": "info",
-          "category_emoji": "📰",
-          "wikipedia_url": "https://www.google.com/search?q=%22heute+journal%22+ZDF+ratings"
+          "category": "fiction",
+          "category_emoji": "🎬",
+          "wikipedia_url": "https://www.google.com/search?q=%22Die+Bergretter%22+ZDF+ratings"
         },
         {
           "rank": 4,
           "channel": "Autre chaîne",
           "channel_color": "gray",
-          "program": "Westend Girl Folge 1",
+          "program": "Politbarometer",
           "program_fr": null,
-          "viewers": 2762000,
-          "share": 12.8,
+          "viewers": 3494000,
+          "share": 19.0,
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Westend+Girl+Folge+1%22+Autre+cha%C3%AEne+ratings"
+          "wikipedia_url": "https://www.google.com/search?q=%22Politbarometer%22+Autre+cha%C3%AEne+ratings"
         },
         {
           "rank": 5,
           "channel": "Autre chaîne",
           "channel_color": "gray",
-          "program": "Westend Girl Folge 2",
+          "program": "UEFA Europa League: BAYER 04 LEVERK",
           "program_fr": null,
-          "viewers": 2165000,
-          "share": 10.2,
+          "viewers": 2399000,
+          "share": 13.2,
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Westend+Girl+Folge+2%22+Autre+cha%C3%AEne+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/UEFA_Europa_League"
         }
       ],
-      "scraped_at": "2026-12-11T07:08:27.282710Z",
+      "scraped_at": "2026-12-11T08:01:09.231614Z",
       "status": "ok",
       "error": null,
-      "commentary": "La soirée du 9 décembre voit le journal télévisé \"Tagesschau\" de Das Erste s'imposer en tête avec 5,07 millions de téléspectateurs et 23,9% de part de marché. Ce score le place légèrement au-dessus de sa moyenne des sept derniers jours (4,77 M, 22,5%), mais en deçà des pics enregistrés lors des soirées précédentes, notamment le 5 décembre avec \"Wetten, dass..?\" (9,77 M). La chaîne privée Sat.1, avec \"Aktenzeichen XY... Ungelöst\" attirant 4,11 millions de personnes (19,2% PDM), démontre la persistance de formats établis face aux offres des chaînes publiques. Le \"heute journal\" de ZDF réalise une performance solide (3,88 M, 20,6%), confirmant la tendance des chaînes publiques à capter une audience significative en début de soirée, particulièrement sur les cibles plus âgées. La mise en avant de la série \"Westend Girl\" sur une autre chaîne, occupant les deux dernières places du top 5, suggère une stratégie de diffusion d'inédits sur des cases moins traditionnellement dominées par les grands acteurs historiques.",
-      "commentary_date": "2026-12-09"
+      "commentary": "La soirée du 10 décembre voit une fiction d'une \"Autre chaîne\" s'adjuger la première place avec 5,27 millions de téléspectateurs, devançant le \"Tagesschau\" de Das Erste (4,60 M). Ce résultat est inférieur au \"Tatort\" diffusé le 6 décembre, qui avait rassemblé 8,33 millions de personnes sur cette même chaîne publique. La présence de deux journaux télévisés et d'une émission politique dans le top 5 illustre la stratégie de contenu des chaînes publiques allemandes, traditionnellement fortes sur les audiences informatives et de fiction auprès des publics plus âgés. Le programme sportif de la Ligue Europa, avec 2,40 millions de téléspectateurs, peine à rivaliser avec les offres de divertissement et d'information traditionnelles. La domination de Das Erste sur la semaine, avec 5 soirées dans le trio de tête, confirme la résilience des chaînes publiques face à la concurrence des acteurs privés.",
+      "commentary_date": "2026-12-10"
     },
     "ES": {
       "country_code": "ES",
       "country_name": "Espagne",
       "flag": "🇪🇸",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source_name": "Barlovento Comunicación",
       "source_url": "https://barloventocomunicacion.es/audiencias-tv-ayer/",
       "entries": [
@@ -93,27 +93,27 @@
           "rank": 1,
           "channel": "Antena 3",
           "channel_color": "amber",
-          "program": "El Hormiguero (Mario Casas y Blanca Suarez)",
+          "program": "El Hormiguero (Karlos Arguiñano)",
           "program_fr": null,
-          "viewers": 1567000,
-          "share": 12.7,
-          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-09-de-diciembre-2026/",
-          "category": "fiction",
-          "category_emoji": "🎬",
-          "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0Hormiguero+%28Mario+Casas+y%C2%A0Blanca+Suarez%29%22+Antena+3+ratings"
+          "viewers": 1818000,
+          "share": 15.2,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-10-de-diciembre-2026/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0Hormiguero+%28Karlos+Argui%C3%B1ano%29%22+Antena+3+ratings"
         },
         {
           "rank": 2,
           "channel": "La 1",
           "channel_color": "red",
-          "program": "La Revuelta (Nativel Preciado)",
+          "program": "La Revuelta (Supersubmarina)",
           "program_fr": null,
-          "viewers": 1361000,
-          "share": 11.2,
-          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-09-de-diciembre-2026/",
+          "viewers": 1410000,
+          "share": 11.9,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-10-de-diciembre-2026/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22La%C2%A0Revuelta+%28Nativel+Preciado%29%22+La+1+ratings"
+          "wikipedia_url": "https://www.google.com/search?q=%22La%C2%A0Revuelta+%28Supersubmarina%29%22+La+1+ratings"
         },
         {
           "rank": 3,
@@ -121,45 +121,45 @@
           "channel_color": "purple",
           "program": "Horizonte:Avance",
           "program_fr": null,
-          "viewers": 1093000,
-          "share": 8.8,
-          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-09-de-diciembre-2026/",
+          "viewers": 1304000,
+          "share": 10.7,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-10-de-diciembre-2026/",
           "category": "info",
           "category_emoji": "📰",
           "wikipedia_url": "https://www.google.com/search?q=%22Horizonte%22+Cuatro+ratings"
         },
         {
           "rank": 4,
-          "channel": "Movistar Liga de Campeones",
-          "channel_color": "gray",
-          "program": "Futbol:Champions League (Arsenal-R.Madrid)",
+          "channel": "Telecinco",
+          "channel_color": "blue",
+          "program": "Gh Vip:Expres",
           "program_fr": null,
-          "viewers": 1056000,
-          "share": 8.4,
-          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-09-de-diciembre-2026/",
-          "category": "sport",
-          "category_emoji": "⚽",
-          "wikipedia_url": "https://www.google.com/search?q=%22Futbol%22+Movistar+Liga+de%C2%A0Campeones+ratings"
+          "viewers": 869000,
+          "share": 7.3,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-10-de-diciembre-2026/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Gh+Vip%22+Telecinco+ratings"
         },
         {
           "rank": 5,
-          "channel": "Telecinco",
-          "channel_color": "blue",
-          "program": "First Dates",
-          "program_fr": "First Dates",
-          "viewers": 798000,
-          "share": 6.5,
-          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-09-de-diciembre-2026/",
-          "category": "divertissement",
-          "category_emoji": "🎤",
-          "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
+          "channel": "La Sexta",
+          "channel_color": "gray",
+          "program": "El Intermedio",
+          "program_fr": null,
+          "viewers": 698000,
+          "share": 5.7,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-10-de-diciembre-2026/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0Intermedio%22+La%C2%A0Sexta+ratings"
         }
       ],
-      "scraped_at": "2026-12-11T07:08:29.778083Z",
+      "scraped_at": "2026-12-11T08:01:11.469801Z",
       "status": "ok",
       "error": null,
-      "commentary": "Ce 9 décembre 2026, Antena 3 s'affirme en tête du prime time avec \"El Hormiguero\", qui enregistre 1,57 million de téléspectateurs et 12,7% de part de marché. Cette performance, bien que solide, marque une légère érosion par rapport aux chiffres des semaines précédentes, où le même programme dépassait les 2 millions de téléspectateurs et les 16% de PDM. La chaîne publique La 1 se positionne en deuxième place avec \"La Revuelta\" (1,36 M, 11,2%), démontrant une présence soutenue dans le trio de tête, en ligne avec ses récentes performances. La chaîne Cuatro tire son épingle du jeu avec son magazine d'information \"Horizonte:Avance\" (1,09 M, 8,8%), un score notable qui la place devant le football de Movistar Liga de Campeones. La présence de cette offre sportive en cinquième position, avec 1,06 million de spectateurs, souligne la concurrence accrue sur ce créneau, notamment face aux programmes plus fédérateurs des généralistes. Telecinco, acteur historique, ferme ce top 5 avec \"First Dates\" (798 k, 6,5%), révélant une difficulté à capter une audience significative dans cette case horaire face à la montée en puissance de ses concurrents.",
-      "commentary_date": "2026-12-09"
+      "commentary": "Antena 3 confirme sa position de leader du prime time sur la semaine, avec son programme phare « El Hormiguero » qui réunit 1,82 million de téléspectateurs le 10 décembre, atteignant 15.2% de part de marché. Cette performance est en nette hausse par rapport aux 1,57 million enregistrés le 9 décembre, marquant une reprise de son audience habituelle en access. La chaîne publique La 1, avec « La Revuelta », se maintient en deuxième position avec 1,41 million de curieux (11.9% PDM), une audience stable par rapport à la semaine précédente. Cuatro, avec son format d'information « Horizonte:Avance », parvient à se placer en troisième position, démontrant une stratégie de contre-programmation efficace face aux offres plus traditionnelles. La chaîne Telecinco, malgré la présence de « Gh Vip:Expres », reste en retrait dans ce classement, reflétant une difficulté à capter l'audience du prime time ce soir-là.",
+      "commentary_date": "2026-12-10"
     },
     "NL": {
       "country_code": "NL",
@@ -169,7 +169,7 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-11T07:08:35.437244Z",
+      "scraped_at": "2026-12-11T08:01:17.510946Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Champions+League%22+TV8+ratings"
         }
       ],
-      "scraped_at": "2026-12-11T07:08:34.144857Z",
+      "scraped_at": "2026-12-11T08:01:16.119708Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 9 décembre 2026, Canale 5 s'empare de la tête des audiences du prime time avec le divertissement « Panariello sotto l’Albero » et 2,30 millions de téléspectateurs, soit 20.0% de part de marché. Cette performance place la chaîne privée en tête face à Rai 1 et son film « Come fratelli », qui rassemble 2,63 millions de personnes mais ne capte que 16.3% du public. La semaine précédente, Rai 1 avait pourtant dominé les soirées à cinq reprises, notamment grâce à des scores élevés pour « Ballando con le Stelle » (2,69 M, 27.8%) et « La Famiglia Panini » (3,17 M, 21.4%). La stratégie de Canale 5 semble s'orienter vers des divertissements de fin d'année, tandis que Rai 1 propose un film, un format qui peine cette fois à s'imposer face à la concurrence directe sur la case du prime. Rai 3 et La7 se positionnent en troisième et quatrième position avec des programmes d'information et de débat, touchant des audiences plus confidentielles, respectivement 1,19 million (8.2%) et 1,13 million (7.3%) de téléspectateurs.",
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Go%C3%BBt"
         }
       ],
-      "scraped_at": "2026-12-11T07:08:19.930059Z",
+      "scraped_at": "2026-12-11T08:01:03.095868Z",
       "status": "ok",
       "error": null,
       "commentary": "La fiction de France 2, « Capitaine Marleau », s'impose en tête du prime time avec 2,46 millions de téléspectateurs et 15,0% de part d'audience, marquant un recul significatif par rapport aux performances de la semaine précédente, notamment le 6 décembre où un autre programme de la chaîne avait atteint 4,35 millions de curieux. M6, avec « La France a un incroyable talent », se positionne en deuxième place, recueillant 2,32 millions de personnes et 13,4% de PDA, un score stable par rapport à son précédent passage en tête des audiences la semaine passée. La fiction de TF1, « Esprits criminels », affiche 1,60 million de téléspectateurs (9,3% PDM), une position en retrait par rapport aux semaines précédentes où la chaîne avait tenté de s'imposer avec des films ou des divertissements plus fédérateurs. Le positionnement de France 3 avec « Secrets d'histoire » confirme la difficulté des chaînes publiques à maintenir une audience forte sur les cases de fiction le jeudi soir, face à la concurrence des divertissements et des films plus grand public. Cette soirée illustre la fragilité des performances, où la fiction française, bien que leader, ne parvient pas à réitérer les pics d'audience observés lors des soirées précédentes.",
       "commentary_date": "2026-12-09"
     }
   },
-  "last_updated": "2026-12-11T07:08:35.438688Z"
+  "last_updated": "2026-12-11T08:01:17.512632Z"
 }
