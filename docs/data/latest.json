@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "countries": {
     "DE": {
       "country_code": "DE",
@@ -33,7 +33,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://www.google.com/search?q=%22Tagesschau%22+Das+Erste+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Tagesschau"
         },
         {
           "rank": 3,
@@ -75,7 +75,7 @@
           "wikipedia_url": "https://en.wikipedia.org/wiki/UEFA_Europa_League"
         }
       ],
-      "scraped_at": "2026-12-11T08:01:09.231614Z",
+      "scraped_at": "2026-12-12T00:38:57.662913Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 10 décembre voit une fiction d'une \"Autre chaîne\" s'adjuger la première place avec 5,27 millions de téléspectateurs, devançant le \"Tagesschau\" de Das Erste (4,60 M). Ce résultat est inférieur au \"Tatort\" diffusé le 6 décembre, qui avait rassemblé 8,33 millions de personnes sur cette même chaîne publique. La présence de deux journaux télévisés et d'une émission politique dans le top 5 illustre la stratégie de contenu des chaînes publiques allemandes, traditionnellement fortes sur les audiences informatives et de fiction auprès des publics plus âgés. Le programme sportif de la Ligue Europa, avec 2,40 millions de téléspectateurs, peine à rivaliser avec les offres de divertissement et d'information traditionnelles. La domination de Das Erste sur la semaine, avec 5 soirées dans le trio de tête, confirme la résilience des chaînes publiques face à la concurrence des acteurs privés.",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0Intermedio%22+La%C2%A0Sexta+ratings"
         }
       ],
-      "scraped_at": "2026-12-11T08:01:11.469801Z",
+      "scraped_at": "2026-12-12T00:38:58.237720Z",
       "status": "ok",
       "error": null,
       "commentary": "Antena 3 confirme sa position de leader du prime time sur la semaine, avec son programme phare « El Hormiguero » qui réunit 1,82 million de téléspectateurs le 10 décembre, atteignant 15.2% de part de marché. Cette performance est en nette hausse par rapport aux 1,57 million enregistrés le 9 décembre, marquant une reprise de son audience habituelle en access. La chaîne publique La 1, avec « La Revuelta », se maintient en deuxième position avec 1,41 million de curieux (11.9% PDM), une audience stable par rapport à la semaine précédente. Cuatro, avec son format d'information « Horizonte:Avance », parvient à se placer en troisième position, démontrant une stratégie de contre-programmation efficace face aux offres plus traditionnelles. La chaîne Telecinco, malgré la présence de « Gh Vip:Expres », reste en retrait dans ce classement, reflétant une difficulté à capter l'audience du prime time ce soir-là.",
@@ -165,13 +165,13 @@
       "country_code": "NL",
       "country_name": "Pays-Bas",
       "flag": "🇳🇱",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-11T08:01:17.510946Z",
+      "scraped_at": "2026-12-12T00:39:33.183718Z",
       "status": "failed",
-      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
+      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7ea26493ced0>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -179,7 +179,7 @@
       "country_code": "IT",
       "country_name": "Italie",
       "flag": "🇮🇹",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source_name": "Davide Maggio · Ascolti TV",
       "source_url": "https://www.davidemaggio.it/ascolti-tv",
       "entries": [
@@ -187,154 +187,154 @@
           "rank": 1,
           "channel": "Rai 1",
           "channel_color": "blue",
-          "program": "Come fratelli",
+          "program": "Una Piccola Formalità",
           "program_fr": null,
-          "viewers": 2626000,
-          "share": 16.3,
-          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-9-dicembre-2026",
+          "viewers": 2305000,
+          "share": 14.6,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-giovedi-10-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Come+fratelli%22+Rai+1+ratings"
+          "wikipedia_url": "https://www.google.com/search?q=%22Una+Piccola+Formalit%C3%A0%22+Rai+1+ratings"
         },
         {
           "rank": 2,
           "channel": "Canale 5",
           "channel_color": "red",
-          "program": "Panariello sotto l’Albero",
+          "program": "Tutto per la mia Famiglia",
           "program_fr": null,
-          "viewers": 2296000,
-          "share": 20.0,
-          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-9-dicembre-2026",
+          "viewers": 1781000,
+          "share": 12.3,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-giovedi-10-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Panariello+sotto+l%E2%80%99Albero%22+Canale+5+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Medusa_Film"
         },
         {
           "rank": 3,
-          "channel": "Rai 3",
-          "channel_color": "coral",
-          "program": "Chi l’ha Visto?",
+          "channel": "Rai 2",
+          "channel_color": "teal",
+          "program": "Ore 14 Sera",
           "program_fr": null,
-          "viewers": 1188000,
-          "share": 8.2,
-          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-9-dicembre-2026",
+          "viewers": 1119000,
+          "share": 8.8,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-giovedi-10-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Chi+l%E2%80%99ha+Visto%3F%22+Rai+3+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Corriere_della_Sera"
         },
         {
           "rank": 4,
-          "channel": "La7",
-          "channel_color": "green",
-          "program": "Una Giornata Particolare",
+          "channel": "Rai 3",
+          "channel_color": "coral",
+          "program": "Splendida Cornice",
           "program_fr": null,
-          "viewers": 1131000,
+          "viewers": 1114000,
           "share": 7.3,
-          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-9-dicembre-2026",
-          "category": "autre",
-          "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Una+Giornata+Particolare%22+La7+ratings"
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-giovedi-10-dicembre-2026",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Geppi_Cucciari"
         },
         {
           "rank": 5,
-          "channel": "TV8",
-          "channel_color": "gray",
-          "program": "Champions League",
+          "channel": "Italia 1",
+          "channel_color": "amber",
+          "program": "Le Iene",
           "program_fr": null,
-          "viewers": 934000,
-          "share": 5.2,
-          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-mercoledi-9-dicembre-2026",
-          "category": "sport",
-          "category_emoji": "⚽",
-          "wikipedia_url": "https://www.google.com/search?q=%22Champions+League%22+TV8+ratings"
+          "viewers": 982000,
+          "share": 8.2,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-giovedi-10-dicembre-2026",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Le_Iene"
         }
       ],
-      "scraped_at": "2026-12-11T08:01:16.119708Z",
+      "scraped_at": "2026-12-12T00:39:02.903279Z",
       "status": "ok",
       "error": null,
-      "commentary": "Le 9 décembre 2026, Canale 5 s'empare de la tête des audiences du prime time avec le divertissement « Panariello sotto l’Albero » et 2,30 millions de téléspectateurs, soit 20.0% de part de marché. Cette performance place la chaîne privée en tête face à Rai 1 et son film « Come fratelli », qui rassemble 2,63 millions de personnes mais ne capte que 16.3% du public. La semaine précédente, Rai 1 avait pourtant dominé les soirées à cinq reprises, notamment grâce à des scores élevés pour « Ballando con le Stelle » (2,69 M, 27.8%) et « La Famiglia Panini » (3,17 M, 21.4%). La stratégie de Canale 5 semble s'orienter vers des divertissements de fin d'année, tandis que Rai 1 propose un film, un format qui peine cette fois à s'imposer face à la concurrence directe sur la case du prime. Rai 3 et La7 se positionnent en troisième et quatrième position avec des programmes d'information et de débat, touchant des audiences plus confidentielles, respectivement 1,19 million (8.2%) et 1,13 million (7.3%) de téléspectateurs.",
-      "commentary_date": "2026-12-09"
+      "commentary": "Rai 1 confirme sa position de leader sur la semaine, plaçant cinq de ses programmes en tête des audiences du prime time. Le film « Una Piccola Formalità » rassemble 2,31 millions de téléspectateurs, représentant une part de marché de 14,6%. Cette performance est toutefois légèrement inférieure à celle du film diffusé le 3 décembre, « Una Piccola Formalità », qui avait attiré 2,62 millions de personnes (15,8% PDM). Canale 5, avec la série « Tutto per la mia Famiglia », se positionne en deuxième chaîne, captant 1,78 million de téléspectateurs et 12,3% de part de marché, une légère hausse par rapport à sa performance du 3 décembre (1,71 M, 11,4%). La lutte pour la deuxième place du prime time oppose régulièrement Canale 5 et Italia 1, cette dernière étant absente du top 5 ce jour-là. Rai 2 et Rai 3 se disputent les rangs suivants, avec des scores de 1,12 million et 1,11 million de téléspectateurs respectivement.",
+      "commentary_date": "2026-12-10"
     },
     "FR": {
       "country_code": "FR",
       "country_name": "France",
       "flag": "🇫🇷",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source_name": "Ozap · Puremédias",
-      "source_url": "https://www.ozap.com/actu/audiences-quel-score-pour-le-dernier-quart-de-finale-de-la-france-a-un-incroyable-talent-sur-m6-face-a-capitaine-marleau-et-au-final-desprits-criminels-evolution/658360",
+      "source_url": "https://www.ozap.com/actu/audiences-invite-de-lheure-de-verite-sur-france-2-david-lisnard-a-t-il-fait-mieux-quedouard-philippe-et-gabriel-attal/658355",
       "entries": [
         {
           "rank": 1,
-          "channel": "France 2",
-          "channel_color": "red",
-          "program": "CAPITAINE MARLEAU \\ LA 7IEME DANSE",
+          "channel": "France 3",
+          "channel_color": "amber",
+          "program": "LE VENT DES SABLES",
           "program_fr": null,
-          "viewers": 2459000,
-          "share": 15.0,
-          "source_url": "https://www.ozap.com/actu/audiences-quel-score-pour-le-dernier-quart-de-finale-de-la-france-a-un-incroyable-talent-sur-m6-face-a-capitaine-marleau-et-au-final-desprits-criminels-evolution/658360",
+          "viewers": 2870000,
+          "share": 17.3,
+          "source_url": "https://www.ozap.com/actu/audiences-invite-de-lheure-de-verite-sur-france-2-david-lisnard-a-t-il-fait-mieux-quedouard-philippe-et-gabriel-attal/658355",
           "category": "fiction",
           "category_emoji": "🎬",
-          "wikipedia_url": "https://www.google.com/search?q=%22Capitaine+Marleau+%5C+La+7ieme+Danse%22+France+2+audiences&gl=fr"
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Vent_des_sables"
         },
         {
           "rank": 2,
-          "channel": "M6",
-          "channel_color": "coral",
-          "program": "LA FRANCE A UN INCROYABLE TALENT",
+          "channel": "France 2",
+          "channel_color": "red",
+          "program": "L'HEURE DE VERITE \\ DAVID LISNARD EMISSION POLITIQUE",
           "program_fr": null,
-          "viewers": 2323000,
-          "share": 13.4,
-          "source_url": "https://www.ozap.com/actu/audiences-quel-score-pour-le-dernier-quart-de-finale-de-la-france-a-un-incroyable-talent-sur-m6-face-a-capitaine-marleau-et-au-final-desprits-criminels-evolution/658360",
-          "category": "divertissement",
-          "category_emoji": "🎤",
-          "wikipedia_url": "https://fr.wikipedia.org/wiki/La_France_a_un_incroyable_talent"
+          "viewers": 2450000,
+          "share": 14.1,
+          "source_url": "https://www.ozap.com/actu/audiences-invite-de-lheure-de-verite-sur-france-2-david-lisnard-a-t-il-fait-mieux-quedouard-philippe-et-gabriel-attal/658355",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/L%27Heure_de_v%C3%A9rit%C3%A9"
         },
         {
           "rank": 3,
-          "channel": "France 3",
-          "channel_color": "amber",
-          "program": "SECRETS D'HISTOIRE \\ CLOVIS LE PREMIER ROI DES FRANCS",
+          "channel": "M6",
+          "channel_color": "coral",
+          "program": "LE MEILLEUR PATISSIER",
           "program_fr": null,
-          "viewers": 1789000,
-          "share": 11.3,
-          "source_url": "https://www.ozap.com/actu/audiences-quel-score-pour-le-dernier-quart-de-finale-de-la-france-a-un-incroyable-talent-sur-m6-face-a-capitaine-marleau-et-au-final-desprits-criminels-evolution/658360",
-          "category": "info",
-          "category_emoji": "📰",
-          "wikipedia_url": "https://fr.wikipedia.org/wiki/Liste_des_monarques_de_France"
+          "viewers": 1796000,
+          "share": 10.2,
+          "source_url": "https://www.ozap.com/actu/audiences-invite-de-lheure-de-verite-sur-france-2-david-lisnard-a-t-il-fait-mieux-quedouard-philippe-et-gabriel-attal/658355",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Meilleur_P%C3%A2tissier"
         },
         {
           "rank": 4,
           "channel": "TF1",
           "channel_color": "blue",
-          "program": "ESPRITS CRIMINELS DEPARTEMENT DES SCIENCES \\ LE PROJET ECHEC ET MAT",
+          "program": "4 ZEROS",
           "program_fr": null,
-          "viewers": 1605000,
-          "share": 9.3,
-          "source_url": "https://www.ozap.com/actu/audiences-quel-score-pour-le-dernier-quart-de-finale-de-la-france-a-un-incroyable-talent-sur-m6-face-a-capitaine-marleau-et-au-final-desprits-criminels-evolution/658360",
+          "viewers": 1657000,
+          "share": 10.8,
+          "source_url": "https://www.ozap.com/actu/audiences-invite-de-lheure-de-verite-sur-france-2-david-lisnard-a-t-il-fait-mieux-quedouard-philippe-et-gabriel-attal/658355",
           "category": "fiction",
           "category_emoji": "🎬",
-          "wikipedia_url": "https://fr.wikipedia.org/wiki/Saison_18_d%27Esprits_criminels"
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/4_z%C3%A9ros"
         },
         {
           "rank": 5,
-          "channel": "Arte",
+          "channel": "France 5",
           "channel_color": "purple",
-          "program": "LE GOUT DES AUTRES",
+          "program": "LES FILLES DE BIRKENAU",
           "program_fr": null,
-          "viewers": 985000,
-          "share": 5.9,
-          "source_url": "https://www.ozap.com/actu/audiences-quel-score-pour-le-dernier-quart-de-finale-de-la-france-a-un-incroyable-talent-sur-m6-face-a-capitaine-marleau-et-au-final-desprits-criminels-evolution/658360",
-          "category": "fiction",
-          "category_emoji": "🎬",
-          "wikipedia_url": "https://fr.wikipedia.org/wiki/Go%C3%BBt"
+          "viewers": 658000,
+          "share": 3.8,
+          "source_url": "https://www.ozap.com/actu/audiences-invite-de-lheure-de-verite-sur-france-2-david-lisnard-a-t-il-fait-mieux-quedouard-philippe-et-gabriel-attal/658355",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/Judith_Elk%C3%A1n-Herv%C3%A9"
         }
       ],
-      "scraped_at": "2026-12-11T08:01:03.095868Z",
+      "scraped_at": "2026-12-12T00:38:54.445978Z",
       "status": "ok",
       "error": null,
-      "commentary": "La fiction de France 2, « Capitaine Marleau », s'impose en tête du prime time avec 2,46 millions de téléspectateurs et 15,0% de part d'audience, marquant un recul significatif par rapport aux performances de la semaine précédente, notamment le 6 décembre où un autre programme de la chaîne avait atteint 4,35 millions de curieux. M6, avec « La France a un incroyable talent », se positionne en deuxième place, recueillant 2,32 millions de personnes et 13,4% de PDA, un score stable par rapport à son précédent passage en tête des audiences la semaine passée. La fiction de TF1, « Esprits criminels », affiche 1,60 million de téléspectateurs (9,3% PDM), une position en retrait par rapport aux semaines précédentes où la chaîne avait tenté de s'imposer avec des films ou des divertissements plus fédérateurs. Le positionnement de France 3 avec « Secrets d'histoire » confirme la difficulté des chaînes publiques à maintenir une audience forte sur les cases de fiction le jeudi soir, face à la concurrence des divertissements et des films plus grand public. Cette soirée illustre la fragilité des performances, où la fiction française, bien que leader, ne parvient pas à réitérer les pics d'audience observés lors des soirées précédentes.",
-      "commentary_date": "2026-12-09"
+      "commentary": "France 3 s'affirme en tête du prime time ce 10 décembre avec la fiction « Le vent des sables », rassemblant 2,87 millions de téléspectateurs et captant 17,3% de part de marché. Cette performance place la chaîne publique en tête de la soirée, confirmant une tendance observée sur la semaine où elle a occupé la première marche du podium lors de trois soirées. La fiction de France 3 devance ainsi le magazine politique de France 2, « L'heure de vérité », qui réunit 2,45 millions de personnes (14,1% PDM), montrant une relative stabilité par rapport à la semaine précédente où « Capitaine Marleau » avait atteint 2,46 millions de téléspectateurs. La compétition entre chaînes généralistes publiques et privées se joue sur la durée, avec M6 et TF1 restant en retrait, leurs programmes de divertissement et de fiction respectifs n'excédant pas les 1,80 million de téléspectateurs. La fragmentation de l'audience, accentuée par la TNT, continue de structurer le paysage, rendant les performances des grandes chaînes plus dépendantes de leurs offres en fiction ou en événements.",
+      "commentary_date": "2026-12-10"
     }
   },
-  "last_updated": "2026-12-11T08:01:17.512632Z"
+  "last_updated": "2026-12-12T00:39:33.184280Z"
 }
