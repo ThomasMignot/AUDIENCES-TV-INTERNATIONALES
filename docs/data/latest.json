@@ -20,7 +20,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "fiction",
           "category_emoji": "🎬",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Epp"
+          "wikipedia_url": "https://www.google.com/search?q=%22Der+Z%C3%BCrich-Krimi%22+Autre+cha%C3%AEne+ratings"
         },
         {
           "rank": 2,
@@ -33,7 +33,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Tagesschau"
+          "wikipedia_url": "https://www.google.com/search?q=%22Tagesschau%22+Das+Erste+ratings"
         },
         {
           "rank": 3,
@@ -46,7 +46,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "fiction",
           "category_emoji": "🎬",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Die_Bergretter"
+          "wikipedia_url": "https://www.google.com/search?q=%22Die+Bergretter%22+ZDF+ratings"
         },
         {
           "rank": 4,
@@ -59,7 +59,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Politbarometer"
+          "wikipedia_url": "https://www.google.com/search?q=%22Politbarometer%22+Autre+cha%C3%AEne+ratings"
         },
         {
           "rank": 5,
@@ -75,7 +75,7 @@
           "wikipedia_url": "https://en.wikipedia.org/wiki/UEFA_Europa_League"
         }
       ],
-      "scraped_at": "2026-12-12T02:23:03.053145Z",
+      "scraped_at": "2026-12-12T03:44:08.858418Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 10 décembre voit une fiction d'une \"Autre chaîne\" s'adjuger la première place avec 5,27 millions de téléspectateurs, devançant le \"Tagesschau\" de Das Erste (4,60 M). Ce résultat est inférieur au \"Tatort\" diffusé le 6 décembre, qui avait rassemblé 8,33 millions de personnes sur cette même chaîne publique. La présence de deux journaux télévisés et d'une émission politique dans le top 5 illustre la stratégie de contenu des chaînes publiques allemandes, traditionnellement fortes sur les audiences informatives et de fiction auprès des publics plus âgés. Le programme sportif de la Ligue Europa, avec 2,40 millions de téléspectateurs, peine à rivaliser avec les offres de divertissement et d'information traditionnelles. La domination de Das Erste sur la semaine, avec 5 soirées dans le trio de tête, confirme la résilience des chaînes publiques face à la concurrence des acteurs privés.",
@@ -100,7 +100,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-10-de-diciembre-2026/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Karlos_Argui%C3%B1ano"
+          "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0Hormiguero+%28Karlos+Argui%C3%B1ano%29%22+Antena+3+ratings"
         },
         {
           "rank": 2,
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0Intermedio%22+La%C2%A0Sexta+ratings"
         }
       ],
-      "scraped_at": "2026-12-12T02:23:05.691705Z",
+      "scraped_at": "2026-12-12T03:44:10.888604Z",
       "status": "ok",
       "error": null,
       "commentary": "Antena 3 confirme sa position de leader du prime time sur la semaine, avec son programme phare « El Hormiguero » qui réunit 1,82 million de téléspectateurs le 10 décembre, atteignant 15.2% de part de marché. Cette performance est en nette hausse par rapport aux 1,57 million enregistrés le 9 décembre, marquant une reprise de son audience habituelle en access. La chaîne publique La 1, avec « La Revuelta », se maintient en deuxième position avec 1,41 million de curieux (11.9% PDM), une audience stable par rapport à la semaine précédente. Cuatro, avec son format d'information « Horizonte:Avance », parvient à se placer en troisième position, démontrant une stratégie de contre-programmation efficace face aux offres plus traditionnelles. La chaîne Telecinco, malgré la présence de « Gh Vip:Expres », reste en retrait dans ce classement, reflétant une difficulté à capter l'audience du prime time ce soir-là.",
@@ -169,9 +169,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-12T02:23:10.802289Z",
+      "scraped_at": "2026-12-12T03:44:45.200910Z",
       "status": "failed",
-      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
+      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x75a6ba86f0d0>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Le+Iene%22+Italia+1+ratings"
         }
       ],
-      "scraped_at": "2026-12-12T02:23:09.440397Z",
+      "scraped_at": "2026-12-12T03:44:14.803197Z",
       "status": "ok",
       "error": null,
       "commentary": "Rai 1 confirme sa position de leader sur la semaine, plaçant cinq de ses programmes en tête des audiences du prime time. Le film « Una Piccola Formalità » rassemble 2,31 millions de téléspectateurs, représentant une part de marché de 14,6%. Cette performance est toutefois légèrement inférieure à celle du film diffusé le 3 décembre, « Una Piccola Formalità », qui avait attiré 2,62 millions de personnes (15,8% PDM). Canale 5, avec la série « Tutto per la mia Famiglia », se positionne en deuxième chaîne, captant 1,78 million de téléspectateurs et 12,3% de part de marché, une légère hausse par rapport à sa performance du 3 décembre (1,71 M, 11,4%). La lutte pour la deuxième place du prime time oppose régulièrement Canale 5 et Italia 1, cette dernière étant absente du top 5 ce jour-là. Rai 2 et Rai 3 se disputent les rangs suivants, avec des scores de 1,12 million et 1,11 million de téléspectateurs respectivement.",
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Judith_Elk%C3%A1n-Herv%C3%A9"
         }
       ],
-      "scraped_at": "2026-12-12T02:22:57.567493Z",
+      "scraped_at": "2026-12-12T03:44:03.689427Z",
       "status": "ok",
       "error": null,
       "commentary": "France 3 s'affirme en tête du prime time ce 10 décembre avec la fiction « Le vent des sables », rassemblant 2,87 millions de téléspectateurs et captant 17,3% de part de marché. Cette performance place la chaîne publique en tête de la soirée, confirmant une tendance observée sur la semaine où elle a occupé la première marche du podium lors de trois soirées. La fiction de France 3 devance ainsi le magazine politique de France 2, « L'heure de vérité », qui réunit 2,45 millions de personnes (14,1% PDM), montrant une relative stabilité par rapport à la semaine précédente où « Capitaine Marleau » avait atteint 2,46 millions de téléspectateurs. La compétition entre chaînes généralistes publiques et privées se joue sur la durée, avec M6 et TF1 restant en retrait, leurs programmes de divertissement et de fiction respectifs n'excédant pas les 1,80 million de téléspectateurs. La fragmentation de l'audience, accentuée par la TNT, continue de structurer le paysage, rendant les performances des grandes chaînes plus dépendantes de leurs offres en fiction ou en événements.",
       "commentary_date": "2026-12-10"
     }
   },
-  "last_updated": "2026-12-12T02:23:10.803754Z"
+  "last_updated": "2026-12-12T03:44:45.201628Z"
 }
