@@ -9,12 +9,92 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-12T07:05:16.551648Z",
+      "scraped_at": "2026-12-12T08:10:50.951882Z",
       "status": "failed",
-      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
+      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7e5e46a731d0>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
+    },
+    "DE": {
+      "country_code": "DE",
+      "country_name": "Allemagne",
+      "flag": "🇩🇪",
+      "date": "2026-12-11",
+      "source_name": "DWDL.de · Zahlenzentrale",
+      "source_url": "https://www.dwdl.de/zahlenzentrale/",
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Die Chefin",
+          "program_fr": null,
+          "viewers": 4652000,
+          "share": 21.3,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Die+Chefin%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 2,
+          "channel": "Das Erste",
+          "channel_color": "blue",
+          "program": "Tagesschau",
+          "program_fr": null,
+          "viewers": 4206000,
+          "share": 20.8,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://www.google.com/search?q=%22Tagesschau%22+Das+Erste+ratings"
+        },
+        {
+          "rank": 3,
+          "channel": "ZDF",
+          "channel_color": "amber",
+          "program": "heute-show",
+          "program_fr": null,
+          "viewers": 3992000,
+          "share": 22.3,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22heute-show%22+ZDF+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Immer wieder Weihnachten",
+          "program_fr": null,
+          "viewers": 3354000,
+          "share": 15.3,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Immer+wieder+Weihnachten%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "RTL",
+          "channel_color": "red",
+          "program": "RTL Fußball: Hamburger SV - FC Sch",
+          "program_fr": null,
+          "viewers": 2136000,
+          "share": 9.9,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "sport",
+          "category_emoji": "⚽",
+          "wikipedia_url": "https://www.google.com/search?q=%22RTL+Fu%C3%9Fball%22+RTL+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-12T08:10:14.585643Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "Le prime time allemand du 11 décembre 2026 voit une \"Autre chaîne\" s'imposer avec \"Die Chefin\" et ses 4,65 millions de téléspectateurs, une performance notable dans une soirée où les chaînes publiques ARD et ZDF sont traditionnellement fortes. Le journal de 20h de Das Erste maintient une audience solide à 4,21 millions, tandis que la \"heute-show\" de ZDF attire 3,99 millions de curieux, confirmant sa place dans les formats prisés du jeudi soir. Comparé à la soirée du 10 décembre, où un autre film de cette \"Autre chaîne\" dominait avec 5,27 millions de téléspectateurs, le leadership s'est déplacé, bien que le score de \"Die Chefin\" reste supérieur à la moyenne hebdomadaire de la \"Tagesschau\" (environ 4,7 millions sur les 7 jours précédents). La présence du football sur RTL avec 2,14 millions de téléspectateurs souligne la difficulté des chaînes privées à rivaliser sur ce créneau face aux offres des diffuseurs publics, particulièrement sur les cibles plus âgées. La stratégie de programmation de ces \"Autres chaînes\" semble viser des succès ponctuels sur des genres populaires comme le film de fiction ou le polar.",
+      "commentary_date": "2026-12-11"
     }
   },
-  "last_updated": "2026-12-12T07:05:16.552672Z"
+  "last_updated": "2026-12-12T08:10:52.544790Z"
 }
