@@ -9,9 +9,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-12T08:10:50.951882Z",
+      "scraped_at": "2026-12-12T23:13:41.378083Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7e5e46a731d0>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -34,7 +34,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Die+Chefin%22+Autre+cha%C3%AEne+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Die_Chefin"
         },
         {
           "rank": 2,
@@ -47,7 +47,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://www.google.com/search?q=%22Tagesschau%22+Das+Erste+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Tagesschau"
         },
         {
           "rank": 3,
@@ -89,12 +89,252 @@
           "wikipedia_url": "https://www.google.com/search?q=%22RTL+Fu%C3%9Fball%22+RTL+ratings"
         }
       ],
-      "scraped_at": "2026-12-12T08:10:14.585643Z",
+      "scraped_at": "2026-12-12T23:13:34.287322Z",
       "status": "ok",
       "error": null,
       "commentary": "Le prime time allemand du 11 décembre 2026 voit une \"Autre chaîne\" s'imposer avec \"Die Chefin\" et ses 4,65 millions de téléspectateurs, une performance notable dans une soirée où les chaînes publiques ARD et ZDF sont traditionnellement fortes. Le journal de 20h de Das Erste maintient une audience solide à 4,21 millions, tandis que la \"heute-show\" de ZDF attire 3,99 millions de curieux, confirmant sa place dans les formats prisés du jeudi soir. Comparé à la soirée du 10 décembre, où un autre film de cette \"Autre chaîne\" dominait avec 5,27 millions de téléspectateurs, le leadership s'est déplacé, bien que le score de \"Die Chefin\" reste supérieur à la moyenne hebdomadaire de la \"Tagesschau\" (environ 4,7 millions sur les 7 jours précédents). La présence du football sur RTL avec 2,14 millions de téléspectateurs souligne la difficulté des chaînes privées à rivaliser sur ce créneau face aux offres des diffuseurs publics, particulièrement sur les cibles plus âgées. La stratégie de programmation de ces \"Autres chaînes\" semble viser des succès ponctuels sur des genres populaires comme le film de fiction ou le polar.",
       "commentary_date": "2026-12-11"
+    },
+    "FR": {
+      "country_code": "FR",
+      "country_name": "France",
+      "flag": "🇫🇷",
+      "date": "2026-12-11",
+      "source_name": "Ozap · Puremédias",
+      "source_url": "https://www.ozap.com/actu/audiences-quelle-performance-pour-le-prime-evenement-de-la-tournee-de-la-star-academy/658309",
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "France 2",
+          "channel_color": "red",
+          "program": "ASTRID ET RAPHAELLE \\ LE LIVRE DE THOT",
+          "program_fr": null,
+          "viewers": 3732000,
+          "share": 22.6,
+          "source_url": "https://www.ozap.com/actu/audiences-quelle-performance-pour-le-prime-evenement-de-la-tournee-de-la-star-academy/658309",
+          "category": "fiction",
+          "category_emoji": "🎬",
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/Astrid_et_Rapha%C3%ABlle"
+        },
+        {
+          "rank": 2,
+          "channel": "TF1",
+          "channel_color": "blue",
+          "program": "STAR ACADEMY",
+          "program_fr": null,
+          "viewers": 2218000,
+          "share": 14.0,
+          "source_url": "https://www.ozap.com/actu/audiences-quelle-performance-pour-le-prime-evenement-de-la-tournee-de-la-star-academy/658309",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/Star_Academy"
+        },
+        {
+          "rank": 3,
+          "channel": "France 3",
+          "channel_color": "amber",
+          "program": "AFFAIRE CONCLUE : NOEL AU CHATEAU",
+          "program_fr": null,
+          "viewers": 1340000,
+          "share": 8.9,
+          "source_url": "https://www.ozap.com/actu/audiences-quelle-performance-pour-le-prime-evenement-de-la-tournee-de-la-star-academy/658309",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/Affaire_conclue"
+        },
+        {
+          "rank": 4,
+          "channel": "France 5",
+          "channel_color": "purple",
+          "program": "125, RUE MONTMARTRE",
+          "program_fr": null,
+          "viewers": 1209000,
+          "share": 7.7,
+          "source_url": "https://www.ozap.com/actu/audiences-quelle-performance-pour-le-prime-evenement-de-la-tournee-de-la-star-academy/658309",
+          "category": "fiction",
+          "category_emoji": "🎬",
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/125%2C_rue_Montmartre"
+        },
+        {
+          "rank": 5,
+          "channel": "M6",
+          "channel_color": "coral",
+          "program": "LE RETOUR DE MARY POPPINS",
+          "program_fr": null,
+          "viewers": 748000,
+          "share": 5.4,
+          "source_url": "https://www.ozap.com/actu/audiences-quelle-performance-pour-le-prime-evenement-de-la-tournee-de-la-star-academy/658309",
+          "category": "fiction",
+          "category_emoji": "🎬",
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Retour_de_Mary_Poppins"
+        }
+      ],
+      "scraped_at": "2026-12-12T23:13:30.235038Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "France 2 s'affirme comme leader incontesté du prime time sur la semaine écoulée, plaçant trois de ses fictions en tête des audiences. La fiction \"Astrid et Raphaëlle : Le Livre de Thot\" enregistre 3,73 millions de téléspectateurs et 22,6% de part de marché, une performance solide qui confirme la bonne tenue de la case face à la concurrence. La \"Star Academy\" sur TF1 peine à retrouver les scores de la semaine précédente, passant de 2,63 millions (17,4%) à 2,22 millions (14,0%) de téléspectateurs. France 3, avec \"Affaire conclue : Noël au château\", se positionne en troisième position, démontrant la fidélité de son public sur ce créneau. La stratégie de France 2 semble porter ses fruits en capitalisant sur des séries à succès, tandis que TF1 et M6 luttent pour capter une part significative de l'audience.",
+      "commentary_date": "2026-12-11"
+    },
+    "ES": {
+      "country_code": "ES",
+      "country_name": "Espagne",
+      "flag": "🇪🇸",
+      "date": "2026-12-11",
+      "source_name": "Barlovento Comunicación",
+      "source_url": "https://barloventocomunicacion.es/audiencias-tv-ayer/",
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "Telecinco",
+          "channel_color": "blue",
+          "program": "First Dates",
+          "program_fr": "First Dates",
+          "viewers": 964000,
+          "share": 8.9,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-11-de-diciembre-2026/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
+        },
+        {
+          "rank": 2,
+          "channel": "La 1",
+          "channel_color": "red",
+          "program": "El Año en Que Naciste (Ana Milan-Daniel Guzman)",
+          "program_fr": null,
+          "viewers": 912000,
+          "share": 8.4,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-11-de-diciembre-2026/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0A%C3%B1o+en%C2%A0Que+Naciste+%28Ana+Milan-Daniel+Guzman%29%22+La+1+ratings"
+        },
+        {
+          "rank": 3,
+          "channel": "La Sexta",
+          "channel_color": "gray",
+          "program": "Lasexta Columna (Wyoming Lo Deja.Ahora,Les Contaremos la Verdad)",
+          "program_fr": null,
+          "viewers": 902000,
+          "share": 8.3,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-11-de-diciembre-2026/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Lasexta+Columna+%28Wyoming+Lo%C2%A0Deja.Ahora%2CLes+Contaremos+la%C2%A0Verdad%29%22+La%C2%A0Sexta+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "Antena 3",
+          "channel_color": "amber",
+          "program": "La Voz:a Punto de Empezar",
+          "program_fr": null,
+          "viewers": 884000,
+          "share": 8.0,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-11-de-diciembre-2026/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22La%C2%A0Voz%22+Antena+3+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "Cuatro",
+          "channel_color": "purple",
+          "program": "Horizonte",
+          "program_fr": null,
+          "viewers": 865000,
+          "share": 8.0,
+          "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-11-de-diciembre-2026/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://www.google.com/search?q=%22Horizonte%22+Cuatro+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-12T23:13:35.818372Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "Le divertissement \"First Dates\" sur Telecinco se positionne en tête des audiences du prime time ce vendredi 11 décembre, avec 964 000 téléspectateurs et 8.9% de part de marché. Ce score est cependant inférieur à celui de \"¡De Viernes !\" (Telecinco) le 4 décembre (888 000 téléspectateurs, mais 14.2% de PDM), illustrant une possible érosion de son lead-in. La chaîne publique La 1, avec son offre cinématographique, et La Sexta, avec un magazine d'actualité, se tiennent au coude-à-coude, démontrant une fragmentation des publics face à l'offre de divertissement. L'access prime time, dominé par \"El Hormiguero\" sur Antena 3 les jours précédents, n'a pas été fourni pour cette soirée, rendant difficile l'analyse de son impact direct sur les programmes qui suivent. La lutte pour le leadership du prime time sur la semaine, remportée par Antena 3, met en lumière la stratégie de cette dernière à capitaliser sur son access très puissant.",
+      "commentary_date": "2026-12-11"
+    },
+    "IT": {
+      "country_code": "IT",
+      "country_name": "Italie",
+      "flag": "🇮🇹",
+      "date": "2026-12-11",
+      "source_name": "Davide Maggio · Ascolti TV",
+      "source_url": "https://www.davidemaggio.it/ascolti-tv",
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "Rai 1",
+          "channel_color": "blue",
+          "program": "Sarà Sanremo",
+          "program_fr": null,
+          "viewers": 3979000,
+          "share": 27.7,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-venerdi-11-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Sar%C3%A0+Sanremo%22+Rai+1+ratings"
+        },
+        {
+          "rank": 2,
+          "channel": "Rete 4",
+          "channel_color": "purple",
+          "program": "Quarto Grado",
+          "program_fr": null,
+          "viewers": 1249000,
+          "share": 9.8,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-venerdi-11-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Quarto+Grado%22+Rete+4+ratings"
+        },
+        {
+          "rank": 3,
+          "channel": "Nove",
+          "channel_color": "gray",
+          "program": "Fratelli di Crozza",
+          "program_fr": null,
+          "viewers": 1063000,
+          "share": 6.0,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-venerdi-11-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Fratelli+di+Crozza%22+Nove+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "Canale 5",
+          "channel_color": "red",
+          "program": "Il Gattopardo",
+          "program_fr": null,
+          "viewers": 851000,
+          "share": 8.2,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-venerdi-11-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Il+Gattopardo%22+Canale+5+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "Italia 1",
+          "channel_color": "amber",
+          "program": "Harry Potter e il principe mezzosangue",
+          "program_fr": null,
+          "viewers": 840000,
+          "share": 5.6,
+          "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-venerdi-11-dicembre-2026",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Harry+Potter+e+il+principe+mezzosangue%22+Italia+1+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-12T23:13:39.890759Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "La soirée du 11 décembre voit Rai 1 reconquérir la tête du prime time avec « Sarà Sanremo », attirant 3,98 millions de téléspectateurs et s'assurant 27,7% de part de marché. Ce score place la chaîne publique en nette amélioration par rapport à ses performances de la semaine écoulée, où ses programmes oscillent entre 2,31 et 3,17 millions de fidèles. La stratégie de Rai 1 semble privilégier les événements musicaux ou les fictions familiales pour capter un large public, contrastant avec les offres plus ciblées de ses concurrents. Rete 4, avec « Quarto Grado », maintient une présence solide en deuxième position, légèrement en retrait par rapport à la semaine précédente mais conservant une audience significative de 1,25 million de personnes. Nove, chaîne du groupe Discovery, confirme sa capacité à toucher une audience de niche avec le divertissement satirique de « Fratelli di Crozza », s'établissant à 1,06 million de téléspectateurs. Canale 5, malgré la diffusion de la fiction « Il Gattopardo », se retrouve en quatrième position, sous la barre du million, une performance en deçà de ses succès récents en divertissement comme « Tú Sí Que Vales » ou « This is Me ».",
+      "commentary_date": "2026-12-11"
     }
   },
-  "last_updated": "2026-12-12T08:10:52.544790Z"
+  "last_updated": "2026-12-12T23:13:48.632803Z"
 }
