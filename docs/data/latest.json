@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "countries": {
     "DE": {
       "country_code": "DE",
@@ -75,7 +75,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22RTL+Fu%C3%9Fball%22+RTL+ratings"
         }
       ],
-      "scraped_at": "2026-12-12T23:13:34.287322Z",
+      "scraped_at": "2026-12-13T01:05:33.174735Z",
       "status": "ok",
       "error": null,
       "commentary": "Le prime time allemand du 11 décembre 2026 voit une \"Autre chaîne\" s'imposer avec \"Die Chefin\" et ses 4,65 millions de téléspectateurs, une performance notable dans une soirée où les chaînes publiques ARD et ZDF sont traditionnellement fortes. Le journal de 20h de Das Erste maintient une audience solide à 4,21 millions, tandis que la \"heute-show\" de ZDF attire 3,99 millions de curieux, confirmant sa place dans les formats prisés du jeudi soir. Comparé à la soirée du 10 décembre, où un autre film de cette \"Autre chaîne\" dominait avec 5,27 millions de téléspectateurs, le leadership s'est déplacé, bien que le score de \"Die Chefin\" reste supérieur à la moyenne hebdomadaire de la \"Tagesschau\" (environ 4,7 millions sur les 7 jours précédents). La présence du football sur RTL avec 2,14 millions de téléspectateurs souligne la difficulté des chaînes privées à rivaliser sur ce créneau face aux offres des diffuseurs publics, particulièrement sur les cibles plus âgées. La stratégie de programmation de ces \"Autres chaînes\" semble viser des succès ponctuels sur des genres populaires comme le film de fiction ou le polar.",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Horizonte%22+Cuatro+ratings"
         }
       ],
-      "scraped_at": "2026-12-12T23:13:35.818372Z",
+      "scraped_at": "2026-12-13T01:05:34.295254Z",
       "status": "ok",
       "error": null,
       "commentary": "Le divertissement \"First Dates\" sur Telecinco se positionne en tête des audiences du prime time ce vendredi 11 décembre, avec 964 000 téléspectateurs et 8.9% de part de marché. Ce score est cependant inférieur à celui de \"¡De Viernes !\" (Telecinco) le 4 décembre (888 000 téléspectateurs, mais 14.2% de PDM), illustrant une possible érosion de son lead-in. La chaîne publique La 1, avec son offre cinématographique, et La Sexta, avec un magazine d'actualité, se tiennent au coude-à-coude, démontrant une fragmentation des publics face à l'offre de divertissement. L'access prime time, dominé par \"El Hormiguero\" sur Antena 3 les jours précédents, n'a pas été fourni pour cette soirée, rendant difficile l'analyse de son impact direct sur les programmes qui suivent. La lutte pour le leadership du prime time sur la semaine, remportée par Antena 3, met en lumière la stratégie de cette dernière à capitaliser sur son access très puissant.",
@@ -165,11 +165,11 @@
       "country_code": "NL",
       "country_name": "Pays-Bas",
       "flag": "🇳🇱",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-12T23:13:41.378083Z",
+      "scraped_at": "2026-12-13T01:05:39.207338Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Harry+Potter+e+il+principe+mezzosangue%22+Italia+1+ratings"
         }
       ],
-      "scraped_at": "2026-12-12T23:13:39.890759Z",
+      "scraped_at": "2026-12-13T01:05:37.884312Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 11 décembre voit Rai 1 reconquérir la tête du prime time avec « Sarà Sanremo », attirant 3,98 millions de téléspectateurs et s'assurant 27,7% de part de marché. Ce score place la chaîne publique en nette amélioration par rapport à ses performances de la semaine écoulée, où ses programmes oscillent entre 2,31 et 3,17 millions de fidèles. La stratégie de Rai 1 semble privilégier les événements musicaux ou les fictions familiales pour capter un large public, contrastant avec les offres plus ciblées de ses concurrents. Rete 4, avec « Quarto Grado », maintient une présence solide en deuxième position, légèrement en retrait par rapport à la semaine précédente mais conservant une audience significative de 1,25 million de personnes. Nove, chaîne du groupe Discovery, confirme sa capacité à toucher une audience de niche avec le divertissement satirique de « Fratelli di Crozza », s'établissant à 1,06 million de téléspectateurs. Canale 5, malgré la diffusion de la fiction « Il Gattopardo », se retrouve en quatrième position, sous la barre du million, une performance en deçà de ses succès récents en divertissement comme « Tú Sí Que Vales » ou « This is Me ».",
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Retour_de_Mary_Poppins"
         }
       ],
-      "scraped_at": "2026-12-12T23:13:30.235038Z",
+      "scraped_at": "2026-12-13T01:05:29.388340Z",
       "status": "ok",
       "error": null,
       "commentary": "France 2 s'affirme comme leader incontesté du prime time sur la semaine écoulée, plaçant trois de ses fictions en tête des audiences. La fiction \"Astrid et Raphaëlle : Le Livre de Thot\" enregistre 3,73 millions de téléspectateurs et 22,6% de part de marché, une performance solide qui confirme la bonne tenue de la case face à la concurrence. La \"Star Academy\" sur TF1 peine à retrouver les scores de la semaine précédente, passant de 2,63 millions (17,4%) à 2,22 millions (14,0%) de téléspectateurs. France 3, avec \"Affaire conclue : Noël au château\", se positionne en troisième position, démontrant la fidélité de son public sur ce créneau. La stratégie de France 2 semble porter ses fruits en capitalisant sur des séries à succès, tandis que TF1 et M6 luttent pour capter une part significative de l'audience.",
       "commentary_date": "2026-12-11"
     }
   },
-  "last_updated": "2026-12-12T23:13:41.381323Z"
+  "last_updated": "2026-12-13T01:05:39.208561Z"
 }
