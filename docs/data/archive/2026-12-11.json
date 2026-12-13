@@ -169,7 +169,7 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Retour_de_Mary_Poppins"
         }
       ],
-      "scraped_at": "2026-12-13T04:49:42.670909Z",
+      "scraped_at": "2026-12-13T05:37:40.131930Z",
       "status": "ok",
       "error": null,
       "commentary": "France 2 s'affirme comme leader incontesté du prime time sur la semaine écoulée, plaçant trois de ses fictions en tête des audiences. La fiction \"Astrid et Raphaëlle : Le Livre de Thot\" enregistre 3,73 millions de téléspectateurs et 22,6% de part de marché, une performance solide qui confirme la bonne tenue de la case face à la concurrence. La \"Star Academy\" sur TF1 peine à retrouver les scores de la semaine précédente, passant de 2,63 millions (17,4%) à 2,22 millions (14,0%) de téléspectateurs. France 3, avec \"Affaire conclue : Noël au château\", se positionne en troisième position, démontrant la fidélité de son public sur ce créneau. La stratégie de France 2 semble porter ses fruits en capitalisant sur des séries à succès, tandis que TF1 et M6 luttent pour capter une part significative de l'audience.",
@@ -194,7 +194,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-11-de-diciembre-2026/",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/First_Dates"
         },
         {
           "rank": 2,
@@ -233,7 +233,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-11-de-diciembre-2026/",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://www.google.com/search?q=%22La%C2%A0Voz%22+Antena+3+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/La_Voz"
         },
         {
           "rank": 5,
@@ -246,10 +246,10 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-11-de-diciembre-2026/",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://www.google.com/search?q=%22Horizonte%22+Cuatro+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Horizonte%2C_Cear%C3%A1"
         }
       ],
-      "scraped_at": "2026-12-13T04:49:48.890131Z",
+      "scraped_at": "2026-12-13T05:38:15.991652Z",
       "status": "ok",
       "error": null,
       "commentary": "Le divertissement \"First Dates\" sur Telecinco se positionne en tête des audiences du prime time ce vendredi 11 décembre, avec 964 000 téléspectateurs et 8.9% de part de marché. Ce score est cependant inférieur à celui de \"¡De Viernes !\" (Telecinco) le 4 décembre (888 000 téléspectateurs, mais 14.2% de PDM), illustrant une possible érosion de son lead-in. La chaîne publique La 1, avec son offre cinématographique, et La Sexta, avec un magazine d'actualité, se tiennent au coude-à-coude, démontrant une fragmentation des publics face à l'offre de divertissement. L'access prime time, dominé par \"El Hormiguero\" sur Antena 3 les jours précédents, n'a pas été fourni pour cette soirée, rendant difficile l'analyse de son impact direct sur les programmes qui suivent. La lutte pour le leadership du prime time sur la semaine, remportée par Antena 3, met en lumière la stratégie de cette dernière à capitaliser sur son access très puissant.",
@@ -274,7 +274,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-venerdi-11-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Sar%C3%A0+Sanremo%22+Rai+1+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Sanremo_Music_Festival_2027"
         },
         {
           "rank": 2,
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Harry+Potter+e+il+principe+mezzosangue%22+Italia+1+ratings"
         }
       ],
-      "scraped_at": "2026-12-13T04:49:53.457013Z",
+      "scraped_at": "2026-12-13T05:38:21.631183Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 11 décembre voit Rai 1 reconquérir la tête du prime time avec « Sarà Sanremo », attirant 3,98 millions de téléspectateurs et s'assurant 27,7% de part de marché. Ce score place la chaîne publique en nette amélioration par rapport à ses performances de la semaine écoulée, où ses programmes oscillent entre 2,31 et 3,17 millions de fidèles. La stratégie de Rai 1 semble privilégier les événements musicaux ou les fictions familiales pour capter un large public, contrastant avec les offres plus ciblées de ses concurrents. Rete 4, avec « Quarto Grado », maintient une présence solide en deuxième position, légèrement en retrait par rapport à la semaine précédente mais conservant une audience significative de 1,25 million de personnes. Nove, chaîne du groupe Discovery, confirme sa capacité à toucher une audience de niche avec le divertissement satirique de « Fratelli di Crozza », s'établissant à 1,06 million de téléspectateurs. Canale 5, malgré la diffusion de la fiction « Il Gattopardo », se retrouve en quatrième position, sous la barre du million, une performance en deçà de ses succès récents en divertissement comme « Tú Sí Que Vales » ou « This is Me ».",
       "commentary_date": "2026-12-11"
     }
   },
-  "last_updated": "2026-12-13T04:49:53.458370Z"
+  "last_updated": "2026-12-13T05:38:21.633071Z"
 }
