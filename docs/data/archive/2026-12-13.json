@@ -9,12 +9,26 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-14T03:57:41.797881Z",
+      "scraped_at": "2026-12-14T05:06:19.368972Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x72e394b07250>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
+    },
+    "DE": {
+      "country_code": "DE",
+      "country_name": "Allemagne",
+      "flag": "🇩🇪",
+      "date": "2026-12-13",
+      "source_name": "DWDL.de · Zahlenzentrale",
+      "source_url": "https://www.dwdl.de/zahlenzentrale/",
+      "entries": [],
+      "scraped_at": "2026-12-14T05:06:12.244077Z",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='www.dwdl.de', port=443): Max retries exceeded with url: /zahlenzentrale/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dwdl.de', port=443) at 0x7ae185576b90>, 'Connection to www.dwdl.de timed out. (connect timeout=30)'))",
+      "commentary": "Le journal de 20h de Das Erste s'impose en tête des audiences du 12 décembre avec 6,10 millions de téléspectateurs et 30,6% de part de marché, confirmant sa position de leader du prime time sur la semaine. Cette performance est notablement supérieure à celle enregistrée le 11 décembre (4,21 M, 20,8%), marquant une reprise après plusieurs jours à un niveau plus bas. La chaîne publique devance un téléfilm diffusé sur une autre chaîne (4,88 M, 23,3%), démontrant la résilience des offres d'information face aux fictions en première partie de soirée. La présence du « Tagesschau » en tête des audiences quatre soirs sur sept cette semaine souligne la stratégie de Das Erste de s'appuyer sur ses programmes d'information pour structurer sa grille. La compétition pour les audiences du prime time reste structurée entre les chaînes publiques historiques et les offres privées, bien que ces dernières ne figurent pas dans le top 4 de cette soirée.",
+      "commentary_date": "2026-12-12"
     }
   },
-  "last_updated": "2026-12-14T03:57:41.798104Z"
+  "last_updated": "2026-12-14T05:06:19.507522Z"
 }
