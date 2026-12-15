@@ -9,12 +9,92 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-15T06:30:42.250615Z",
+      "scraped_at": "2026-12-15T07:57:11.050066Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
+    },
+    "DE": {
+      "country_code": "DE",
+      "country_name": "Allemagne",
+      "flag": "🇩🇪",
+      "date": "2026-12-14",
+      "source_name": "DWDL.de · Zahlenzentrale",
+      "source_url": "https://www.dwdl.de/zahlenzentrale/",
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "ZDF",
+          "channel_color": "amber",
+          "program": "SOKO Potsdam",
+          "program_fr": null,
+          "viewers": 4894000,
+          "share": 21.6,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "fiction",
+          "category_emoji": "🎬",
+          "wikipedia_url": "https://en.wikipedia.org/wiki/SOKO_Potsdam"
+        },
+        {
+          "rank": 2,
+          "channel": "Das Erste",
+          "channel_color": "blue",
+          "program": "Tagesschau",
+          "program_fr": null,
+          "viewers": 4892000,
+          "share": 22.0,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Tagesschau"
+        },
+        {
+          "rank": 3,
+          "channel": "RTL",
+          "channel_color": "red",
+          "program": "Bauer sucht Frau Folge 11",
+          "program_fr": "L'amour est dans le pré",
+          "viewers": 3099000,
+          "share": 14.4,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22Bauer+sucht+Frau+Folge+11%22+RTL+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Naturgewalten Folge 2",
+          "program_fr": null,
+          "viewers": 2333000,
+          "share": 10.2,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Naturgewalten+Folge+2%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Ralf, der Bauernreporter Folge 6",
+          "program_fr": null,
+          "viewers": 1846000,
+          "share": 12.8,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://www.google.com/search?q=%22Ralf%2C+der+Bauernreporter+Folge+6%22+Autre+cha%C3%AEne+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-15T07:57:06.901392Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "Le 14 décembre, le prime time allemand voit un partage quasi-identique des premières places entre Das Erste et ZDF, avec « Tagesschau » et « SOKO Potsdam » enregistrant 4,89 millions de téléspectateurs et 21,6% à 22,0% de part de marché. Cette performance place les chaînes publiques en tête, confirmant leur positionnement face aux réseaux privés, où RTL parvient à maintenir une audience significative avec « Bauer sucht Frau » à 3,10 millions. Comparé à la semaine précédente, où Das Erste avait dominé avec un « Tatort » à 7,10 millions le 13 décembre, la soirée du 14 décembre affiche un niveau d'audience plus homogène entre les leaders. La présence de « Tagesschau » en tête des audiences la majorité de la semaine passée, sauf le dimanche dédié au « Tatort », souligne la force du rendez-vous d'information de Das Erste en semaine. La compétition semble se jouer sur la fidélisation des publics plus âgés par les chaînes publiques, tandis que les formats de divertissement privé cherchent à capter une part de marché stable.",
+      "commentary_date": "2026-12-14"
     }
   },
-  "last_updated": "2026-12-15T06:30:42.251682Z"
+  "last_updated": "2026-12-15T07:57:12.652212Z"
 }

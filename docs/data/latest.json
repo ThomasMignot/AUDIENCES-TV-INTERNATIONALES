@@ -5,55 +5,81 @@
       "country_code": "DE",
       "country_name": "Allemagne",
       "flag": "🇩🇪",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "source_name": "DWDL.de · Zahlenzentrale",
       "source_url": "https://www.dwdl.de/zahlenzentrale/",
       "entries": [
         {
           "rank": 1,
-          "channel": "Das Erste",
-          "channel_color": "blue",
-          "program": "Tatort: Heilung",
+          "channel": "ZDF",
+          "channel_color": "amber",
+          "program": "SOKO Potsdam",
           "program_fr": null,
-          "viewers": 7099000,
-          "share": 28.2,
+          "viewers": 4894000,
+          "share": 21.6,
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "fiction",
           "category_emoji": "🎬",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Tatort"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/SOKO_Potsdam"
         },
         {
           "rank": 2,
-          "channel": "ZDF",
-          "channel_color": "amber",
-          "program": "heute journal / Wetter",
+          "channel": "Das Erste",
+          "channel_color": "blue",
+          "program": "Tagesschau",
           "program_fr": null,
-          "viewers": 3737000,
-          "share": 16.8,
+          "viewers": 4892000,
+          "share": 22.0,
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://www.google.com/search?q=%22heute+journal%22+ZDF+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Tagesschau"
         },
         {
           "rank": 3,
+          "channel": "RTL",
+          "channel_color": "red",
+          "program": "Bauer sucht Frau Folge 11",
+          "program_fr": "L'amour est dans le pré",
+          "viewers": 3099000,
+          "share": 14.4,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22Bauer+sucht+Frau+Folge+11%22+RTL+ratings"
+        },
+        {
+          "rank": 4,
           "channel": "Autre chaîne",
           "channel_color": "gray",
-          "program": "Inga Lindström: Die Süße des Leb",
+          "program": "Naturgewalten Folge 2",
           "program_fr": null,
-          "viewers": 3493000,
-          "share": 13.9,
+          "viewers": 2333000,
+          "share": 10.2,
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Inga+Lindstr%C3%B6m%22+Autre+cha%C3%AEne+ratings"
+          "wikipedia_url": "https://www.google.com/search?q=%22Naturgewalten+Folge+2%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Ralf, der Bauernreporter Folge 6",
+          "program_fr": null,
+          "viewers": 1846000,
+          "share": 12.8,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://www.google.com/search?q=%22Ralf%2C+der+Bauernreporter+Folge+6%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-15T06:30:37.943506Z",
-      "status": "partial",
+      "scraped_at": "2026-12-15T07:57:06.901392Z",
+      "status": "ok",
       "error": null,
-      "commentary": "Le retour du « Tatort » sur Das Erste le 13 décembre, avec 7,10 millions de téléspectateurs et 28,2% de part de marché, marque une nette reprise par rapport aux scores des journaux télévisés qui avaient occupé la tête du prime time les jours précédents. Cette performance est toutefois inférieure à celle du « Tatort: Lucys Birthday » diffusé le 6 décembre, qui avait rassemblé 8,33 millions de personnes. La chaîne publique ZDF, avec son « heute journal / Wetter », se positionne en deuxième place, mais reste loin derrière le leader, consolidant sa présence sur ce créneau. Les chaînes privées peinent à rivaliser avec les programmes des diffuseurs publics, comme en témoigne la troisième place d'une fiction sur une chaîne non spécifiée, attirant 3,49 millions de téléspectateurs. La domination de Das Erste sur la semaine reste intacte, avec cinq soirées en tête du classement, principalement grâce à la force d'attraction de ses rendez-vous phares.",
-      "commentary_date": "2026-12-13"
+      "commentary": "Le 14 décembre, le prime time allemand voit un partage quasi-identique des premières places entre Das Erste et ZDF, avec « Tagesschau » et « SOKO Potsdam » enregistrant 4,89 millions de téléspectateurs et 21,6% à 22,0% de part de marché. Cette performance place les chaînes publiques en tête, confirmant leur positionnement face aux réseaux privés, où RTL parvient à maintenir une audience significative avec « Bauer sucht Frau » à 3,10 millions. Comparé à la semaine précédente, où Das Erste avait dominé avec un « Tatort » à 7,10 millions le 13 décembre, la soirée du 14 décembre affiche un niveau d'audience plus homogène entre les leaders. La présence de « Tagesschau » en tête des audiences la majorité de la semaine passée, sauf le dimanche dédié au « Tatort », souligne la force du rendez-vous d'information de Das Erste en semaine. La compétition semble se jouer sur la fidélisation des publics plus âgés par les chaînes publiques, tandis que les formats de divertissement privé cherchent à capter une part de marché stable.",
+      "commentary_date": "2026-12-14"
     },
     "ES": {
       "country_code": "ES",
@@ -129,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Gh+Vip%22+Telecinco+ratings"
         }
       ],
-      "scraped_at": "2026-12-15T06:30:38.704900Z",
+      "scraped_at": "2026-12-15T07:57:07.715132Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 13 décembre voit La 1 s'imposer en tête du prime time avec un film attirant 1,35 million de téléspectateurs, soit 12,5% de part de marché. Ce résultat permet à la chaîne publique de devancer la rencontre de football diffusée sur DAZN LaLiga, qui réunit 1,14 million d'amateurs du ballon rond (9,3% PDM). La stratégie de La 1 de programmer un film de \"Pelicula de la Semana\" semble porter ses fruits, contrastant avec les performances plus modestes d'Antena 3 et Telecinco ce soir-là. La chaîne du groupe Atresmedia enregistre 914 000 curieux pour la série \"El Secreto\" (10,8% PDM), tandis que le divertissement de Telecinco \"Gh Vip:Noche de Confesiones\" peine à dépasser les 656 000 téléspectateurs (8,6% PDM). Si Antena 3 domine le classement hebdomadaire du prime avec quatre soirées en tête, cette performance du 13 décembre marque un rééquilibrage ponctuel dans le paysage audiovisuel espagnol.",
@@ -143,7 +169,7 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-15T06:30:42.250615Z",
+      "scraped_at": "2026-12-15T07:57:11.050066Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
@@ -223,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Zelig+On%22+Italia+1+ratings"
         }
       ],
-      "scraped_at": "2026-12-15T06:30:41.228564Z",
+      "scraped_at": "2026-12-15T07:57:10.048202Z",
       "status": "ok",
       "error": null,
       "commentary": "Ce 13 décembre, la fiction de Canale 5, « Racconto di una Notte », s'impose avec 1,97 million de téléspectateurs et 13,9% de part de marché, devançant de peu la Rai 1 et sa programmation habituelle. La chaîne privée Mediaset confirme une stratégie de diversification de son offre en prime time, s'éloignant des succès des séries turques pour tenter la fiction nationale. Le divertissement de Nove, « Che Tempo Che Fa », maintient une audience significative à 1,81 million de curieux, se positionnant comme une alternative solide face aux deux grands acteurs du marché. La Rai 1, leader du prime sur la semaine écoulée avec 5 soirées sur 7, voit sa domination contestée par cette offre de Canale 5. Il s'agit d'une légère hausse par rapport à la première diffusion de « Racconto di una Notte » le 6 décembre (1,85 M, 13.2%), suggérant une stabilisation de son public.",
@@ -303,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Nom_de_la_rose_%28film%29"
         }
       ],
-      "scraped_at": "2026-12-15T06:30:33.432580Z",
+      "scraped_at": "2026-12-15T07:57:03.420071Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 13 décembre voit une compétition serrée entre France 3 et France 2, avec leurs fictions respectives se disputant la première place. La fiction de France 3, \"Saint-Pierre : Un fantôme du passé\", rassemble 2,37 millions de téléspectateurs (13,3% de PDM), tandis que \"Frères\" sur France 2 affiche 2,36 millions de spectateurs (14,2% PDM). Cette performance contraste avec le début de semaine, où France 2 dominait largement avec des scores supérieurs à 3 millions, notamment grâce à \"Astrid et Raphaëlle\" le 11 décembre (3,73 M, 22,6%). La troisième position est occupée par M6 avec \"Capital\", qui attire 2,24 millions de curieux (13,9% PDM), démontrant la capacité des magazines d'information à se positionner dans le trio de tête. La diffusion de \"Dune : Deuxième partie\" sur TF1, bien qu'en tête des chaînes privées avec 2,02 millions de téléspectateurs (15,1% PDM), ne parvient pas à s'imposer face aux offres des chaînes publiques dans ce contexte.",
       "commentary_date": "2026-12-13"
     }
   },
-  "last_updated": "2026-12-15T06:30:42.251998Z"
+  "last_updated": "2026-12-15T07:57:11.052462Z"
 }
