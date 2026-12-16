@@ -75,7 +75,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Ralf%2C+der+Bauernreporter+Folge+6%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-16T04:51:31.566346Z",
+      "scraped_at": "2026-12-16T06:04:18.569859Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 14 décembre, le prime time allemand voit un partage quasi-identique des premières places entre Das Erste et ZDF, avec « Tagesschau » et « SOKO Potsdam » enregistrant 4,89 millions de téléspectateurs et 21,6% à 22,0% de part de marché. Cette performance place les chaînes publiques en tête, confirmant leur positionnement face aux réseaux privés, où RTL parvient à maintenir une audience significative avec « Bauer sucht Frau » à 3,10 millions. Comparé à la semaine précédente, où Das Erste avait dominé avec un « Tatort » à 7,10 millions le 13 décembre, la soirée du 14 décembre affiche un niveau d'audience plus homogène entre les leaders. La présence de « Tagesschau » en tête des audiences la majorité de la semaine passée, sauf le dimanche dédié au « Tatort », souligne la force du rendez-vous d'information de Das Erste en semaine. La compétition semble se jouer sur la fidélisation des publics plus âgés par les chaînes publiques, tandis que les formats de divertissement privé cherchent à capter une part de marché stable.",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Cifras+y%C2%A0Letras%22+La+2+ratings"
         }
       ],
-      "scraped_at": "2026-12-16T04:51:32.922458Z",
+      "scraped_at": "2026-12-16T06:04:19.687905Z",
       "status": "ok",
       "error": null,
       "commentary": "Ce 14 décembre, Antena 3 confirme sa position dominante en tête du prime time avec \"El Hormiguero\", attirant 1,71 million de téléspectateurs, soit 14,0% de part de marché. Ce score s'inscrit dans une dynamique haussière par rapport à la semaine précédente, où le même programme atteignait 1,57 million (12,7%) le 9 décembre, et se rapproche du pic du 10 décembre (1,82 M, 15,2%). La chaîne publique La 1, avec \"La Revuelta\", parvient à se maintenir en deuxième position, rassemblant 1,44 million de personnes (11,9%), une audience stable par rapport aux jours précédents. La chaîne Cuatro prend la troisième place avec son magazine d'information \"Horizonte\" qui réalise 1,31 million de téléspectateurs (10,5%), une performance solide pour cette case horaire. Telecinco, traditionnellement un acteur majeur, voit \"First Dates\" se classer quatrième avec 1,02 million de curieux (8,2%), témoignant d'une certaine fragilité dans cette case face à la concurrence. La stratégie d'Antena 3 semble reposer sur la puissance de son access, \"El Hormiguero\", qui sert de puissant lead-in pour ses programmes de prime time, tandis que La 1 capitalise sur la visibilité de sa case du jeudi soir.",
@@ -169,9 +169,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-16T04:51:36.965062Z",
+      "scraped_at": "2026-12-16T06:04:53.460283Z",
       "status": "failed",
-      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
+      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x74e6eed77410>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22GialappaShow%22+TV8+ratings"
         }
       ],
-      "scraped_at": "2026-12-16T04:51:35.834042Z",
+      "scraped_at": "2026-12-16T06:04:23.140916Z",
       "status": "ok",
       "error": null,
       "commentary": "Canale 5 s'impose nettement ce 14 décembre avec « This is Me », attirant 3,06 millions de téléspectateurs et captant 24,0% de part de marché. Cette performance contraste avec la semaine précédente où le leadership du prime était plus disputé, Rai 1 ayant mené quatre soirées sur sept. La chaîne privée Mediaset confirme ainsi sa capacité à fédérer un large public en access et en prime, notamment avec des formats de divertissement ou de fiction. Rai 1, leader historique, se retrouve cette fois en seconde position avec « Una Storia più Grande di Noi », attirant 1,65 million de personnes, soit une baisse par rapport à ses scores des jours précédents. La troisième chaîne publique, Rai 3, maintient une audience stable avec son magazine d'information « Lo Stato delle Cose », preuve d'une fidélisation de son cœur de cible. La concurrence sur la case du prime time s'articule donc autour de la stratégie de Canale 5 qui semble trouver son rythme face à une Rai 1 plus fluctuante.",
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Vieil_Homme_et_l%27Enfant"
         }
       ],
-      "scraped_at": "2026-12-16T04:51:26.989338Z",
+      "scraped_at": "2026-12-16T06:04:14.758204Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 14 décembre, TF1 et M6 se disputent le leadership du prime time, avec respectivement 3,21 millions de téléspectateurs et 17,9% de part d'audience pour la fiction \"Le Noël de Mr. Hubert\", suivie de près par \"L'amour est dans le pré\" sur M6 (3,04 millions, 16,8%). France 2 et France 3 se positionnent en retrait, avec des scores respectifs de 2,40 millions (13,8%) et 1,82 million (12,6%). Cette performance de TF1, bien que solide, reste éloignée des chiffres exceptionnels enregistrés lors de l'élection de Miss France le 12 décembre, qui avait captivé 6,34 millions de personnes. Le succès récurrent de France 3 sur la semaine, avec trois soirées en tête du classement, témoigne de la fidélité de son public sur ce créneau. La fiction, comme le montre le résultat de TF1, semble retrouver une place prépondérante dans les stratégies de programmation des chaînes généralistes en cette période de fêtes. Arte, avec 1,29 million de téléspectateurs, confirme sa position de chaîne de niche sur ce créneau.",
       "commentary_date": "2026-12-14"
     }
   },
-  "last_updated": "2026-12-16T04:51:36.966306Z"
+  "last_updated": "2026-12-16T06:04:53.461166Z"
 }
