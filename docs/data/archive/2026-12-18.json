@@ -75,7 +75,7 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Ligne_10_du_m%C3%A9tro_de_Paris"
         }
       ],
-      "scraped_at": "2026-12-19T13:24:39.619754Z",
+      "scraped_at": "2026-12-19T14:56:50.849371Z",
       "status": "ok",
       "error": null,
       "commentary": "France 2 s'impose ce samedi 18 décembre avec la fiction \"Astrid et Raphaëlle\", captant 3,77 millions de téléspectateurs et 22,7% de part de marché. Cette performance place la chaîne publique largement en tête, devançant TF1 et son divertissement \"Stars à domicile variétés\" qui réunit 2,30 millions de personnes (14,4% PDM). La fiction de France 2 confirme ainsi sa bonne tenue face à la concurrence des chaînes privées, se situant dans la lignée de ses scores de la semaine précédente. France 5, avec un documentaire, parvient à se hisser en troisième position, démontrant une stratégie de niche efficace dans une case pourtant concurrentielle. Le handball féminin sur France 3, malgré son enjeu sportif, ne dépasse pas le million de curieux, signe d'une audience sportive plus segmentée.",
@@ -88,12 +88,78 @@
       "date": "2026-12-18",
       "source_name": "DWDL.de · Zahlenzentrale",
       "source_url": "https://www.dwdl.de/zahlenzentrale/",
-      "entries": [],
-      "scraped_at": "2026-12-19T13:25:13.275926Z",
-      "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.dwdl.de', port=443): Max retries exceeded with url: /zahlenzentrale/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dwdl.de', port=443) at 0x7f50da576c90>, 'Connection to www.dwdl.de timed out. (connect timeout=30)'))",
-      "commentary": "La fiction d'une chaîne non spécifiée, \"Der Zürich-Krimi\", s'adjuge la première place du prime time allemand le 17 décembre avec 5,21 millions de téléspectateurs et 23,1% de part de marché. Ce score la place légèrement au-dessus de la \"Tagesschau\" de Das Erste, qui enregistre 4,65 millions de fidèles et 22,1% de PDM, confirmant la prédominance des chaînes publiques dans cette case horaire. La fiction de ZDF, \"Die Bergretter\", complète le podium avec 4,16 millions de spectateurs et 18,4% de PDM. Par rapport à la semaine précédente, ce chiffre est en légère hausse comparé au 4,04 millions du 10 décembre, alors que le lead-in de la \"Tagesschau\" est stable. La soirée de ce jeudi voit une nette décrue pour les programmes de divertissement des chaînes privées, RTL ne parvenant pas à dépasser les 1,43 million pour la retransmission sportive. La domination de Das Erste sur les soirées de la semaine, avec quatre premières places, s'appuie sur une stratégie axée sur des formats d'information et de fiction grand public.",
-      "commentary_date": "2026-12-17"
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "Das Erste",
+          "channel_color": "blue",
+          "program": "Tagesschau",
+          "program_fr": null,
+          "viewers": 4534000,
+          "share": 21.7,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://www.google.com/search?q=%22Tagesschau%22+Das+Erste+ratings"
+        },
+        {
+          "rank": 2,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Die Chefin",
+          "program_fr": null,
+          "viewers": 4338000,
+          "share": 19.8,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Die+Chefin%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 3,
+          "channel": "ZDF",
+          "channel_color": "amber",
+          "program": "heute-show",
+          "program_fr": null,
+          "viewers": 3901000,
+          "share": 22.0,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22heute-show%22+ZDF+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Der kleine Lord",
+          "program_fr": null,
+          "viewers": 3667000,
+          "share": 16.8,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Der+kleine+Lord%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "RTL",
+          "channel_color": "red",
+          "program": "Let's Dance - Die große Weihnachts",
+          "program_fr": "Danse avec les stars",
+          "viewers": 1928000,
+          "share": 10.5,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "divertissement",
+          "category_emoji": "🎤",
+          "wikipedia_url": "https://www.google.com/search?q=%22Let%27s+Dance%22+RTL+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-19T14:56:55.223145Z",
+      "status": "ok",
+      "error": null,
+      "commentary": "Le 18 décembre, la soirée de prime time en Allemagne voit le journal de 20h de Das Erste s'imposer avec 4,53 millions de téléspectateurs et 21,7% de part de marché. Cette performance, bien que solide, marque un léger repli par rapport aux chiffres observés en milieu de semaine, notamment le 16 décembre où la même \"Tagesschau\" atteignait 5,34 millions de téléspectateurs. La chaîne publique ZDF positionne sa \"heute-show\" en troisième position, avec 3,90 millions de fidèles, confirmant sa capacité à capter une audience significative sur cette case. La série \"Die Chefin\", diffusée sur une chaîne non spécifiée, se place en deuxième position avec 4,34 millions de téléspectateurs, démontrant une certaine résilience face aux offres des chaînes historiques. La soirée témoigne de la prédominance des chaînes publiques sur les cibles plus âgées, tandis que RTL, avec son divertissement \"Let's Dance - Die große Weihnachts\", peine à dépasser les 10,5% de part de marché. La compétition pour le leadership du prime time reste ainsi largement disputée entre Das Erste et ZDF, avec des offres de fiction et d'information qui alternent les succès selon les jours.",
+      "commentary_date": "2026-12-18"
     },
     "ES": {
       "country_code": "ES",
@@ -114,7 +180,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-18-de-diciembre-2026/",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/First_Dates"
+          "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
         },
         {
           "rank": 2,
@@ -127,7 +193,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-18-de-diciembre-2026/",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/La_Voz"
+          "wikipedia_url": "https://www.google.com/search?q=%22La%C2%A0Voz%22+Antena+3+ratings"
         },
         {
           "rank": 3,
@@ -140,7 +206,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-18-de-diciembre-2026/",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Horizonte%2C_Cear%C3%A1"
+          "wikipedia_url": "https://www.google.com/search?q=%22Horizonte%22+Cuatro+ratings"
         },
         {
           "rank": 4,
@@ -169,7 +235,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Equipo+de%C2%A0Investigacion+%28el+Precio+de%C2%A0la%C2%A0Dulce+Navidad%29%22+La%C2%A0Sexta+ratings"
         }
       ],
-      "scraped_at": "2026-12-19T13:25:15.212409Z",
+      "scraped_at": "2026-12-19T14:56:56.178028Z",
       "status": "ok",
       "error": null,
       "commentary": "La finale de « La Voz » sur Antena 3, avec 1,10 million de téléspectateurs et 14,2% de part de marché, ne parvient pas à surpasser le divertissement « First Dates » de Telecinco, qui attire 1,11 million de personnes pour 10,3% de PDM. Cette performance de Telecinco, bien que modeste en part d'audience, marque une victoire sur son concurrent historique sur cette soirée. La chaîne publique La 1, avec son magazine d'information « Horizonte », réalise une performance notable pour Cuatro, attirant 843 000 curieux (7,9% PDM). Sur la semaine écoulée, Antena 3 a dominé le prime time quatre soirs sur sept, notamment grâce à la puissance de son access « El Hormiguero ». La diffusion de la finale de « La Voz » s'inscrit dans une stratégie de mise en avant de programmes à fort potentiel d'audience pour Antena 3, face à une concurrence qui adapte ses offres. La stratégie de Telecinco semble porter ses fruits sur ce créneau spécifique, en capitalisant sur des formats de divertissement établis.",
@@ -194,7 +260,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-venerdi-18-dicembre-2026",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Affari_tuoi"
+          "wikipedia_url": "https://www.google.com/search?q=%22Affari+Tuoi%22+Rai+1+ratings"
         },
         {
           "rank": 2,
@@ -207,7 +273,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-venerdi-18-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Once_Upon_a_Time..._in_Bethlehem"
+          "wikipedia_url": "https://www.google.com/search?q=%22Il+primo+Natale%22+Canale+5+ratings"
         },
         {
           "rank": 3,
@@ -249,7 +315,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22I+Migliori+Fratelli+di+Crozza%22+Nove+ratings"
         }
       ],
-      "scraped_at": "2026-12-19T13:25:18.575648Z",
+      "scraped_at": "2026-12-19T14:56:58.727684Z",
       "status": "ok",
       "error": null,
       "commentary": "Le divertissement d'« Affari Tuoi » sur Rai 1 s'impose ce dimanche 18 décembre avec 4,29 millions de téléspectateurs et 25,9% de part de marché, reconduisant sa position de leader sur la case du prime time. La chaîne publique confirme ainsi sa domination sur la semaine, ayant occupé la première place du podium lors de trois soirées. La contre-programmation de Canale 5 avec le film « Il primo Natale » rassemble 1,76 million de personnes, une performance inférieure à celle du divertissement « Tú Sí Que Vales » diffusé le 12 décembre (3,38 millions). La chaîne Rete 4 maintient une audience stable avec « Quarto Grado », attirant 1,22 million de curieux, une audience proche de sa moyenne hebdomadaire. Italia 1 et Nove, avec respectivement 845 000 et 647 000 téléspectateurs, peinent à capter une part significative du public face aux offres des deux principaux acteurs du marché.",
@@ -263,12 +329,12 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-19T13:25:20.795037Z",
+      "scraped_at": "2026-12-19T14:56:59.845938Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     }
   },
-  "last_updated": "2026-12-19T13:25:27.956250Z"
+  "last_updated": "2026-12-19T14:57:01.554695Z"
 }
