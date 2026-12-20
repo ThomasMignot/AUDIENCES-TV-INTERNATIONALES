@@ -75,7 +75,7 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/%C3%89chapp%C3%A9es_belles"
         }
       ],
-      "scraped_at": "2026-12-20T17:28:18.247291Z",
+      "scraped_at": "2026-12-20T18:25:41.392043Z",
       "status": "ok",
       "error": null,
       "commentary": "France 3 s'impose en tête des audiences ce 19 décembre avec une fiction diffusée en prime time, réunissant 3,31 millions de téléspectateurs et 20,0% de part d'audience. Ce score place la chaîne publique devant France 2 et son divertissement \"100 pour 100 logique\", qui atteint 2,73 millions de fidèles (18,1% PDM). TF1, avec \"Star Academy\", se retrouve en troisième position, captant 2,65 millions de téléspectateurs (15,7% PDM), un chiffre inférieur à celui de la fiction de France 3 comme observé précédemment. La stratégie de France 3 de programmer des fictions françaises en première partie de soirée semble porter ses fruits, confirmant sa position de leader sur trois soirées cette semaine. M6 et France 5 ferment la marche de ce top 5, témoignant de la difficulté des chaînes privées et d'une autre chaîne publique à rivaliser avec les offres de France 3 et France 2 sur cette case.",
@@ -142,7 +142,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Die+gro%C3%9Fe+Maus-Show%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-20T17:28:21.643983Z",
+      "scraped_at": "2026-12-20T18:25:45.738910Z",
       "status": "partial",
       "error": null,
       "commentary": "Le prime time allemand du 19 décembre voit un film de fiction sur une chaîne non spécifiée devancer le journal de Das Erste, une inversion inhabituelle pour cette case horaire. La chaîne publique ARD, qui a dominé la semaine avec cinq soirées en tête du classement, enregistre ici 5,47 millions de téléspectateurs et 24,9% de part de marché, contre 5,37 millions et 25,7% pour le \"Tagesschau\". Ce résultat contraste avec le 12 décembre, où le même journal avait rassemblé 6,10 millions de personnes et obtenu 30,6% de PDA. Le ZDF, troisième avec son journal \"heute journal\", affiche 3,37 millions de curieux et 16% de part de marché, confirmant la prédominance des chaînes publiques sur les audiences globales, souvent portée par les téléspectateurs plus âgés. L'écart de 1,1 million de téléspectateurs entre le premier programme et le \"Tagesschau\" suggère une stratégie de contre-programmation efficace de la chaîne privée.",
@@ -222,7 +222,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Malas+Lenguas+Noche%22+La+1+ratings"
         }
       ],
-      "scraped_at": "2026-12-20T17:28:22.543965Z",
+      "scraped_at": "2026-12-20T18:25:46.584527Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 19 décembre, Antena 3 s'impose en tête des audiences du prime time avec \"Juego de Pelotas\", réunissant 938 000 téléspectateurs et 9.5% de part de marché. Cette performance place la chaîne en tête des soirées de la semaine, dominant quatre des sept jours précédents, bien que le score de ce dimanche soit inférieur à celui de la semaine précédente (1.05 M, 10.8%). La chaîne sportive LaLiga TV par M+ talonne Antena 3 avec la retransmission d'un match de Liga, démontrant la force du sport dans les cases de diffusion premium. Telecinco, acteur historique du duopole, se positionne en troisième place avec une offre cinéma, tandis que La 1, la chaîne publique, voit son score légèrement inférieur à la moyenne de la semaine malgré une case de fiction reconnue. La faiblesse de la proposition de La 1 sur cette soirée se distingue par rapport à ses succès récents, notamment lors de la diffusion de rencontres de Copa del Rey ou de ses programmes phares comme \"La Revuelta\".",
@@ -260,7 +260,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-sabato-19-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Il+Volo%22+Canale+5+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Il_Volo"
         },
         {
           "rank": 3,
@@ -302,7 +302,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22F.b.i.%22+Rai+2+ratings"
         }
       ],
-      "scraped_at": "2026-12-20T17:28:25.148956Z",
+      "scraped_at": "2026-12-20T18:25:49.618736Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 19 décembre voit le retour de \"Ballando con le Stelle\" sur Rai 1, qui reprend la tête du prime time avec 3,39 millions de téléspectateurs et 34,5% de part de marché. Ce score représente une nette progression par rapport à la diffusion du 12 décembre, où le même programme avait rassemblé 2,77 millions de personnes (27,3% PDM). La chaîne privée Canale 5, leader sur trois des sept soirées précédentes avec des programmes comme \"Tú Sí Que Vales\" ou \"This is Me\", se retrouve reléguée en seconde position avec \"Il Volo – Uno per Tutti\" et 1,46 million de fidèles. La lutte pour la tête du prime time se joue donc principalement entre Rai 1 et Canale 5, ces deux groupes historiques se disputant l'audience du début de semaine. Les autres chaînes généralistes, Italia 1 et Rai 2, peinent à dépasser les 5% de part de marché avec leurs offres de fiction et de divertissement plus ciblées.",
@@ -316,12 +316,12 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-20T17:28:55.471472Z",
+      "scraped_at": "2026-12-20T18:26:19.953529Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7f94e687b910>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7f979097fb90>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     }
   },
-  "last_updated": "2026-12-20T17:28:55.471999Z"
+  "last_updated": "2026-12-20T18:26:19.954073Z"
 }
