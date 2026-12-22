@@ -75,7 +75,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Die+Wahrheit+%C3%BCber+Feinkost+von+Ald%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-22T19:34:23.998062Z",
+      "scraped_at": "2026-12-22T20:26:08.518542Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 21 décembre voit une émulation inédite entre une chaîne non identifiée et les diffuseurs publics historiques, avec un téléfilm qui capte 7,43 millions de téléspectateurs et 31,0% de part de marché. Ce score dépasse significativement les performances habituelles de Das Erste et ZDF, qui se classent respectivement deuxième et troisième avec leurs journaux télévisés. Comparé à la semaine précédente, où Das Erste menait la danse quatre soirs sur sept, cette intrusion d'un nouveau leader sur la case du prime time marque une rupture dans la dynamique concurrentielle. Le divertissement de RTL, « Bauer sucht Frau », réalise une performance moindre que lors de ses précédentes diffusions, attestant de la difficulté des chaînes privées à rivaliser sur ce créneau face à des offres plus événementielles ou institutionnelles. La prédominance des chaînes publiques sur les cibles seniors est ainsi mise à mal par une offre de fiction qui séduit un public plus large.",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0Intermedio%22+La%C2%A0Sexta+ratings"
         }
       ],
-      "scraped_at": "2026-12-22T19:34:25.159932Z",
+      "scraped_at": "2026-12-22T20:26:09.867883Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 21 décembre, Antena 3 confirme sa position de leader du prime en semaine avec \"El Hormiguero\", qui rassemble 1,79 million de téléspectateurs et 14,7% de part de marché. Ce score est en légère hausse par rapport à la semaine précédente, où le même programme réunissait 1,71 million de personnes le 14 décembre. La chaîne publique La 1, avec \"La Revuelta\", se positionne en deuxième chaîne avec 1,24 million de fidèles (10,4% PDM), un niveau stable par rapport à sa moyenne hebdomadaire sur la période étudiée. Cuatro maintient une présence dans le top 3 grâce à son magazine d'information \"Horizonte\", attirant 1,06 million de téléspectateurs (8,7% PDM), tandis que Telecinco et La Sexta ferment le classement des chaînes généralistes. La présence du football, notamment lors de la soirée du 15 décembre avec un match de Copa del Rey sur La 1 (2,14 M, 16,6%), souligne l'impact des événements sportifs sur les audiences.",
@@ -169,9 +169,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-22T19:34:58.742556Z",
+      "scraped_at": "2026-12-22T20:26:14.376364Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7f9e34677010>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Magma%22+La7+ratings"
         }
       ],
-      "scraped_at": "2026-12-22T19:34:28.412512Z",
+      "scraped_at": "2026-12-22T20:26:13.199203Z",
       "status": "ok",
       "error": null,
       "commentary": "Ce 21 décembre, le divertissement de Rai 1 « Doc Celebration Show » s'impose en tête du prime avec 2,91 millions de téléspectateurs et 20,8% de part de marché, confirmant la position de leader historique de la chaîne publique. La compétition avec Canale 5, qui proposait « Il Club dell’1% », se solde par un écart de 290 000 curieux, une différence moindre que lors des soirées précédentes où le score de Canale 5 était plus proche. La stratégie de Rai 1 semble porter ses fruits en occupant la tête du classement quatre soirs sur sept durant la semaine écoulée, notamment avec des scores élevés pour « Affari Tuoi » et « Ballando con le Stelle ». Rai 2 et Italia 1 se partagent les audiences plus modestes, avec des programmes de fiction et de cinéma attirant respectivement 1,08 million et 755 000 spectateurs. La7, quant à elle, capitalise sur son créneau d'information et de débat avec « Magma », rassemblant 651 000 téléspectateurs.",
@@ -274,7 +274,7 @@
           "source_url": "https://www.ozap.com/actu/audiences-quel-score-pour-le-nouveau-telefilm-de-noel-le-noel-sans-fin-de-la-famille-berger-sur-tf1/658476",
           "category": "fiction",
           "category_emoji": "🎬",
-          "wikipedia_url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/Mathilde_Panot"
         },
         {
           "rank": 2,
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Rio_Bravo"
         }
       ],
-      "scraped_at": "2026-12-22T19:34:19.398150Z",
+      "scraped_at": "2026-12-22T20:26:04.027247Z",
       "status": "ok",
       "error": null,
       "commentary": "TF1 reprend la tête du prime time ce 21 décembre avec la fiction « Le Noël sans fin de la famille Berger » et 2,86 millions de téléspectateurs, soit 17,2% de part de marché. Cette performance marque un recul par rapport aux 3,21 millions enregistrés la semaine précédente pour une autre fiction de Noël, « Le Noël de Mr. Hubert ». M6 et France 2 se retrouvent au coude-à-coude, avec respectivement 2,14 millions de téléspectateurs pour la diffusion d'« Astérix » et 2,14 millions pour « Meurtres au Paradis », des scores légèrement inférieurs à leurs moyennes de la semaine. La stratégie de France 3, qui a dominé le classement trois soirs sur sept, semble moins opérante ce jeudi, avec 1,65 million de curieux pour « Mon petit doigt m'a dit ». La fragmentation des audiences, accentuée par la TNT, continue de rendre le leadership du prime time fluctuant pour les chaînes historiques.",
       "commentary_date": "2026-12-21"
     }
   },
-  "last_updated": "2026-12-22T19:34:58.743948Z"
+  "last_updated": "2026-12-22T20:26:14.380583Z"
 }
