@@ -33,7 +33,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://www.google.com/search?q=%22Tagesschau%22+Das+Erste+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Tagesschau"
         },
         {
           "rank": 3,
@@ -75,7 +75,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Eine+zauberhafte+Nanny%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-24T14:57:39.702554Z",
+      "scraped_at": "2026-12-24T16:24:19.288877Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 23 décembre, ZDF s'impose en tête des audiences de prime time avec la fiction « Friesland – Mörderische Bescherung » qui rassemble 5,91 millions de téléspectateurs, soit 25,4% de part de marché. Ce résultat place la chaîne publique devant Das Erste et son journal « Tagesschau », qui enregistre 4,69 millions de curieux (22,1% PDM). La semaine précédente, Das Erste avait mené les audiences quatre fois sur sept, démontrant la prédominance des chaînes publiques dans le paysage audiovisuel allemand, particulièrement auprès des publics plus âgés. La contre-programmation des chaînes privées semble ici moins efficace, les programmes de divertissement et de fiction proposés par des chaînes non spécifiées atteignant des scores significativement inférieurs. La compétition pour le lead-in en access et la fidélisation du public en prime time restent des enjeux majeurs pour l'ensemble des diffuseurs durant cette période de fêtes.",
@@ -139,7 +139,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-23-de-diciembre-2026/",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/First_Dates"
         },
         {
           "rank": 5,
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Cifras+y%C2%A0Letras%22+La+2+ratings"
         }
       ],
-      "scraped_at": "2026-12-24T14:57:42.084302Z",
+      "scraped_at": "2026-12-24T16:24:20.076725Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 23 décembre, Antena 3 confirme sa domination sur la case du prime time avec \"El Hormiguero\", qui rassemble 1,50 million de téléspectateurs et 13,5% de part de marché. Ce chiffre est en légère baisse par rapport à la performance du 22 décembre (1,51 M, 13,0%), mais reste supérieur à la moyenne de la semaine qui voit la chaîne s'imposer cinq soirs sur sept. La chaîne publique La 1, avec \"La Revuelta\", se positionne en deuxième position avec 1,11 million de curieux (10,2%), une audience stable par rapport à la veille (1,28 M, 11,2%). La chaîne Cuatro maintient son offre d'information avec \"Horizonte\", qui capte 1,10 million de téléspectateurs (9,9%), une audience en progression par rapport aux jours précédents. Cette configuration met en lumière la difficulté des autres programmes à déloger le format de divertissement d'Antena 3 en début de soirée, stratégie renforcée par la puissance de son access.",
@@ -169,9 +169,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-24T14:58:16.291413Z",
+      "scraped_at": "2026-12-24T16:24:53.156965Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7fe5b601d910>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7f5708477010>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Una+Giornata+Particolare%22+La7+ratings"
         }
       ],
-      "scraped_at": "2026-12-24T14:57:45.932881Z",
+      "scraped_at": "2026-12-24T16:24:22.827232Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 23 décembre voit Canale 5 prendre la tête du prime time avec le divertissement \"Panariello sotto l’Albero\", qui rassemble 2,20 millions de téléspectateurs et 18,6% de part de marché. Ce score est légèrement inférieur à celui de l'émission du même nom proposée le 16 décembre (2,35 M, 18.9%), mais confirme la capacité de la chaîne privée à capter un large public en cette période de fêtes. Rai 1, malgré un film de Noël en deuxième position avec 2,04 millions de personnes (12.9% PDM), n'atteint pas les chiffres habituels de sa case, où le jeu \"Affari Tuoi\" avait pourtant dépassé les 4 millions de téléspectateurs le 18 décembre. La chaîne publique se retrouve ainsi devancée par sa concurrente privée, une configuration moins fréquente sur la semaine écoulée où Rai 1 avait mené quatre soirées sur sept. Rai 3 et Rai 2 se positionnent ensuite avec des programmes d'information et de fiction, tandis que La7 ferme ce top 5 avec une offre plus confidentielle.",
@@ -287,7 +287,7 @@
           "source_url": "https://www.ozap.com/actu/audiences-quel-score-pour-a-finale-de-la-france-a-un-incroyable-talent-sur-m6-face-au-lancement-de-la-serie-lucky-luke-de-france-2/658518",
           "category": "fiction",
           "category_emoji": "🎬",
-          "wikipedia_url": "https://fr.wikipedia.org/wiki/Les_Boules_de_No%C3%ABl"
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/Boule_de_No%C3%ABl"
         },
         {
           "rank": 3,
@@ -300,7 +300,7 @@
           "source_url": "https://www.ozap.com/actu/audiences-quel-score-pour-a-finale-de-la-france-a-un-incroyable-talent-sur-m6-face-au-lancement-de-la-serie-lucky-luke-de-france-2/658518",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://fr.wikipedia.org/wiki/Laurent_Luyat"
+          "wikipedia_url": "https://fr.wikipedia.org/wiki/YouTube"
         },
         {
           "rank": 4,
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Goscinny"
         }
       ],
-      "scraped_at": "2026-12-24T14:57:32.937378Z",
+      "scraped_at": "2026-12-24T16:24:15.169630Z",
       "status": "ok",
       "error": null,
       "commentary": "La finale de \"La France a un incroyable talent\" sur M6 s'impose en tête des audiences ce 23 décembre avec 3,15 millions de téléspectateurs et 17,8% de part de marché. Cette performance permet à la chaîne privée de se distinguer dans une soirée où les chaînes historiques peinent à mobiliser autant. La fiction de TF1, \"Les Boules de Noël\", se positionne en deuxième place, mais avec un écart significatif de près de 730 000 spectateurs. Comparé à la semaine précédente, où France 2 dominait régulièrement avec des fictions ou des programmes culturels atteignant parfois plus de 3 millions de fidèles, cette soirée marque un rééquilibrage des forces. La présence d'Arte en quatrième position, avec 1,61 million de curieux pour un western, témoigne de la capacité de certaines chaînes à capter des niches d'audience spécifiques, loin des stratégies de masse des deux premières chaînes. La case du samedi soir, traditionnellement disputée, voit ainsi une offre variée où le divertissement familial de M6 prend le dessus sur la fiction ou les documentaires.",
       "commentary_date": "2026-12-23"
     }
   },
-  "last_updated": "2026-12-24T14:58:16.292443Z"
+  "last_updated": "2026-12-24T16:24:53.158668Z"
 }
