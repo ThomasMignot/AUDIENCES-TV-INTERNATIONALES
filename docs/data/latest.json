@@ -33,7 +33,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Kevin%22+Autre+cha%C3%AEne+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Kevin"
         },
         {
           "rank": 3,
@@ -59,7 +59,7 @@
           "source_url": "https://www.dwdl.de/zahlenzentrale/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Alle+Jahre+wieder%22+Autre+cha%C3%AEne+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Alle_Jahre_wieder"
         },
         {
           "rank": 5,
@@ -75,7 +75,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Der+%27Bares+f%C3%BCr+Rares%27-Weihnachtsab%22+ZDF+ratings"
         }
       ],
-      "scraped_at": "2026-12-25T19:51:47.392227Z",
+      "scraped_at": "2026-12-25T21:16:01.545059Z",
       "status": "ok",
       "error": null,
       "commentary": "La veille de Noël, le paysage audiovisuel allemand présente une configuration singulière, marquée par une forte présence de films et de programmes thématiques. Le journal \"Tagesschau\" sur Das Erste se maintient en tête avec 2,27 millions de téléspectateurs et 22,7% de part de marché, mais sa position est moins dominante que lors des soirées précédentes de la semaine. La chaîne privée qui diffuse \"Kevin - Allein zu Haus\" se positionne en deuxième place avec 2,27 millions de téléspectateurs, une performance notable dans cette case horaire. Comparé aux chiffres des jours précédents, où des fictions comme \"Nord Nord Mord\" atteignaient plus de 7 millions de téléspectateurs, cette soirée enregistre une baisse d'audience globale pour les programmes les plus suivis. Les chaînes publiques, qui dominent habituellement sur les cibles plus âgées, voient leur audience concurrencée par des offres plus grand public. Le divertissement de ZDF, \"Der 'Bares für Rares'-Weihnachtsab\", réalise une part de marché de 7,8%, témoignant d'une fragmentation des audiences ce soir-là.",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Cifras+y%C2%A0Letras%22+La+2+ratings"
         }
       ],
-      "scraped_at": "2026-12-25T19:51:48.363129Z",
+      "scraped_at": "2026-12-25T21:16:03.877582Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 23 décembre, Antena 3 confirme sa domination sur la case du prime time avec \"El Hormiguero\", qui rassemble 1,50 million de téléspectateurs et 13,5% de part de marché. Ce chiffre est en légère baisse par rapport à la performance du 22 décembre (1,51 M, 13,0%), mais reste supérieur à la moyenne de la semaine qui voit la chaîne s'imposer cinq soirs sur sept. La chaîne publique La 1, avec \"La Revuelta\", se positionne en deuxième position avec 1,11 million de curieux (10,2%), une audience stable par rapport à la veille (1,28 M, 11,2%). La chaîne Cuatro maintient son offre d'information avec \"Horizonte\", qui capte 1,10 million de téléspectateurs (9,9%), une audience en progression par rapport aux jours précédents. Cette configuration met en lumière la difficulté des autres programmes à déloger le format de divertissement d'Antena 3 en début de soirée, stratégie renforcée par la puissance de son access.",
@@ -169,9 +169,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-25T19:52:21.224300Z",
+      "scraped_at": "2026-12-25T21:16:07.364403Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7f1dca387e50>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Hachiko%22+Rete+4+ratings"
         }
       ],
-      "scraped_at": "2026-12-25T19:51:50.889655Z",
+      "scraped_at": "2026-12-25T21:16:06.282191Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 24 décembre, la compétition pour le prime time italien voit s'affronter les principaux acteurs du duopole Rai-Mediaset, avec une légère prédominance de Canale 5 sur le nombre de téléspectateurs. La soirée de Noël enregistre des chiffres significatifs pour les programmes diffusés, notamment « Una poltrona per due » sur Italia 1, qui attire 2,18 millions de personnes, et « Il Volo – Christmas Night » sur Canale 5, avec 2,09 millions de téléspectateurs. Rai 1, leader historique du marché, se positionne avec sa « Santa Messa di Natale » à 2,04 millions de téléspectateurs, une performance solide mais inférieure à celle de la veille sur Canale 5 avec « Panariello sotto l’Albero » (2,20 M, 18.6%). La comparaison avec le reste de la semaine montre une fragmentation des audiences, avec des pics ponctuels comme la Supercoupe italienne le 22 décembre sur Canale 5 (5,96 M, 30.5%). La présence d'un film comme « Una poltrona per due » en tête des audiences sur Italia 1, chaîne du groupe Mediaset traditionnellement plus jeune, suggère une stratégie de fidélisation sur cette case horaire.",
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Pierre_Lapin_2_%3A_Panique_en_ville"
         }
       ],
-      "scraped_at": "2026-12-25T19:51:43.403115Z",
+      "scraped_at": "2026-12-25T21:15:56.455926Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 24 décembre, TF1 s'impose avec son divertissement spécial Noël, « Les 12 Coups de Noël », attirant 2,98 millions de téléspectateurs et réalisant une part d'audience de 28,3%. Ce score place la chaîne privée en tête, effaçant la domination de France 3 sur les soirées précédentes de la semaine. France 3, pourtant leader sur la semaine avec trois victoires, se retrouve reléguée à la seconde place avec la diffusion du film « Le Bon, la Brute et le Truand » (1,50 million, 15,8%). France 2, avec son divertissement « Le Père Noël a de la fantaisie », ne parvient pas à dépasser le million de fidèles (1,12 million, 11,4%), marquant un recul par rapport aux performances de ses fictions des jours précédents. La TNT, représentée par TMC et M6 dans ce top 5, peine à dépasser les 5% de part d'audience, témoignant de la concentration des publics sur les chaînes historiques pour cette soirée festive.",
       "commentary_date": "2026-12-24"
     }
   },
-  "last_updated": "2026-12-25T19:52:21.226918Z"
+  "last_updated": "2026-12-25T21:16:07.366307Z"
 }
