@@ -75,7 +75,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Wer+wird+Million%C3%A4r%3F%22+RTL+ratings"
         }
       ],
-      "scraped_at": "2026-12-26T15:39:06.067173Z",
+      "scraped_at": "2026-12-26T16:39:20.229344Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 25 décembre, la « Tagesschau » sur Das Erste maintient sa position de leader du prime time avec 4,56 millions de téléspectateurs et 23,0% de part de marché, une performance stable par rapport à la semaine précédente. La soirée voit la programmation de discours présidentiels et de divertissements festifs, captant des audiences significatives, notamment 3,86 millions pour le discours du président fédéral. La présence de « Die Helene Fischer-Show » et de « Wer wird Millionär? » témoigne de la stratégie des chaînes publiques et privées de proposer des programmes familiaux en cette période. Sur la semaine écoulée, Das Erste a dominé les soirées à quatre reprises, confirmant sa force sur le créneau, bien que des programmations spéciales sur d'autres chaînes aient pu générer des pics d'audience ponctuels. L'analyse des données montre une résilience des chaînes publiques face aux offres de divertissement des groupes privés, particulièrement sur les cases de fin d'année.",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22El%C2%A0Blockbuster+%28Red+One%29%22+Cuatro+ratings"
         }
       ],
-      "scraped_at": "2026-12-26T15:39:08.207974Z",
+      "scraped_at": "2026-12-26T16:39:21.248275Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 25 décembre, La 1 s'empare de la tête des audiences du prime time avec la diffusion du film \"Ruge Conmigo (Mufasa:el Rey Leon)\", attirant 1,39 million de téléspectateurs et 13,5% de part de marché. Ce score place le service public espagnol devant Antena 3 et son offre cinématographique habituelle, \"El Peliculon\", qui rassemble 957 000 personnes (9,7% PDM). La performance de La 1 contraste avec la domination d'Antena 3 sur les soirées de la semaine écoulée, où le programme de divertissement \"El Hormiguero\" s'était imposé quatre fois comme leader, atteignant même 1,79 million de fidèles le 21 décembre. La chaîne privée Telecinco, avec son format de divertissement \"First Dates\", se positionne en troisième place avec 875 000 spectateurs (8,1% PDM), un score inférieur à celui obtenu le 18 décembre (1,11 million, 10,3% PDM). La programmation du jour, axée sur le cinéma, semble avoir déplacé les habitudes de consommation habituelles, notamment celles structurées par les rendez-vous réguliers comme \"El Hormiguero\" en access.",
@@ -169,9 +169,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-26T15:39:43.064909Z",
+      "scraped_at": "2026-12-26T16:39:54.291658Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7f0d12b87e50>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7f385b62bbd0>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -246,10 +246,10 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-venerdi-25-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Elf_Me"
+          "wikipedia_url": "https://www.google.com/search?q=%22Elf+Me%22+Rai+2+ratings"
         }
       ],
-      "scraped_at": "2026-12-26T15:39:12.647516Z",
+      "scraped_at": "2026-12-26T16:39:23.952935Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 25 décembre, Rai 1 s'impose en tête des audiences du prime time avec « Stanotte a… Palermo », captant 2,57 millions de téléspectateurs et 18,4% de part de marché. Cette performance la place nettement devant Canale 5 et son « Concerto di Natale » (1,78 M, 16,2%), marquant une inversion par rapport à la soirée du 23 décembre où Canale 5 avait devancé Rai 1. La stratégie de Rai 1, qui mise sur des programmes culturels ou documentaires pour les fêtes, semble trouver son public, tandis que Canale 5, plus orienté divertissement familial, affiche une part de marché inférieure à sa moyenne sur la semaine écoulée. Les chaînes de la TNT, Italia 1 et Rete 4, se positionnent ensuite avec des films, des parts de marché plus modestes, démontrant la difficulté de cette case horaire face aux offres historiques des deux principaux groupes audiovisuels. La soirée du 24 décembre, dominée par Italia 1 avec une rediffusion, illustre la spécificité des audiences de la veille de Noël, souvent marquées par des choix plus éclectiques.",
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Chantons_sous_la_pluie"
         }
       ],
-      "scraped_at": "2026-12-26T15:39:01.424938Z",
+      "scraped_at": "2026-12-26T16:39:16.980649Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 25 décembre voit TF1 reprendre la tête du prime avec la fiction « La Mule », rassemblant 2,99 millions de téléspectateurs et 22,1% de part d'audience. Ce score la place devant France 2 et sa série « Astrid, Raphaëlle et Alexandra Ehle : Œil pour Œil », qui enregistre 2,75 millions de fidèles (18,4% de PDA). La comparaison avec la semaine précédente révèle une inversion des positions, France 2 ayant mené le classement lors de deux soirées sur sept sur la période étudiée. M6, avec « Astérix : Le Domaine des Dieux », se positionne en troisième place avec 1,70 million de spectateurs (11,2% de PDA), un chiffre inférieur à celui de « La France a un incroyable talent » du 23 décembre (3,15 M). L'offre de chaînes historiques gratuites, bien que stable, continue de composer avec la fragmentation induite par la TNT, particulièrement sensible sur les cases d'access et de prime time.",
       "commentary_date": "2026-12-25"
     }
   },
-  "last_updated": "2026-12-26T15:39:43.066213Z"
+  "last_updated": "2026-12-26T16:39:54.293114Z"
 }
