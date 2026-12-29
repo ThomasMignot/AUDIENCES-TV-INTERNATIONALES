@@ -9,9 +9,9 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-29T17:10:58.664599Z",
+      "scraped_at": "2026-12-29T18:17:20.462349Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7fd32097fa90>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     },
@@ -89,7 +89,7 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Myst%C3%A8re_de_la_chambre_jaune"
         }
       ],
-      "scraped_at": "2026-12-29T17:10:18.255030Z",
+      "scraped_at": "2026-12-29T18:17:09.039335Z",
       "status": "ok",
       "error": null,
       "commentary": "France 2 s'impose ce 28 décembre avec une fiction inédite, \"Meurtres au Paradis\", qui rassemble 2,64 millions de téléspectateurs et 16,4% de part d'audience. La chaîne publique devance France 3 et sa programmation cinématographique, tandis que TF1, leader sur la semaine écoulée, se retrouve troisième avec \"Joséphine, ange gardien\". Cette performance de France 2 marque une rupture par rapport aux soirées précédentes, où TF1 ou France 3 dominaient régulièrement, souvent avec des films ou des événements spéciaux. La stratégie de France 2 semble porter ses fruits dans la case du prime time, attirant un public fidèle à ses séries policières. La comparaison avec la semaine précédente montre une reconfiguration des forces en présence, TF1 affichant un recul significatif par rapport à ses scores de Noël. M6 et Arte ferment la marche, confirmant la difficulté des chaînes privées comme M6 à rivaliser avec les offres des groupes publics dans cette période post-festive.",
@@ -169,7 +169,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Pumuckl+und+das+gro%C3%9Fe+Missverst%C3%A4n%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2026-12-29T17:10:22.654204Z",
+      "scraped_at": "2026-12-29T18:17:14.113837Z",
       "status": "ok",
       "error": null,
       "commentary": "La « Tagesschau » de Das Erste s'impose de nouveau en tête du prime time, rassemblant 5,69 millions de téléspectateurs et 25,1% de part de marché. Ce score la place nettement devant la concurrence, bien que légèrement en retrait par rapport aux pics enregistrés la semaine précédente, notamment le 26 décembre avec 5,53 millions (26,6% PDM) et surtout le 27 décembre avec le succès du « Tatort » (7,17 millions, 29,3% PDM). La programmation d'un film en plusieurs parties sur une autre chaîne, « Die falsche Tochter », témoigne d'une stratégie de fidélisation sur la soirée, mais ne parvient pas à rivaliser avec l'information de service public. Les chaînes publiques confirment leur ancrage sur les tranches d'âge plus âgées, un schéma traditionnel face aux chaînes privées qui peinent à capter une audience significative sur cette case horaire. La domination de Das Erste sur cinq soirées de la semaine passée souligne la force de ses programmes d'information et de fiction dans le paysage audiovisuel allemand.",
@@ -249,7 +249,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Cifras+y%C2%A0Letras%22+La+2+ratings"
         }
       ],
-      "scraped_at": "2026-12-29T17:10:24.410830Z",
+      "scraped_at": "2026-12-29T18:17:15.570472Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 28 décembre voit Antena 3 reprendre la tête du prime avec \"El Hormiguero\", qui réunit 1,20 million de téléspectateurs et 10,3% de part de marché. Ce chiffre est toutefois inférieur aux scores enregistrés par le même programme la semaine précédente, où il atteignait 1,50 million de fidèles le 23 décembre. La chaîne généraliste du groupe Atresmedia confirme sa position de leader sur la semaine écoulée, ayant remporté quatre des six soirées analysées. Cuatro, avec son magazine d'information \"Horizonte\", se maintient en deuxième position avec 1,13 million de téléspectateurs (9,9% PDM), montrant une certaine stabilité par rapport aux jours précédents. La 1, qui avait brillé avec des offres cinématographiques et des magazines d'information en milieu de semaine, se retrouve cette fois en quatrième position avec la \"Gala Inocente 2026\" (768 000 téléspectateurs, 11,3% PDM), tandis que Telecinco peine à trouver son public avec \"First Dates\" (870 000 téléspectateurs, 7,6% PDM).",
@@ -313,7 +313,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-lunedi-28-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://www.google.com/search?q=%22Dune%22+Italia+1+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Dune"
         },
         {
           "rank": 5,
@@ -329,12 +329,12 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Zona+Bianca%22+Rete+4+ratings"
         }
       ],
-      "scraped_at": "2026-12-29T17:10:28.306479Z",
+      "scraped_at": "2026-12-29T18:17:18.932448Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 28 décembre voit Rai 1 reprendre sa position de leader du prime time avec « Vicky e il suo cucciolo », attirant 2,78 millions de téléspectateurs et 16,7% de part de marché. Cette performance marque un léger recul par rapport à son score du 21 décembre (2,91 M, 20.8%), mais reste supérieure à la plupart des autres offres de la semaine. Canale 5, avec « Il Club dell’1% », se positionne en deuxième place avec 2,54 millions de curieux (1.0% PDM), un score stable par rapport à la semaine précédente. Le duel entre les deux principales chaînes généralistes s'observe dans la lutte pour le lead-in, Rai 1 tentant de capitaliser sur son audience historique face à l'offre plus axée sur le divertissement de Canale 5. Rai 2 et Italia 1 se partagent une audience plus restreinte, respectivement avec 1,17 million (7.1% PDM) et 892 000 téléspectateurs (6.6% PDM).",
       "commentary_date": "2026-12-28"
     }
   },
-  "last_updated": "2026-12-29T17:10:58.664935Z"
+  "last_updated": "2026-12-29T18:17:20.463338Z"
 }
