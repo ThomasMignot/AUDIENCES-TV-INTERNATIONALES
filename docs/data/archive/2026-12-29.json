@@ -75,7 +75,7 @@
           "wikipedia_url": "https://fr.wikipedia.org/wiki/Virginie_Efira"
         }
       ],
-      "scraped_at": "2026-12-30T20:46:57.816414Z",
+      "scraped_at": "2026-12-30T21:59:25.874152Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 29 décembre, France 3 s'empare de la tête des audiences avec une fiction, « Tom et Lola : À contre-courant », attirant 3,03 millions de téléspectateurs et 17,3% de part d'audience. Ce score la place légèrement devant France 2 et son divertissement « Prodiges Variétés », qui réunit 2,98 millions de personnes (19,5% PDM). Cette performance de France 3 confirme sa capacité à performer sur la case du prime time, un leadership déjà observé sur deux soirées de la semaine précédente. La contre-programmation de TF1 avec une fiction, « Les Éternels », ne dépasse pas 1,78 million de spectateurs (12,9% PDM), tandis que M6 et son format « Le Meilleur Pâtissier » enregistrent 1,41 million de curieux (8,1% PDM). La présence de France 5 dans ce top 5 illustre la fragmentation des audiences, malgré la prédominance des chaînes historiques sur cette soirée.",
@@ -88,10 +88,76 @@
       "date": "2026-12-29",
       "source_name": "DWDL.de · Zahlenzentrale",
       "source_url": "https://www.dwdl.de/zahlenzentrale/",
-      "entries": [],
-      "scraped_at": "2026-12-30T20:47:30.400355Z",
-      "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.dwdl.de', port=443): Max retries exceeded with url: /zahlenzentrale/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dwdl.de', port=443) at 0x7f7ccd4d9f50>, 'Connection to www.dwdl.de timed out. (connect timeout=30)'))",
+      "entries": [
+        {
+          "rank": 1,
+          "channel": "Das Erste",
+          "channel_color": "blue",
+          "program": "Tagesschau",
+          "program_fr": null,
+          "viewers": 4896000,
+          "share": 21.9,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "info",
+          "category_emoji": "📰",
+          "wikipedia_url": "https://en.wikipedia.org/wiki/Tagesschau"
+        },
+        {
+          "rank": 2,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Harter Brocken: Die Entführung",
+          "program_fr": null,
+          "viewers": 4322000,
+          "share": 18.8,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Harter+Brocken%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 3,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Die falsche Tochter",
+          "program_fr": null,
+          "viewers": 2960000,
+          "share": 12.9,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Die+falsche+Tochter%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 4,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Die falsche Tochter",
+          "program_fr": null,
+          "viewers": 2900000,
+          "share": 14.1,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Die+falsche+Tochter%22+Autre+cha%C3%AEne+ratings"
+        },
+        {
+          "rank": 5,
+          "channel": "Autre chaîne",
+          "channel_color": "gray",
+          "program": "Die falsche Tochter",
+          "program_fr": null,
+          "viewers": 2879000,
+          "share": 12.5,
+          "source_url": "https://www.dwdl.de/zahlenzentrale/",
+          "category": "autre",
+          "category_emoji": "📺",
+          "wikipedia_url": "https://www.google.com/search?q=%22Die+falsche+Tochter%22+Autre+cha%C3%AEne+ratings"
+        }
+      ],
+      "scraped_at": "2026-12-30T21:59:30.057724Z",
+      "status": "ok",
+      "error": null,
       "commentary": "La soirée du 29 décembre 2026 voit le journal de Das Erste (ARD) s'imposer avec 4,90 millions de téléspectateurs et 21,9% de part de marché, confirmant la domination des chaînes publiques sur cette case stratégique du prime time, particulièrement auprès des audiences plus âgées. La fiction proposée en deuxième position par une autre chaîne, \"Harfer Brocken: Die Entführung\", parvient à mobiliser 4,32 millions de personnes, démontrant une capacité à capter une part significative de l'audience, bien que restant derrière le flux d'information. La répétition du téléfilm \"Die falsche Tochter\" sur plusieurs créneaux témoigne d'une stratégie de diffusion visant à maximiser sa visibilité, mais avec des résultats variables en termes de pénétration du public. Comparé à la moyenne de la semaine, où \"Tagesschau\" avait déjà atteint 5,69 millions de téléspectateurs le 28 décembre, cette performance reste solide mais inférieure aux pics observés. La compétition pour les audiences les plus jeunes, traditionnellement ciblées par les chaînes privées comme ProSieben, n'est pas explicitement visible dans ce top 5, dominé par des formats plus généralistes ou d'information. Le succès du \"Tatort\" le 27 décembre avec 7,17 millions de téléspectateurs illustre la force des rendez-vous culturels ancrés dans le paysage audiovisuel allemand.",
       "commentary_date": "2026-12-29"
     },
@@ -127,7 +193,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-29-de-diciembre-2026/",
           "category": "info",
           "category_emoji": "📰",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Horizonte%2C_Cear%C3%A1"
+          "wikipedia_url": "https://www.google.com/search?q=%22Horizonte%22+Cuatro+ratings"
         },
         {
           "rank": 3,
@@ -140,7 +206,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-29-de-diciembre-2026/",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/First_Dates"
+          "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
         },
         {
           "rank": 4,
@@ -166,10 +232,10 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-29-de-diciembre-2026/",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/Cifras_y_letras"
+          "wikipedia_url": "https://www.google.com/search?q=%22Cifras+y%C2%A0Letras%22+La+2+ratings"
         }
       ],
-      "scraped_at": "2026-12-30T20:47:32.614906Z",
+      "scraped_at": "2026-12-30T21:59:31.999062Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 29 décembre, Antena 3 s'assure la tête du prime time avec « El Hormiguero », attirant 1,17 million de téléspectateurs et 10,4% de part de marché. Ce score, bien que supérieur à celui de la veille (1,20 M, 10,3%), marque un recul par rapport aux émissions du 22 et 23 décembre qui dépassaient les 1,5 million de fidèles. La chaîne consolide ainsi sa position de leader sur la semaine, ayant remporté quatre des six soirées analysées. La compétition reste vive sur les deuxième et troisième marches du podium, où « Horizonte » sur Cuatro et « First Dates » sur Telecinco se retrouvent à égalité avec 1,05 million de téléspectateurs et 9,4% de PDM. Cette configuration souligne la difficulté pour les autres chaînes de rivaliser avec la puissance de l'access d'Antena 3, qui sert de lead-in à leurs programmes de prime time. La 1, avec son offre de divertissement familial, occupe la quatrième place, démontrant une stratégie de contre-programmation distincte.",
@@ -194,7 +260,7 @@
           "source_url": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-martedi-29-dicembre-2026",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://en.wikipedia.org/wiki/The_Lion_of_Thebes"
+          "wikipedia_url": "https://www.google.com/search?q=%22Il+lupo+e+il+leone%22+Rai+1+ratings"
         },
         {
           "rank": 2,
@@ -249,7 +315,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Codice+d%E2%80%99onore%22+Rete+4+ratings"
         }
       ],
-      "scraped_at": "2026-12-30T20:47:36.159366Z",
+      "scraped_at": "2026-12-30T21:59:36.829286Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 29 décembre voit Rai 1 reprendre la tête du prime time avec le film « Il lupo e il leone » qui rassemble 2,74 millions de téléspectateurs, représentant 18,1% de part de marché. Ce score le place nettement devant Canale 5 et sa fiction « Verità Nascoste », qui enregistre 1,77 million de fidèles (15,4% PDM). Cette performance de Rai 1 marque un retour à son statut de leader historique, contrastant avec la domination de Canale 5 sur trois soirées de la semaine précédente, notamment grâce à la Supercoppa Italiana le 22 décembre. La chaîne publique semble ainsi consolider sa position sur la case, tandis que Canale 5, après des succès en divertissement et fiction, se positionne en challenger. Italia 1 et Rete 4, avec des scores inférieurs à 1,1 million de téléspectateurs, confirment leur rôle de chaînes secondaires sur cette période.",
@@ -263,12 +329,12 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2026-12-30T20:48:06.495012Z",
+      "scraped_at": "2026-12-30T21:59:38.052784Z",
       "status": "failed",
-      "error": "HTTPSConnectionPool(host='www.televizier.nl', port=443): Max retries exceeded with url: /kijkcijfers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.televizier.nl', port=443) at 0x7f9bfae5edd0>, 'Connection to www.televizier.nl timed out. (connect timeout=30)'))",
+      "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     }
   },
-  "last_updated": "2026-12-30T20:48:06.495336Z"
+  "last_updated": "2026-12-30T21:59:38.054148Z"
 }
