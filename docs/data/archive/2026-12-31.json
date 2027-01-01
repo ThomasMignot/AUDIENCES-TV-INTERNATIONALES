@@ -72,10 +72,10 @@
           "source_url": "https://www.ozap.com/actu/audiences-la-grande-soiree-du-31-de-paris-avec-stephane-bern-leader-en-baisse-devant-le-grand-betisier-de-chritophe-beaugrand-et-anais-grangerac-echec-pour-la-musique-sur-son-31-avec-olivier-minne-et-elodie-frege-sur-m6/658633",
           "category": "autre",
           "category_emoji": "📺",
-          "wikipedia_url": "https://fr.wikipedia.org/wiki/Aya_Nakamura"
+          "wikipedia_url": "https://www.google.com/search?q=%22La+Musique+Sur+Son+31+Les+Grands+Prix+Sacem+2026+Varietes%22+M6+audiences&gl=fr"
         }
       ],
-      "scraped_at": "2027-01-01T15:55:30.300838Z",
+      "scraped_at": "2027-01-01T17:17:07.798979Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 31 décembre voit France 2 reprendre la tête du prime time avec 3,09 millions de téléspectateurs et 26,8% de part de marché, grâce à son divertissement \"LA GRANDE SOIREE DU 31 DE PARIS VARIETES\". Ce résultat la place devant TF1 et son \"LE GRAND BETISIER DU 31\" (2,61 M, 21,9%), marquant une inversion par rapport à la tendance de la semaine où France 3 dominait trois soirées sur sept. La fiction de France 3, \"ALEX HUGO LA FIN DES TEMPS\", obtient une audience solide de 1,82 million de personnes (14,1% PDM), confirmant la bonne performance des fictions sur cette chaîne en fin d'année. Arte et M6 restent en retrait sur cette soirée du réveillon, avec respectivement 746 000 (5,8% PDM) et 568 000 téléspectateurs (4,3% PDM). La fragmentation des audiences, accentuée par la TNT, rend chaque gain de part de marché significatif pour les grandes chaînes généralistes.",
@@ -155,7 +155,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Die+ultimative+Chartshow%22+Autre+cha%C3%AEne+ratings"
         }
       ],
-      "scraped_at": "2027-01-01T15:55:36.499861Z",
+      "scraped_at": "2027-01-01T17:17:13.496617Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 31 décembre, la soirée du réveillon en Allemagne voit une chaîne privée dominer le prime time avec un divertissement musical, atteignant 4,47 millions de téléspectateurs et 26,5% de part de marché. Ce score dépasse celui du journal de Das Erste (3,24 M, 19,6%), qui avait pourtant mené les audiences durant la majeure partie de la semaine précédente. La prise de pouvoir d'une offre musicale privée le soir du 31 contraste avec les succès des chaînes publiques, notamment Das Erste, lors des jours précédents, où des formats d'information ou des fictions comme \"Tatort\" captaient des audiences supérieures à 7 millions de téléspectateurs. La prise de parole du chancelier fédéral enregistre 3,04 millions de téléspectateurs (18,4% PDM), se positionnant devant une autre offre de divertissement. L'écart de près de 1,5 million de téléspectateurs entre le leader et le journal de Das Erste le 31 décembre marque une rupture avec la domination constante de la chaîne publique sur les sept jours précédents.",
@@ -235,7 +235,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Indovina+chi+viene+a+cena%3F%22+La7+ratings"
         }
       ],
-      "scraped_at": "2027-01-01T15:55:40.903191Z",
+      "scraped_at": "2027-01-01T17:17:16.850914Z",
       "status": "ok",
       "error": null,
       "commentary": "La soirée du 31 décembre voit la Rai 1 s'imposer nettement avec son programme de réveillon, « L’Anno che Verrà », qui rassemble 5,37 millions de téléspectateurs et réalise une part de marché de 37,4%. Cette performance contraste fortement avec les chiffres observés durant la semaine écoulée, où le leadership de Rai 1 s'établissait autour de 2,7 millions de fidèles. La chaîne publique confirme ainsi sa position de leader historique sur cette case horaire particulière, face à une concurrence privée menée par Canale 5, dont « Capodanno in Musica » atteint 3,33 millions de personnes. La stratégie de Rai 1, axée sur un événementiel familial pour le passage à la nouvelle année, semble ainsi rencontrer un écho plus large que les offres plus ciblées ou les rediffusions proposées par les autres chaînes généralistes durant les jours précédents. La fragmentation des audiences sur les chaînes secondaires, Rai 2, Rete 4 et La7, se confirme, ces dernières se maintenant sous le million de téléspectateurs.",
@@ -249,12 +249,12 @@
       "source_name": "Televizier · De TV van gisteren",
       "source_url": "https://www.televizier.nl/kijkcijfers",
       "entries": [],
-      "scraped_at": "2027-01-01T15:55:42.080318Z",
+      "scraped_at": "2027-01-01T17:17:17.895171Z",
       "status": "failed",
       "error": "404 Client Error: Not Found for url: https://www.televizier.nl/kijkcijfers",
       "commentary": "Le 6 juin, le prime time néerlandais voit RTL 4 devancer NPO 1 avec 517 000 téléspectateurs contre 498 000, une inversion par rapport à la veille où NPO 1 dominait avec un programme différent. Cette performance de RTL 4 est supérieure à sa moyenne de la semaine, qui a vu ses programmes osciller entre 313 000 et 616 000 téléspectateurs. La chaîne privée Talpa Network semble ainsi capitaliser sur un format de divertissement en soirée, tandis que la chaîne publique NPO 1 alterne des programmes de flux et des formats plus établis. La compétition entre ces deux acteurs majeurs du marché audiovisuel néerlandais reste marquée par une audience globale relativement faible, reflet de la segmentation du marché. L'historique montre une forte présence du programme \"De Oranjezomer\" sur différentes chaînes en début de semaine, signe d'une stratégie de diffusion potentiellement fragmentée pour ce format.",
       "commentary_date": "2026-06-06"
     }
   },
-  "last_updated": "2027-01-01T15:55:48.866702Z"
+  "last_updated": "2027-01-01T17:17:17.896227Z"
 }
