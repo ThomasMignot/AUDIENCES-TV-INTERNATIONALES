@@ -206,7 +206,7 @@
           "source_url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-30-de-diciembre-2026-2/",
           "category": "divertissement",
           "category_emoji": "🎤",
-          "wikipedia_url": "https://www.google.com/search?q=%22First+Dates%22+Telecinco+ratings"
+          "wikipedia_url": "https://en.wikipedia.org/wiki/First_Dates"
         },
         {
           "rank": 5,
@@ -222,7 +222,7 @@
           "wikipedia_url": "https://www.google.com/search?q=%22Cifras+y%C2%A0Letras%22+La+2+ratings"
         }
       ],
-      "scraped_at": "2027-01-01T21:20:58.348802Z",
+      "scraped_at": "2027-01-01T22:10:53.996678Z",
       "status": "ok",
       "error": null,
       "commentary": "Le 30 décembre, Antena 3 s'assure la tête du prime time avec \"El Hormiguero\", attirant 1,24 million de téléspectateurs et 11,2% de part de marché. Ce score place le programme en tête des audiences, bien que légèrement en retrait par rapport à sa performance du 23 décembre (1,50 M, 13,5%). La case de l'access, traditionnellement puissante pour Antena 3, voit cependant \"Horizonte\" sur Cuatro se maintenir en deuxième position avec 1,13 million de curieux (10,2%), témoignant d'une certaine stabilité dans cette tranche horaire. La chaîne publique La 1, qui a montré une remontée en 2023, se positionne troisième avec \"Hitster:el Juego de los Grandes Exitos\" (997 k, 9,3%), un divertissement qui peine à reproduire les succès des soirées précédentes de la semaine. La chaîne Telecinco, habituellement forte sur la durée, voit son divertissement \"First Dates\" capter 950 000 téléspectateurs (8,6%), un score honorable mais inférieur à certaines de ses performances récentes. La lutte pour le leadership du prime time sur la semaine semble se confirmer entre Antena 3 et La 1, cette dernière ayant remporté plusieurs soirées grâce à des offres cinéma et des magazines d'information.",
@@ -323,5 +323,5 @@
       "commentary_date": "2026-06-06"
     }
   },
-  "last_updated": "2027-01-01T21:20:58.349859Z"
+  "last_updated": "2027-01-01T22:10:53.997569Z"
 }
